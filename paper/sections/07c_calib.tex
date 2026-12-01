@@ -1,0 +1,88 @@
+\subsection{Calibration}\label{sec:calibration}
+
+Table~\ref{tab:params} lists the parameters. They fall into three groups. Product specifications and the energy relation
+come from the MY2024 data. A set of parameters is fixed at values chosen for interpretability. Six parameters---three
+for domestic demand and costs and three for the fringe---are fitted to the moments in Table~\ref{tab:calib}.
+
+\begin{table}[t]\centering\small
+\caption{Parameters}\label{tab:params}
+\begin{threeparttable}
+\begin{tabular}{llll}
+\toprule
+Parameter & Value & Role & Basis \\
+\midrule
+\multicolumn{4}{l}{\emph{From data (EPA MY2024)}}\\
+$z_S$, $z_L$ & 4.518, 6.174 & weight (1,000 lb) & production-weighted means \\
+$R_S$, $R_L$ & 2.887, 2.993 & label range (100 mi) & production-weighted means \\
+$k(z)$ & $6.42z - 2.2$ & kWh per 100 label mi & Fact 3 \\
+$r_S$, $r_L$ & 1.40, 2.00 & GHG credit at \$40/t & Section~\ref{sec:price} \\
+$e_S$, $e_L$ & \kwhS, \kwhL & battery (kWh) & implied by $k(z)R$ \\
+$p_b$ & 130 / 100 & \$ per kWh, 2022 / 2024 & BloombergNEF change ($-24\%$) \\
+\midrule
+\multicolumn{4}{l}{\emph{Fixed}}\\
+$a$, $\bar\theta$ & 2, 14 & taste distribution & high willingness to pay \\
+$b_1$ & 3 & \$1,000 per 1,000 lb & illustrative \\
+$\delta_0$ & \$20 per kWh & compliance premium, plentiful cells & illustrative \\
+$F$ & 0.1 & fixed cost per vehicle offered & illustrative \\
+$t$ & 2.5\% & import tariff & passenger-vehicle rate \\
+$\tau$ & \$7,500 & credit & statute \\
+$\ell$ & 0.7 & lease pass-through & \citet{allcott2024buyamerican} \\
+\midrule
+\multicolumn{4}{l}{\emph{Fitted}}\\
+$\lambda$ & \lamval & value of 1,000 lb in 100 label mi & 2022 small share \\
+$\mu$ & \muval & brand-taste scale (\$1,000) & 2022 domestic margin \\
+$b_0$ & \bzeroval & base cost (\$1,000) & 2022 average price \\
+$m_S$ & \mtwotwo{} / \mtwofour & fringe markup, 2022 / 2024 & import shares \\
+$\Delta m$ & \gapval & fringe large--small markup gap & 2024 small share of imports \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Money in \$1,000 unless noted. Implied: $\sigma = q_S/q_L = \sigmaval$; marginal costs \$\cSA{}k (small) and \$\cLA{}k (large) in 2022, \$\cSB{}k and \$\cLB{}k in 2024; fringe sticker prices \$\fpSB{}k and \$\fpLB{}k in 2024.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\paragraph{Targets.} The 2022 regime is fitted to four moments: the small-EV share of BEV production (0.86, EPA
+weight-class table), the average EV transaction price in December 2022 (\$61.4k, Kelley Blue Book), a domestic gross
+margin (0.262, Tesla's 2022 automotive sales revenue less cost of automotive sales, as a share of revenue;
+\citealp{tesla2022tenk}), and the import share of BEV sales (0.18). Tesla accounted for more than 65 percent of EV sales
+at the end of 2022 \citep{kbb2022atp}, which is why its margin stands in for the domestic industry. The fringe's 2024
+markup and its large--small markup gap are fitted to the 2024 import share (0.22) and the small share of imports
+(0.80). The 2024 small-EV share and average price are not targeted and serve as checks.
+
+\paragraph{Procedure.} For each point on a grid of $(\lambda, \mu, b_0)$, I solve for the 2022 fringe markup that
+matches the import share by bisection, compute the remaining 2022 moments in equilibrium, and keep the point with the
+smallest weighted distance; I then fit the 2024 fringe markup and gap given those values. Each equilibrium evaluation
+solves all nine lineup subgames.
+
+\begin{table}[t]\centering\small
+\caption{Calibration: targeted and untargeted moments}\label{tab:calib}
+\begin{threeparttable}
+\input{tables/tab_calib}
+\begin{tablenotes}\footnotesize
+\item Small: EPA inertia-weight class $\leq$ 5,000 lb. Import: assembled outside North America (KBB model-level sales estimates classified with DOE's North American assembly list); small share of imports from the CAFE import code in the EPA MY2024 file. Domestic margin: (sales revenue $-$ cost of sales)/revenue, automotive sales only.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\paragraph{Fit.} Table~\ref{tab:calib} reports the result. The 2022 moments are matched closely, except that the model's
+small share is \smallcalA{} against 0.86. The two 2024 checks miss: the model predicts a small share of \smallcalB{}
+against 0.71 in the data and an average price of \$\pricecalB{}k against \$55.5k. Both misses have the same source---the
+model's response to cheaper batteries is too strong, and it holds every other cost fixed---and both reflect the
+discreteness discussed next.
+
+\paragraph{The size-taste parameter.} The fitted $\lambda = \lamval$ says that 1,000 pounds of size is worth as much as
+about 29 label miles. It is lower than in the version without standards credits (0.346), because the credits make the
+large vehicle cheaper and a lower taste for size is needed to match the 2022 small share. A rough external check comes
+from the review of U.S.\ willingness-to-pay estimates by \citet{greene2018consumer}, whose companion EPA report gives a
+median of \$87 per mile of range across 40 estimates \citep{epa2018wtp}; a 2017 presentation of the same study reports
+a median of \$1 and a trimmed mean of \$6 per pound of weight across 19 estimates \citep{greene2017slides}. Those
+figures imply $\lambda$ between about 0.1 and 0.7, and the fitted value lies inside that range. The weight figures come
+from the presentation, not the published tables, and the external estimates bracket $\lambda$ only loosely; it is
+identified mainly by the observed small share.
+
+\paragraph{Discreteness.} Because each firm chooses one of three lineups, equilibrium shares are piecewise in the
+parameters: within a lineup regime they move smoothly, but between regimes they jump. In the calibration search, the
+2022 small share is 100 percent at $\lambda = 0.292$ (both firms sell only small vehicles), 81 percent at 0.294 (one
+firm sells both), and 62 percent at 0.296 (both sell both). The calibrated point is the only grid value in the middle
+regime. This is why the model over-responds to changes in costs and why I read its results for signs.

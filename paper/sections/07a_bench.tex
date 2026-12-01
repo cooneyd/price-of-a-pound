@@ -1,0 +1,205 @@
+\subsection{A benchmark}\label{sec:benchmark}
+
+The benchmark isolates the mechanics in the simplest setting where they can be derived in closed form. Competition,
+imports and a realistic taste distribution are added in Section~\ref{sec:model}.
+
+\subsubsection{Setup}
+
+A single firm sells a small vehicle $S$ and a large vehicle $L$. Quality is normalized so that $q_L = 1$ and
+$q_S = \sigma \in (0,1)$. A unit mass of consumers has types $\theta$ distributed uniformly on $[0,1]$; type $\theta$
+buying vehicle $j$ at effective price $\tilde p_j$ obtains $\theta q_j - \tilde p_j$, and the outside option is worth
+zero. Vehicle $j$ has marginal cost $c_j$ and a battery of $e_j$ kWh, with $e_L > e_S$.
+
+A credit of $\tau$ is paid to the buyer of a \emph{compliant} vehicle priced at or below its cap $\bar p_j$, so that
+$\tilde p_j = p_j - \tau$. Compliance requires compliant cells, which cost a premium of $\delta$ per kWh, so a compliant
+vehicle's marginal cost is $c_j + \delta e_j$. Writing the firm's problem in effective prices, compliance is
+equivalent to lowering vehicle $j$'s cost by the \emph{net credit}
+\begin{equation}\label{eq:net}
+s_j = \tau - \delta e_j ,
+\end{equation}
+which declines with battery size. This is the sense in which the credit is an implicit attribute-based subsidy. Let
+$\hat c_j = c_j - s_j$ for a compliant vehicle and $\hat c_j = c_j$ otherwise. Until Section~\ref{subsec:caps} I ignore
+the caps.
+
+With both vehicles sold, the marginal buyers are $\theta_S = \tilde p_S/\sigma$ (indifferent between $S$ and nothing)
+and $\theta_{SL} = (\tilde p_L - \tilde p_S)/(1-\sigma)$. Maximizing profit gives the sales of each vehicle,
+\begin{equation}\label{eq:quantities}
+x_S = \frac{\sigma \hat c_L - \hat c_S}{2\sigma(1-\sigma)}, \qquad
+x_L = \frac{(1-\sigma) - (\hat c_L - \hat c_S)}{2(1-\sigma)},
+\end{equation}
+whenever both are positive, that is, when $\hat c_S < \sigma \hat c_L$ and $\hat c_L - \hat c_S < 1-\sigma$ (Appendix~\ref{app:proofs}).
+The first inequality is the familiar condition of \citet{mussa1978monopoly}: the small vehicle is offered only if it is
+cheaper per unit of quality. Everything below follows from how the rules move $\hat c_S$ and $\hat c_L$.
+
+\subsubsection{Results}
+
+\begin{proposition}[Any per-vehicle subsidy schedule]\label{prop:general}
+Let vehicle $j$ receive a per-unit subsidy $k s_j$, with $s_S, s_L \geq 0$ not both zero, and let $k$ rise from zero.
+At an interior optimum,
+\[
+\frac{\partial x_S}{\partial k} = \frac{s_S - \sigma s_L}{2\sigma(1-\sigma)}, \qquad
+\frac{\partial x_L}{\partial k} = \frac{s_L - s_S}{2(1-\sigma)} .
+\]
+If $s_S \geq s_L$, the small-vehicle share rises. If $s_S/s_L \leq \sigma$, it falls. In between, sales of both
+vehicles rise.
+\end{proposition}
+
+The condition compares the subsidy ratio with the quality ratio: a schedule favors the small vehicle when it pays at
+least as much per unit of quality on the small vehicle. Any per-vehicle payment that does not depend on the buyer's
+type fits this form, including the clean vehicle credit net of its compliance cost, a standards credit that the firm
+can sell, and (with the sign reversed) a change in the battery price. The propositions below are special cases.
+
+Uniform tastes are not needed for these results. For any taste distribution $F$ with density $f$ and increasing
+virtual valuation $\varphi(\theta) = \theta - (1-F(\theta))/f(\theta)$, the optimal thresholds satisfy
+$\sigma\varphi(\theta_S) = \hat c_S$ and $(1-\sigma)\varphi(\theta_{SL}) = \hat c_L - \hat c_S$ (Appendix~\ref{app:proofs});
+uniform tastes give $\varphi(\theta) = 2\theta - 1$ and equation~\eqref{eq:quantities}.
+
+\begin{proposition}[General taste distributions]\label{prop:regular}
+Let $F$ have increasing virtual valuation, and let $A = f/\varphi'$ at $\theta_S$ and $B = f/\varphi'$ at
+$\theta_{SL}$. At an interior optimum,
+\[
+\frac{\partial x_L}{\partial k} = \frac{B\,(s_L - s_S)}{1-\sigma}, \qquad
+\frac{\partial x_S}{\partial k} = \frac{A\, s_S}{\sigma} - \frac{B\,(s_L - s_S)}{1-\sigma} .
+\]
+A flat subsidy ($s_S = s_L$) leaves $x_L$ unchanged for every such $F$. The small-vehicle share rises if
+$s_S \geq s_L$ and falls if $s_S/s_L \leq \rho \equiv \sigma B/((1-\sigma)A + \sigma B)$. If $f/\varphi'$ is
+non-decreasing, as for $F(\theta) = (\theta/\bar\theta)^a$ with $a \geq 1$, then $\rho \geq \sigma$.
+\end{proposition}
+
+Proposition~\ref{prop:regular} means that the sign conditions of Proposition~\ref{prop:general} hold, or hold with
+room to spare, under the rising taste density used in the calibration: only the lower cutoff moves, from $\sigma$ up
+to $\rho$, so a schedule that tilts toward the large vehicle by more than the quality ratio favors it under either
+distribution. I thank a reader for this generalization.
+
+
+\begin{proposition}[A flat credit]\label{prop:flat}
+Suppose both vehicles comply and $\delta = 0$, so $s_S = s_L = \tau$. At an interior optimum,
+$\partial x_S/\partial \tau = 1/(2\sigma) > 0$ and $\partial x_L / \partial \tau = 0$. The credit raises sales of the
+small vehicle and leaves sales of the large vehicle unchanged, so the small-vehicle share rises.
+\end{proposition}
+
+The intuition is that a flat amount lowers the small vehicle's effective cost per unit of quality by more than the large vehicle's ($\tau/\sigma$ against $\tau$), which is what decides whether the small vehicle is worth selling. The credit lowers both effective costs equally, so the boundary between small and large buyers,
+which depends on the cost difference, does not move; the boundary between the small vehicle and the outside option
+does. By Proposition~\ref{prop:regular} the invariance of large-vehicle sales holds for any taste distribution with
+increasing virtual valuation; in the quantitative model it is logit competition between brands, not the taste
+density, that can break it. Under uniform tastes the monopolist passes through half of any change in its effective
+cost, so the magnitudes in these propositions scale with a pass-through rate of one half; the evidence on EV credits
+points to higher pass-through \citep{allcott2024buyamerican}, which would enlarge the quantity responses without
+changing their signs.
+
+The calibrated model of Section~\ref{sec:model}, which has a rising taste density and logit competition, gives a
+numerical check: there a flat standards credit leaves the small-EV share within a point of its value without the
+credit (Table~\ref{tab:standards}).
+
+\begin{proposition}[A compliance cost proportional to battery energy]\label{prop:delta}
+Suppose both vehicles comply, with $s_j = \tau - \delta e_j$. At an interior optimum,
+\[
+\frac{\partial x_L}{\partial \delta} = -\frac{e_L - e_S}{2(1-\sigma)} < 0, \qquad
+\frac{\partial x_S}{\partial \delta} = \frac{\sigma e_L - e_S}{2\sigma(1-\sigma)} .
+\]
+A higher compliance premium lowers large-vehicle sales and raises small-vehicle sales if $\sigma e_L > e_S$, that is,
+if the small vehicle delivers more quality per kWh of battery than the large one.
+\end{proposition}
+
+\begin{proposition}[Who carries the credit, and scarce compliant cells]\label{prop:scarcity}
+Without caps, the firm makes vehicle $j$ compliant if and only if $s_j \geq 0$, i.e.\ $\delta \leq \delta_j \equiv
+\tau/e_j$. Because $e_L > e_S$, $\delta_L < \delta_S$: as the compliance premium rises, the large vehicle loses the
+credit first. If $\sigma e_L > e_S$ and sales are interior, the small-vehicle share $x_S/(x_S+x_L)$ is increasing in
+$\delta$ on $[0,\delta_L]$, decreasing on $[\delta_L, \delta_S]$, and equal to its no-credit value for
+$\delta \geq \delta_S$.
+\end{proposition}
+
+If scarcity of compliant cells shows up as a rising premium $\delta$, Proposition~\ref{prop:scarcity} says that
+scarcity first concentrates the credit on small vehicles and then removes it altogether. At the calibrated pack sizes
+of Section~\ref{sec:calibration} (\kwhS{} and \kwhL{} kWh), the thresholds are $\delta_L \approx \$\perkwhL$ and
+$\delta_S \approx \$\perkwhS$ per kWh. Figure~\ref{fig:benchmark} illustrates the rise and fall.
+
+The leasing route changes the value of complying. A vehicle that fails the sourcing rules, or is priced above its cap,
+can still carry the commercial credit when leased, so a non-compliant vehicle receives an expected credit
+$\tau_0 = \ell\,\pi_{\text{lease}}\,\tau$, where $\pi_{\text{lease}}$ is the share of buyers who lease. The value of
+complying is then $\tau - \tau_0 - \delta e_j$, the thresholds become $\delta_j = (\tau - \tau_0)/e_j$, and
+Proposition~\ref{prop:scarcity} holds with these lower thresholds. With $\ell = 0.7$ and a lease share of 0.4, $\tau_0$ is
+about \$2,100 and the thresholds fall by 28 percent, to about \$48 and \$70 per kWh. The non-compliant vehicle's credit
+$\tau_0$ is itself flat across vehicles, so by Proposition~\ref{prop:flat} it favors the small vehicle too.
+
+\begin{proposition}[A credit that only the large vehicle can carry]\label{prop:largeonly}
+Suppose the large vehicle complies and the small one does not ($s_S = 0 < s_L$). At an interior optimum,
+$\partial x_L/\partial s_L = 1/(2(1-\sigma)) = -\,\partial x_S/\partial s_L$: total sales are unchanged, and the credit
+shifts buyers one for one from the small to the large vehicle.
+\end{proposition}
+
+Proposition~\ref{prop:largeonly} is the clean form of ``crowd-out.'' It applies whenever the small vehicle cannot
+carry the credit---because it is priced above its cap, or because it is an import excluded by the assembly rule---while
+the large vehicle can.
+
+\begin{proposition}[Battery prices]\label{prop:battery}
+Without a credit, let $c_j = a_j + p_b e_j$, where $p_b$ is the battery price. At an interior optimum,
+\[
+\frac{\partial x_S}{\partial p_b} = \frac{\sigma e_L - e_S}{2\sigma(1-\sigma)}, \qquad
+\frac{\partial x_L}{\partial p_b} = -\frac{e_L - e_S}{2(1-\sigma)} < 0 .
+\]
+Suppose quality is proportional to $R_j + \lambda z_j$, where $R_j$ is range and $z_j$ size, with $\lambda \geq 0$,
+and battery energy is $e_j = k(z_j) R_j$ with $k(z)/z$ non-decreasing. If $z_L > z_S$ and $R_L \geq R_S$, then
+$\sigma e_L > e_S$, so cheaper batteries lower small-vehicle sales and raise large-vehicle sales.
+\end{proposition}
+
+The condition in Proposition~\ref{prop:battery} holds in the data: small and large EVs have nearly the same range
+(Fact~2), and battery energy per mile rises at least proportionally with weight (Fact~3). At the calibrated values,
+$\sigma e_L - e_S = \sigmaval \times \kwhL - \kwhS \approx 20$ kWh $>0$. The same condition makes
+Proposition~\ref{prop:delta}'s compliance premium favor small vehicles. Battery prices and compliance premia enter
+costs the same way, per kWh; the difference is that the compliance premium is paid only on compliant vehicles and is
+offset by the credit.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.62\linewidth]{figures/fig4_benchmark.pdf}
+\caption{Benchmark: small-vehicle share as the compliance premium rises}\label{fig:benchmark}
+\begin{minipage}{0.9\linewidth}\footnotesize\emph{Notes:} Single firm, uniform tastes, $\sigma=\sigmaval$, battery sizes
+\kwhS{} and \kwhL{} kWh, credit \$7,500, battery \$100/kWh, illustrative non-battery costs (\$22,000 and \$26,000) and willingness
+to pay up to \$100,000. Exact solution: equation~\eqref{eq:quantities} with single-product corners, compliance chosen to
+maximize profit (a brute-force grid search agrees to grid precision). Dashed
+lines mark $\delta_L=\tau/e_L$ and $\delta_S=\tau/e_S$; the dotted line is the no-credit share.\end{minipage}
+\end{figure}
+
+\subsubsection{Measuring the instruments}\label{subsec:accounting}
+
+Table~\ref{tab:accounting} applies Proposition~\ref{prop:general} to the instruments of this paper at the calibrated
+pack sizes ($e_S=\kwhS$, $e_L=\kwhL$ kWh) and quality ratio ($\sigma=\sigmaval$). The clean vehicle credit net of a
+plentiful-supply compliance premium pays slightly more on the small vehicle ($s_S/s_L = 1.13$) and favors it. The
+standards credit, measured from the MY2024 fleet (Section~\ref{sec:price}), pays 30 percent less on the small vehicle ($s_S/s_L=\stratio<\sigma$)
+and favors the large one; so does a fall in battery prices, which acts as a subsidy proportional to battery energy and
+has nearly the same ratio. These signs need no equilibrium computation, and they do not depend on the taste for size: as $\lambda$
+runs from zero to infinity, $\sigma = (R_S + \lambda z_S)/(R_L + \lambda z_L)$ moves from $R_S/R_L = 0.96$ to
+$z_S/z_L = 0.73$, and the three ratios (1.13, 0.70 and 0.69) lie outside that interval, so each sign holds at every
+$\lambda \geq 0$. The taste for size governs magnitudes, not these signs.
+
+Ranking the instruments by their effect on the share is a different matter. The share depends on both boundaries, so
+it needs both columns and the levels of sales. With $x_S \approx x_L$, close to the calibrated domestic split, the
+local change in the share is proportional to $(s_S - \sigma s_L)/(\sigma(1-\sigma)) - (s_L - s_S)/(1-\sigma)$, the
+last column of Table~\ref{tab:accounting}. On that index, with standards credits at \$40 per ton, the clean vehicle
+credit is the largest local force (\idxa), because its flat \$7,500 moves the boundary with the outside option
+(Proposition~\ref{prop:flat}); the battery price fall (\idxe) and the standards gradient (\idxb) follow. At the
+\$100 upper bound on what credits sold for, the standards gradient's index (\idxd) is slightly larger in magnitude than the credit's. This ranking concerns the product mix and is local and linear; the calibrated model,
+which sits near boundaries between lineup regimes, does not reproduce it (Section~\ref{sec:results}), and I do not
+rank the instruments' effects on the mix by magnitude. The per-pound ranking of Section~\ref{sec:price}, in which
+batteries dominate, concerns a different margin: a flat payment has no effect on how heavy each vehicle is.
+
+\begin{table}[t]\centering\small
+\caption{Per-vehicle subsidy schedules (\$1,000 per vehicle)}\label{tab:accounting}
+\begin{threeparttable}
+\input{tables/tab_accounting}
+\begin{tablenotes}\footnotesize
+\item $s_j$: per-vehicle value to the seller of each instrument for the small ($S$) and large ($L$) vehicle at the calibrated specifications. Proposition~\ref{prop:general}: the small-vehicle share rises if $s_S/s_L \geq 1$ and falls if $s_S/s_L \leq \sigma = \sigmaval$ (uniform tastes) or $\rho \geq \sigma$ (Proposition~\ref{prop:regular}). Share index: $(s_S-\sigma s_L)/(\sigma(1-\sigma)) - (s_L - s_S)/(1-\sigma)$, proportional to the local change in the small-vehicle share when $x_S = x_L$ under uniform tastes. Standards credit: production-weighted MY2024 means of 35.0 and 50.1 tons for BEVs at or below and above 5,000 pounds. Battery price: the 2022--2024 fall of \$30 per kWh times battery energy.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsubsection{Price caps}\label{subsec:caps}
+
+With caps, compliance also requires $p_j \leq \bar p_j$. If the price the firm would charge for a compliant vehicle
+is below the cap, nothing changes. If it is above, the firm either prices exactly at the cap to keep the credit or
+forgoes the credit. Two consequences follow. First, caps generate bunching of sticker prices at $\bar p_j$
+\citep{sallee2012car,kleven2016bunching}. Second, the cap's effect on the product mix depends on how far each vehicle's
+unconstrained price sits above its cap. If the small vehicle's price is just above its cap, pricing at the cap lowers
+its price and expands its sales. If it is far above, the small vehicle forgoes the credit and, if the large vehicle
+still qualifies, Proposition~\ref{prop:largeonly} applies. Because the cap is set by the EPA label class, not by
+size, a small SUV and a small car of the same size face caps that differ by \$25,000.

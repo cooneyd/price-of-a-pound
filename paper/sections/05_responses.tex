@@ -1,0 +1,104 @@
+\section{Responses at the Thresholds}\label{sec:responses}
+
+Notches invite bunching: if a threshold pays, some products should sit just on the paying side of it
+\citep{sallee2012car,kleven2016bunching}. \citet{ito2018economics} find exactly this under Japan's weight-based fuel
+economy standards, where notch incentives of roughly \$700--1,000 per vehicle moved about 10 percent of cars into
+heavier weight classes, raising their weight by about 110 kilograms on average. This section tests for bunching at the
+6,000-pound GVWR line, where the incentive is largest, and then reviews the other thresholds descriptively.
+
+\subsection{A test at the 6,000-pound line}
+
+\paragraph{Why GVWR can respond.} GVWR is not a physical measurement but a rating: the maximum loaded weight the
+manufacturer certifies the vehicle to carry. Raising it requires a vehicle able to carry the extra load (springs,
+tires, brakes) and the manufacturer's willingness to rate it so, which for a vehicle near the line can be a small
+change. If the business-depreciation notch matters, ratings should pile up just above 6,000 pounds and thin out just
+below it, as fuel economy ratings do at the gas guzzler tax notches \citep{sallee2012car}.
+
+\paragraph{Data and design.} The EPA files do not report GVWR, so I collected the manufacturer rating for every MY2024
+trim of two samples fixed in advance from the EPA data, not from the ratings: all BEV SUVs and pickups with at least
+1,000 units of MY2024 production, and all non-BEV SUV, pickup and van families with footprints of 52--62 square feet and
+at least 15,000 units, the band in which BEVs cross the line (Figure~\ref{fig:gvwr}). Ratings come from one
+specification database and agree with a state government's fleet specification for the one model I checked
+(Appendix~\ref{app:data}). Trims that share a rating count once, giving 195 model-ratings: 53 for 24 BEV models and 142
+for 47 comparison models. Ratings were not found for 11 of the 35 BEV models, among them the Mustang Mach-E, and for one
+comparison model. The tests, written down before the ratings were collected, compare the number of ratings just above 6,000 pounds
+with the number at or just below it, in windows of $\pm$300 and $\pm$150 pounds, against an even split. Because
+\S280F caps vehicles ``rated at 6,000 pounds \dots or less'', a rating of exactly 6,000 counts as below.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig8_gvwr_bunching.pdf}
+\caption{Manufacturer GVWR ratings around 6,000 pounds, MY2024}\label{fig:bunch}
+\begin{minipage}{0.95\linewidth}\footnotesize\emph{Notes:} Number of distinct model-ratings in 100-pound bins, closed on
+the right, so that 6,000 falls in the bin below the line. Samples fixed from EPA MY2024 data before ratings were
+collected (see text). Source: manufacturer ratings by trim, hand-collected (Appendix~\ref{app:data}).\end{minipage}
+\end{figure}
+
+\begin{table}[t]\centering\small
+\caption{Bunching of GVWR ratings at 6,000 pounds}\label{tab:bunch}
+\begin{threeparttable}
+\setlength{\tabcolsep}{4pt}\input{tables/tab_bunch}
+\begin{tablenotes}\footnotesize
+\item Counts of distinct model-ratings in each window, above 6,000 pounds and at or below it. $p$: one-sided exact binomial test against an even split. The first two windows were specified in advance; the $\pm$50-pound window was chosen after seeing the data and is reported as description. Model-level: each model counted once on each side on which it has a rating.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\paragraph{Results.} Figure~\ref{fig:bunch} shows the distribution and Table~\ref{tab:bunch} the tests. The bin just
+above the line, 6,001--6,100 pounds, holds 26 model-ratings, against 12 in the bin just below it and an average of 8 in
+the four bins on either side of the pair. In the pre-specified $\pm$300-pound window, 60 percent of ratings sit above
+the line ($p=0.06$ pooled; 0.30 for BEVs alone). In the $\pm$150-pound window the split is sharper: 32 of 47 ratings
+above ($p=0.009$), and 8 of 9 among BEVs ($p=0.02$). Within 50 pounds of the line, 20 ratings sit above and 5 below, and
+for BEVs the count is six to none. Trims of the same model are not independent decisions; counting each model once on each
+side of the line, the $\pm$150-pound split is 23 models to 13 ($p=0.07$), and 5 to 1 among BEVs. The BEV and
+comparison shares do not differ significantly in any window; both groups bunch. The evidence is strongest close to the
+line, which is where a notch predicts it should be, and it is moderate rather than overwhelming in a sample of this
+size.
+
+\paragraph{The kilogram signature.} Several of the ratings just above the line belong to vehicles engineered in
+Europe or Korea, whose GVWRs are set in kilograms. 6,000 pounds is 2,721.6 kilograms. The Audi Q4 e-tron 40 and the
+Mercedes-Benz EQB 250+ are both rated at 2,725 kilograms (6,008 pounds), the first multiple of five kilograms above
+the line; the Q4 50 and the Volkswagen ID.4 AWD Pro S are at 2,730, and the Q4 55 and the Genesis Electrified GV70 at
+2,740. No BEV rating falls between 5,950 and 6,000 pounds. The gasoline versions of the same platforms are rated well
+below the line---the GV70 at 5,501--5,710 pounds, the Tiguan at 5,071--5,159, the gasoline Equinox at 4,464--4,630,
+against 6,060--6,283 for the Equinox EV---so the battery brought these vehicles to the line, and the rating put them
+just over it.
+
+\paragraph{Why the depreciation rule.} Several federal rules turn at 6,000 pounds GVWR, so bunching among gasoline
+vehicles could reflect any of them: emissions classes (LDT2 versus LDT3), the off-highway route to light-truck status
+for two-wheel-drive vehicles, and the EPA label's size class. For BEVs most of these do not apply. A BEV has no
+tailpipe emissions, so the emissions classes impose nothing on it. The light-truck route pays only if the vehicle is
+certified as a light truck, and the BEVs bunched at 6,008--6,107 pounds---the Q4 e-tron, the EQB, the Electrified GV70
+and the front-wheel-drive Equinox EV---were all certified as passenger cars for the GHG and fuel economy standards in the
+EPA data. The label's small-versus-standard SUV class does not change the \S30D price cap, which is \$80,000 for both.
+Of the rules in Table~\ref{tab:rules}, that leaves the \S280F business-depreciation line, worth \$1,700--3,000 to a
+business buyer of a \$70,000 vehicle in 2024 (Table~\ref{tab:280f}). I read the bunching of these BEVs as a response to
+it. Two cautions apply. The design shows that ratings bunch, not that buyers responded; and rules outside the federal
+inventory, such as state fees or fleet purchasing rules keyed to weight classes, could add to the incentive.
+
+\subsection{The other thresholds}
+
+\paragraph{The light-truck line.} The GHG standards paid \$558 more per BEV certified as a light truck at \$40 per ton,
+\$837 with the multiplier, at the mean BEV footprint. Yet only 32 percent of BEV production was certified as light
+trucks, against 66 percent of all light-duty production, although BEVs carry SUV and pickup labels as often as other
+vehicles (Fact~5). Tesla, which sells regulatory credits to other manufacturers \citep{tesla2022tenk}, certified most of
+its Model Y and Model X production as cars. Several explanations are possible and the data cannot separate them: the
+off-highway criteria require ground clearance and approach angles that cost range through aerodynamic drag;
+two-wheel-drive versions below 6,000 pounds GVWR cannot use the off-highway route at all; and a manufacturer with
+surplus credits values the marginal ton at the price at which it can sell. Whatever the reason, the class notch did not
+move most BEVs, in contrast to the GVWR line, which costs little to cross on paper.
+
+\paragraph{The footprint curve.} The car target stops rising at 56 square feet, so a car gains nothing from growing
+beyond it and little from growing toward it (\$25 per square foot at \$40 per ton). Consistent with that small
+incentive, BEV cars show no mass just below 56 square feet: 10 percent of BEV car production lies at 53--56 square feet
+and 2 percent at 56--60. Footprint, unlike a rating, cannot be changed without redesigning the vehicle.
+
+\paragraph{The price caps.} Bunching of sticker prices at the \S30D caps would be the clearest test of a price notch,
+but it requires transaction-level MSRP data that I do not use. The cap's class rule interacted with size only through
+the label class; 72 percent of small BEVs were labeled SUVs and so faced the higher cap (Fact~6).
+
+\paragraph{The medium-duty lines.} The heaviest EVs sit near the light-duty programs' upper limits. The Rivian R1S and
+R1T are rated at 8,532 pounds and the long-range F-150 Lightning trims at 8,600, just above the 8,500-pound line that
+separates light trucks from medium-duty passenger vehicles; the Hummer EV SUV and the Silverado EV Work Truck are rated
+at 9,990, just below the 10,000-pound limit of that class, while the Hummer EV and Silverado EV pickups in other trims
+are rated at 10,550. These ratings are consistent with targeting, but the incentives at these lines are mixed and I do
+not test them.

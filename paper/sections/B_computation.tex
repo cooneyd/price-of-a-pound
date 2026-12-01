@@ -1,0 +1,53 @@
+\section{Computation and Verification}\label{app:computation}
+
+\paragraph{Demand.} Types are discretized on 300 points of $[0,\bar\theta]$ with weights from $F$. For each type and
+segment, each brand's best vehicle is found by comparing $\theta q_j - \tilde p_{bj}$ across its feasible vehicles, and
+brand choice probabilities follow equation~\eqref{eq:logit}. The demand routine is compiled (Numba) and agrees with a
+reference NumPy implementation to $1.2\times10^{-15}$ across 500 random price and lineup configurations.
+
+\paragraph{Second stage.} For each firm and each combination of compliance choices, a best response is found by a
+grid search over prices, followed by local refinement around the best grid points and by sequential quadratic
+programming from several starts, including starts at the caps. Best responses are iterated until no price moves by
+more than \$2 and no compliance choice changes, for at most 60 rounds. As $\mu \to 0$ and without a rival, the routine
+reproduces the single-firm vertical model to within 0.04 percent of profit in six test cases.
+
+\paragraph{First stage and selection.} Payoffs of all nine lineup pairs are computed (mirror images are copied).
+Some symmetric second-stage games (both firms with the same lineup) have asymmetric equilibria, for example one firm
+compliant and one not; their mirror images are also equilibria, and which one the iteration reaches depends on the order
+of moves. A lineup profile is reported as an equilibrium if no firm gains by deviating when each deviation subgame is
+assigned the continuation least favorable to the deviator, and is flagged as selection-dependent unless it also survives
+the most favorable one. Rechecking all earlier results from stored payoffs under this rule left every equilibrium set
+unchanged; all equilibria reported in Section~\ref{sec:results} survive both selections unless noted.
+
+\paragraph{Failures of pure-strategy equilibrium.} Three cases arose in development. (i) With a hard cap on compliant
+battery capacity instead of a rising premium, best-response iteration cycles: a firm alternates between selling a
+limited number of compliant vehicles at a high price and undercutting with a non-compliant vehicle (a period-three
+Edgeworth-type cycle). That formulation has no pure-strategy price equilibrium and is not used. (ii) Treating firms as
+price-takers in the market for compliant cells produced no pure-strategy equilibrium in four of six test games, because
+discrete compliance makes compliant demand jump across the supply curve. (iii) At low brand differentiation
+($\mu = \$1$k), some price games cycle even with compliance fixed: the large-vehicle seller's profit is bimodal in its
+price, with one mode that contests buyers of the small vehicle and another that serves only range-constrained buyers,
+the captive-versus-shopper structure of \citet{varian1980model}, whose equilibria are in mixed strategies. Equilibria
+that rest on a non-converged game are excluded; mixed strategies are not computed. None of these failures occurs in the
+calibrated model.
+
+\paragraph{Calibration history.} The model went through four calibrations and one revision. The first assumed that small vehicles had
+less range (260 miles) than large ones (300 miles) and a 280-mile range-need threshold, which made range-needy buyers
+captive to the large vehicle; the EPA data do not show that range gap (Fact~2). The second used data-based
+specifications without an import fringe. The third added the fringe. The fourth takes its specifications
+from the corrected configuration file (Appendix~\ref{app:data}), adds the GHG standards credits to both regimes, sets
+lease pass-through to 0.7 and drops the inactive range-need segment. A revision of the fourth, used here, adds the
+domestic lease route of Section~\ref{sec:model} and removes the price cap from the import lease credit; it keeps the
+2022 parameters, whose regime has no lease route, and refits the 2024 fringe markup and gap (from 20.0 and 1.9 to
+22.5 and 1.9). The earlier calibrations are retained in the replication files.
+
+\paragraph{Standard-range trims.} A version in which each firm can also offer a standard-range variant of the large
+vehicle (77 percent of its range, the median ratio in seven same-body pairs in the MY2024 data) found the variant
+redundant: its quality is almost the same as the small vehicle's at a higher cost, and its demand never exceeded 0.1
+percent of the market. It is omitted.
+
+\paragraph{Reproducibility.} The Python environment is pinned (uv lock file). The fourth calibration and its
+experiments were run on a second machine with a newer NumPy; before running them, the third calibration's baseline
+equilibrium was recomputed there and matched the stored results to four decimals. Long runs
+save progress after each block of cells and resume where they stopped. All tables and in-text numbers are generated from
+result files by \texttt{code/paper\_tables.py}.

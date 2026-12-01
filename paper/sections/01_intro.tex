@@ -1,0 +1,112 @@
+\section{Introduction}\label{sec:intro}
+
+American electric vehicles are heavy. In model year (MY) 2024 the production-weighted mean battery-electric vehicle
+(BEV) built for the U.S.\ market had an EPA inertia weight of 5,000 pounds, about 650 pounds more than the average new
+vehicle, and it had gained 400 pounds in two years (Figure~\ref{fig:weight}). At a given footprint and body type, a BEV
+weighed about 600 pounds more than a gasoline vehicle. These were also the years of the most generous federal support
+for EVs, and much of that support depended, by design or by accident, on how large or heavy the vehicle was. This paper
+asks a positive question: how did U.S.\ rules price the size and weight of EVs between 2022 and 2025, and how much of
+the market's tilt toward large vehicles can they account for? I make no assessment of whether the rules were desirable.
+
+The rules fall into two groups. Some were \emph{slopes}, whose value changed continuously with size. The clean vehicle
+credit (\S30D) was a flat \$7,500, but from 2023 half of it required North American battery components and half
+qualifying critical minerals \citep{usc30d,treasury2023proposed}. Compliant cells cost more per kilowatt-hour, and a
+heavier vehicle needs a bigger battery for the same range, so the credit net of its compliance cost fell with size. The
+federal greenhouse gas (GHG) standards ran the other way: every BEV earned tradeable credit equal to its
+footprint-based target times its lifetime mileage, so larger vehicles, and especially those certified as light trucks,
+earned more \citep{ghgcfr}. Other rules were \emph{notches}, whose value jumped at a threshold. The credit's price cap
+was \$80,000 for vehicles labeled SUVs and \$55,000 for others. A business buyer could deduct the cost of an SUV or
+truck rated above 6,000 pounds of gross vehicle weight without the luxury-auto depreciation caps \citep{usc280f}, a
+line that battery weight brings within reach of mid-size electric SUVs. The car--light-truck line in the standards is
+itself partly a weight line \citep{cfr5235}. All of these ended or lost force in 2025--2026: the credits ended for
+vehicles acquired after September 30, 2025, CAFE civil penalties were set to zero, and the GHG standards were rescinded
+\citep{pl119_21,epa2026rescission}. The period studied is therefore a closed regime.
+
+The paper makes three contributions. First, it puts every rule on one scale: dollars per 1,000 pounds of inertia
+weight across MY2024 BEVs for the slopes, dollars per vehicle for the notches, and the marginal cost of weight as the
+yardstick (Table~\ref{tab:price}, Figure~\ref{fig:price}). A battery-cost relation estimated from MY2024 data---usable
+battery energy per mile of range rises by about 6.4 kWh per 100 miles per 1,000 pounds---says that an extra 1,000 pounds
+costs about \$1,890 in battery at 2024 prices. Against that, the clean vehicle credit's sourcing cost taxed weight at
+about \$380 per 1,000 pounds at an assumed \$20 per kWh compliance premium, and the GHG credit subsidized it at about
+\$300--450 at \$40 per ton, near observed trade prices, depending on the EV multiplier. At those values the two slopes
+nearly cancel, and the fall in battery prices from 2022 to 2024, which lowered the cost of weight by \$570 per 1,000
+pounds, was larger than either. GHG credit prices are not published, and compliance-cost estimates put the value of a credit at a few
+hundred dollars a ton \citep{linn2023comments}. But Tesla, which earned most of the credits and sold nearly all of
+them, received at most about \$100 per ton on average in 2021--2024, even counting all of its regulatory-credit
+revenue as GHG revenue. At that bound the standards slope is \$750--1,130 per 1,000 pounds and the net regulatory slope
+is about as large as the battery price fall. The notches were larger per
+vehicle: about \$560--840 for the light-truck class, \$1,700--3,000 in present value for a \$70,000 business purchase
+crossing 6,000 pounds GVWR in 2024 (\$3,700--6,400 after 100 percent bonus depreciation returned in 2025), and the full
+\$7,500 credit for a vehicle priced between \$55,000 and \$80,000 that was labeled an SUV.
+
+Second, the paper tests whether the largest notch moved anything. GVWR is a manufacturer's rating, not a measurement,
+so it can be set to clear a line. Using hand-collected MY2024 ratings for samples fixed in advance from EPA data, I
+find that ratings bunch just above 6,000 pounds: the 100-pound bin above the line holds three times as many
+model-ratings as the bins around it, and within 150 pounds of the line 32 of 47 ratings sit above it ($p=0.009$),
+including 8 of 9 among BEVs. Compact electric SUVs---the Audi Q4 e-tron, Mercedes EQB, Genesis Electrified GV70 and Chevrolet
+Equinox EV---are rated at 6,008--6,283 pounds, several at exactly the first multiple of five kilograms above the line,
+while the gasoline GV70 and Equinox are rated 330--1,800 pounds lower. Because these BEVs have no tailpipe standards and were
+certified as passenger cars, the other rules that turn at 6,000 pounds do not apply to them, which points to the
+business-depreciation line. By contrast, the class and footprint notches of the emissions standards, which require real
+redesign, did not move BEVs visibly: only 32 percent of BEV production was certified as light trucks, against 66 percent
+of all vehicles.
+
+Third, the paper translates the prices into sizes in two ways. On the intensive margin, a first-order hedonic
+argument turns each slope into a percentage change in weight, scaled by one unknown elasticity
+(Section~\ref{sec:sizes}); at trade-price credit values the regulatory slopes moved weight by less than 2 percent net, against about 12 percent for the battery price fall, whatever the elasticity. On the product-line margin, a vertical-differentiation model
+\citep{mussa1978monopoly} sorts any per-vehicle subsidy schedule by a single condition: the small vehicle's share rises
+if its subsidy is at least the large vehicle's and falls if the ratio of the two is below the ratio of their qualities
+(Proposition~\ref{prop:general}). The condition holds for any taste distribution with increasing virtual valuation
+and, for the instruments here, at every value of the taste for size. The clean vehicle credit net of its compliance cost
+falls on the small-favoring side; the GHG credit and cheaper batteries fall on the other. On this margin the flat part
+of the credit matters, so locally, at trade-price credit values, the credit is the largest of the three forces on the
+product mix, the reverse of the per-pound ranking. A calibrated model with two domestic manufacturers choosing
+lineups and a competitive import fringe confirms the signs: the clean vehicle credit raised the domestic small share
+from \domNC{} to \domACT{} percent in the 2024 regime, the final-assembly rule tilted the market toward large vehicles
+by removing the credit from mostly small imports, the standards gradient lowered the small share while a flat
+standards credit of the same level did not, and cheaper batteries lowered it. Because equilibrium lineups are discrete, that model is read for signs, not for which force was largest; its own
+decomposition ranks batteries far ahead of the credit, the reverse of the local ranking, because the battery fall moves
+the market across a lineup boundary. A map of the signs over nearby parameter values is in Section~\ref{sec:results}.
+
+The answer to the paper's question is therefore bounded. At credit values near observed trades, U.S.\ rules did not,
+on net, make EVs large through their continuous schedules; those roughly offset, and batteries and demand did the rest.
+At the upper bound on what credits sold for, the emissions standards outweighed the sourcing tax and the rules together
+pushed toward weight about as hard as cheaper batteries did. Either way, the rules put large implicit
+prices on particular weights and classes, and those prices were higher for EVs than the rules' authors would have
+anticipated for gasoline vehicles of the same size, because a battery adds weight without adding size.
+
+\paragraph{Related literature.}
+The paper connects three literatures. The first studies regulations whose stringency depends on a product attribute.
+\citet{ito2018economics} show that Japan's weight-based fuel economy standards induced bunching and raised vehicle
+weight, and \citet{whitefoot2012design} find that footprint-based U.S.\ standards create incentives to upsize vehicles;
+\citet{klier2012newvehicle} and \citet{jacobsen2013evaluating} study how firms trade vehicle characteristics against
+fuel economy under CAFE. Notched policies invite bunching \citep{sallee2012car,kleven2016bunching}.
+\citet{linn2023comments} estimates that, under the 2022 standards, enlarging a vehicle's footprint from 45 to 55 square
+feet was worth about \$2,700 in credits and reclassifying a car as a light truck about \$3,100, and notes that the
+incentive applies to plug-in vehicles as well; \citet{gillingham2022designing} and \citet{jenn2016alternative} show that
+multipliers and zero-emission accounting for EVs weaken the standards. I measure the size gradient of EV credits
+across the MY2024 fleet, add the tax and classification notches, and compare all of them with the cost of weight.
+
+The second literature studies EV subsidies. \citet{li2017market} and \citet{springel2021network} examine subsidy
+design with network effects; \citet{muehlegger2022subsidizing} and \citet{sallee2011surprising} study pass-through
+and incidence; \citet{xing2021what} ask what EVs replace; and \citet{lohawala2023roadblock} studies the
+per-manufacturer phase-out of the pre-IRA credit. \citet{allcott2024buyamerican} provide an ex post welfare analysis of
+the IRA credits with a demand system and price-setting firms with a fixed set of products; they find that the leasing
+loophole, which sidestepped the domestic content rules, generated negative domestic benefits. Their model holds
+lineups and attributes fixed by design; this paper studies those margins and uses their estimate of lease pass-through.
+\citet{barwick2024attribute} develop a theory of attribute-based subsidies with endogenous attributes and market power
+and apply it to China, where a range-based notched subsidy induced downsizing; they note that leading U.S.\ BEVs have
+much larger footprints than leading Chinese ones and attribute the difference to subsidy design. The measurements here suggest that the U.S.\ difference owes less to the continuous schedules than to batteries and demand.
+
+The third literature is the theory of quality choice and product lines
+\citep{mussa1978monopoly,gabszewicz1979price,shaked1982relaxing} and its empirical counterparts with endogenous product
+characteristics and fixed costs \citep{eizenberg2014upstream,wollmann2018trucks}, which build on differentiated-products
+demand \citep{berry1995automobile,anderson1992discrete}. Vehicle weight also matters for reasons outside this
+paper---heavier vehicles impose larger external accident costs \citep{anderson2014pounds}---which is one reason the
+implicit price that regulation put on it deserves attention.
+
+\paragraph{Roadmap.} Section~\ref{sec:rules} describes the rules and Section~\ref{sec:data} six facts from the data.
+Section~\ref{sec:price} prices a pound under each rule, Section~\ref{sec:responses} asks whether EVs moved to the
+thresholds, and Section~\ref{sec:sizes} translates prices into weights. Section~\ref{sec:mix} turns to the product
+line: an analytical benchmark, a calibrated model and its results. Section~\ref{sec:limits} discusses limitations and
+Section~\ref{sec:conclusion} concludes.

@@ -1,0 +1,59 @@
+\section*{Drafting notes for Derek (remove before submission)}
+\addcontentsline{toc}{section}{Drafting notes}
+{\small
+These flags mark places where writing the draft exposed something that deserves a second look. They also
+appear inline (orange boxes) where they bite. Set \texttt{\textbackslash showflagsfalse} in \texttt{main.tex} to hide them.
+Ordered by how much I think they matter.
+
+\begin{enumerate}[label=\textbf{F\arabic*.},leftmargin=2.2em]
+\item \textbf{Magnitudes are not usable; the 2024 checks miss.} The calibrated model hits the 2022 moments but
+predicts a 2024 small-EV share of 59\% (data 71\%) and an average price of \$62.2k (data \$55.5k). The battery-price response alone is more than twice the observed change. This is the discreteness problem (Section~\ref{sec:limits}). The draft is written
+for signs. If a referee wants magnitudes, the fix is structural (asymmetric firms, more firms, continuous attributes).
+\item \textbf{The import fringe is fragile in two ways.} (a) Its fitted markups (\$31k in 2022, \$19k in 2024) are
+not margins; they stand in for how many import models were available. (b) Within the single fringe brand, buyers
+sort purely by quality-for-price, so the import size mix flips abruptly when relative effective prices move (80\% small
+at one large-EV cap, 16\% at another). Splitting the fringe into a small-car importer and a large-car importer, each
+with its own logit draw, would smooth this and is a modest change.
+\item \textbf{Lease pass-through.} \citet{allcott2024buyamerican} estimate lease price declines of \$5,000 or more,
+implying \(\ell \gtrsim 0.67\); the baseline (0.5) should probably be re-set to about 0.7.
+\item \textbf{The propositions assume uniform tastes and one firm.} The calibrated model uses a rising taste
+density and logit competition. The striking ``a flat credit leaves large-EV sales unchanged'' result is exact only
+under uniform tastes. Extending the sign results to general (e.g., log-concave) taste distributions is likely
+doable but not done.
+\item \textbf{The range-need segment does nothing at the calibrated product specs.} In the data, small and large EVs
+have nearly the same label range (288 vs.\ 297 miles), so both clear the 280-mile threshold. The draft keeps the
+segment for completeness; it could be removed, or replaced by within-model range heterogeneity (trims).
+\item \textbf{The size-taste parameter \(\lambda\) is only loosely anchored.} The fitted value sits inside the range
+implied by \citet{greene2018consumer}, but both known biases point higher, and the footprint-based range (1.05--1.78)
+is inconsistent with the observed small share. The weight and footprint numbers still need checking against the
+published tables (review queue).
+\item \textbf{The \$55k car cap result reversed between calibrations.} Without the fringe (v4), a car-capped small EV
+was crowded out; with it (v5), the cap disciplines the small EV's price and raises domestic small sales. The direction
+depends on how far the small EV's unconstrained price sits above \$55k, which is exactly what MSRP data would show.
+\item \textbf{Two EPA sources disagree on the 2024 small share} (71\% in the Trends weight-class table, 73\% in the
+model-year file). The text uses 71\% so that 2022 and 2024 come from the same table.
+\item \textbf{The kWh-per-mile relation uses the unweighted fit} (intercept \(-2.0\)); the production-weighted fit has
+intercept \(-3.5\) with the same slope. The choice moves the small pack by about 5\%.
+\item \textbf{The margin moment overstates the markup.} Tesla's 26\% is a gross margin (cost of sales includes
+allocated fixed manufacturing cost), and Tesla's dominance cannot be represented in a symmetric duopoly. The fitted
+brand-taste scale (\$11k) is large.
+\item \textbf{Static lineups vs.\ a 2.7-year policy.} The credit regime lasted from August 2022 to September 2025,
+shorter than vehicle development cycles. The model treats lineups as flexible, so its results describe the direction
+in which lineup decisions were pushed, not what changed within MY2022--2024.
+\item \textbf{No welfare numbers, by design.} An NBER regulation audience may still expect incidence or fiscal cost.
+A table of consumer surplus, producer surplus and credit outlays per scenario would add information without
+recommending policy.
+\item \textbf{The scarcity supply curve is illustrative} (functional form and parameters), and firms are assumed to
+internalize their effect on the compliant-cell premium.
+\item \textbf{The 2022 regime is a simplification.} It gives imports the full pre-IRA credit all year, but the
+assembly rule removed the credit from imports for vehicles sold after August 16, 2022. Calendar 2022 mixes both regimes.
+\item \textbf{The calibration omits standards credits} (new, November 2026). They existed in both regimes; a re-fit would
+absorb part of the size taste. Section~\ref{subsec:standards} adds them to a model fitted without them.
+\item \textbf{Repositioning after Allcott et al.} The draft now frames itself as the product-line complement to their
+price-side analysis. A remaining gap in the novelty check: 2023--2026 AEA and NBER conference programs were only
+partly searched for papers on EV size and standards credits.
+\item \textbf{Data bug, fixed for Fact 5 only.} The processed BEV configuration file collapses configurations split
+across car and truck classes to one label, and omits the base Model X. Nothing else in the draft uses that label;
+the file should be repaired.
+\end{enumerate}
+}

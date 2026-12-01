@@ -1,0 +1,21 @@
+model,epa_my2024_production,kbb_cy2024_sales_est,ratio
+Tesla Model Y,280045,372613,0.75
+Tesla Model 3,118255,189903,0.62
+Hyundai Ioniq 5,50459,44400,1.14
+Honda Prologue,44994,33017,1.36
+Ford Mustang Mach-E,41321,51745,0.8
+Cadillac Lyriq,38037,28402,1.34
+Chevrolet Blazer EV,29840,23115,1.29
+Kia EV6,26354,21715,1.21
+BMW i4,25890,23403,1.11
+Ford F-150 Lightning,24394,33510,0.73
+Chevrolet Equinox EV,23699,28874,0.82
+Kia EV9,22993,22017,1.04
+Toyota bZ4X,20560,18570,1.11
+Tesla Model X,18895,19855,0.95
+BMW iX,18281,15383,1.19
+Audi Q8 e-tron,17360,7936,2.19
+Rivian R1S,14439,26934,0.54
+GMC Hummer EV,12236,13993,0.87
+Tesla Model S,10036,12426,0.81
+Rivian R1T,4246,11085,0.38

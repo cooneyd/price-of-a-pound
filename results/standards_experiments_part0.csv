@@ -1,0 +1,9 @@
+case,pc,ira,eq,code,small,dom_small,imp,imp_small,price,margin,units,robust,conv,flat
+pc0_ira,0,True,S+L|S+L,A:LS B:LS,0.5899,0.5311,0.2176,0.801,62.152,0.287,0.671,True,True,
+pc0_noira,0,False,S+L|S+L,A:ls B:ls,0.4748,0.3771,0.2379,0.788,61.3844,0.2533,0.6061,True,True,
+pc40_ira,40,True,S+L|S+L,A:LS B:LS,0.4829,0.4308,0.2176,0.6701,61.536,0.2934,0.6888,True,True,
+pc40_noira,40,False,S+L|S+L,A:ls B:ls,0.3811,0.2977,0.237,0.6494,60.5523,0.2599,0.6263,True,True,
+pc80_ira,80,True,S+L|S+L,A:LS B:LS,0.3946,0.3506,0.2177,0.5526,60.6202,0.301,0.7067,True,True,
+pc80_noira,80,False,L|L,A:l B:l,0.1283,0.0,0.2417,0.5311,60.7915,0.2606,0.6368,True,True,
+pc40_ira_flat,40,True,S+L|S+L,A:LS B:LS,0.5975,0.5392,0.2195,0.8051,60.735,0.2948,0.6879,True,True,True
+pc80_ira_flat,80,True,S+L|S+L,A:LS B:LS,0.5993,0.5397,0.2213,0.8091,59.3717,0.3026,0.7043,True,True,True

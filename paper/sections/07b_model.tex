@@ -1,0 +1,112 @@
+\subsection{A quantitative model}\label{sec:model}
+
+The quantitative model keeps the benchmark's vertical structure and adds four features: a taste distribution weighted
+toward high willingness to pay, brand preferences, a second domestic manufacturer with an endogenous lineup, and a
+competitive import fringe. Money is measured in thousands of dollars and the market has unit mass.
+
+\subsubsection{Products and costs}
+
+There are two vehicle types, small ($S$) and large ($L$), with label range $R_j$ (hundreds of miles) and inertia weight
+$z_j$ (thousands of pounds) taken from the MY2024 data (Fact~2). Battery energy is
+\begin{equation}\label{eq:kwh}
+e_j = k(z_j)\, R_j, \qquad k(z) = 6.42\, z - 2.2,
+\end{equation}
+usable kWh per 100 label miles, estimated across MY2024 configurations (Fact~3, Figure~\ref{fig:kwh}). Marginal cost is
+\begin{equation}\label{eq:cost}
+c_j = b_0 + b_1 z_j + p_b\, e_j ,
+\end{equation}
+where $p_b$ is the battery price per kWh. Every seller of vehicle $j$---domestic or imported, since importers are
+regulated manufacturers too---also earns a GHG standards credit $r_j$ per vehicle, which enters as a reduction in
+marginal cost. In the baseline $r_j$ is the MY2024 mean credit of small or large BEVs (35.0 and 50.1 tons) at \$40 per
+ton, \$1,400 and \$2,000; Section~\ref{subsec:standards} varies it. A compliant vehicle also pays the compliance premium $\delta$ per kWh. When
+compliant cells are plentiful, $\delta = \delta_0$; when they are scarce, the premium rises with the total compliant
+battery energy $Q$ bought in the market,
+\begin{equation}\label{eq:premium}
+\delta(Q) = \delta_0 + \bar s\,(Q/\bar K)^{g},
+\end{equation}
+where $\bar K$ scales the supply of compliant cells and $g$ its curvature. Each domestic firm accounts for the effect
+of its own purchases on the common premium. A hard capacity constraint on compliant cells, the natural alternative,
+produces price cycles without a pure-strategy equilibrium under competition (Appendix~\ref{app:computation}).
+
+\subsubsection{Consumers}
+
+Consumer $i$ has a taste for quality $\theta_i \in [0,\bar\theta]$ with distribution $F(\theta) = (\theta/\bar\theta)^a$,
+$a>1$, which places more mass on high willingness to pay; this is meant to reflect that EV buyers have been
+concentrated at high incomes \citep{borenstein2025distributional}. Quality is
+\begin{equation}\label{eq:quality}
+q_j = \kappa\,(R_j + \lambda z_j),
+\end{equation}
+where $\lambda$ is the value of 1,000 pounds of size in units of 100 label miles of range and $\kappa$ normalizes the
+quality of the large vehicle to a fixed value. (An earlier version also had a segment of buyers who needed a minimum
+range; at the data's ranges, 289 and 299 miles, it was inactive and is dropped.)
+
+Vehicles are sold by brands $b \in \{A, B, F\}$: two domestic manufacturers and an import fringe. Consumer $i$ facing
+brand $b$'s lineup values the best vehicle it offers,
+\[
+v_{ib} = \max_{j \in \mathcal{J}_b} \left( \theta_i q_j - \tilde p_{bj} \right),
+\]
+where $\tilde p_{bj}$ is the effective price after any credit, and chooses among brands and the outside option with
+logit brand shocks of scale $\mu$:
+\begin{equation}\label{eq:logit}
+\Pr(i \text{ buys from } b) = \frac{\exp(v_{ib}/\mu)}{1 + \sum_{b'} \exp(v_{ib'}/\mu)} .
+\end{equation}
+Within a brand, choice is purely vertical; across brands, the logit term generates the markups that a symmetric
+vertical duopoly would otherwise compete away \citep{anderson1992discrete}. As $\mu \to 0$ the model returns to pure
+vertical differentiation.
+
+\subsubsection{Domestic firms}
+
+Two symmetric domestic firms play a two-stage game. In the first stage each chooses a lineup
+$\mathcal{J}_b \in \{\{S\},\{L\},\{S,L\}\}$, paying a fixed cost $F$ per vehicle offered. In the second stage each
+chooses, for every vehicle in its lineup, a sticker price $p_{bj}$ and whether to comply with the sourcing rules. A
+compliant vehicle priced at or below its cap $\bar p_j$ carries the credit $\tau$, so $\tilde p_{bj} = p_{bj} - \tau$.
+A non-compliant vehicle, or one priced above its cap, can still carry the commercial credit when it is leased, which has
+no sourcing rule, cap or income limit; its buyers receive the expected value $\tau_0 = \ell\,\pi_{\text{lease}}\,\tau$,
+so $\tilde p_{bj} = p_{bj} - \tau_0$, with $\pi_{\text{lease}}$ the share of buyers who lease. I set
+$\pi_{\text{lease}} = 0.4$: leases rose from 9 percent of new-EV acquisitions at the end of 2022 to more than half at the
+end of 2024, and 0.4 is a rough average over MY2023--2024 \citep{wards2025lease,experian2025lease}. Firm $b$'s profit is
+\[
+\pi_b = \sum_{j \in \mathcal{J}_b} \bigl(p_{bj} - c_j - \delta\, e_j\, \mathbb{1}[\text{$j$ compliant}]\bigr)\, D_{bj}
+- F\,|\mathcal{J}_b| .
+\]
+The fixed cost $F$ is small (\$100 per vehicle offered in a unit-mass market), so a firm that offers both vehicles
+can always price one of them out of the market. The lineup stage therefore works mainly as a commitment device that
+selects among price equilibria rather than as a costly entry decision; this is one source of the discreteness discussed
+in Section~\ref{sec:calibration}. The second-stage equilibrium is a pure-strategy Nash equilibrium in prices and compliance choices; the first stage is a
+pure-strategy Nash equilibrium of the $3\times 3$ lineup game given second-stage payoffs. When a symmetric
+second-stage game has an asymmetric equilibrium (for example, one firm complies and the other does not), its mirror
+image is also an equilibrium; I count a lineup profile as an equilibrium if it is supported when each deviation is met
+by the continuation least favorable to the deviator, and report whether it also survives the most favorable one
+(Appendix~\ref{app:computation}).
+
+\subsubsection{The import fringe}
+
+The fringe sells both vehicle types at a tariff-inclusive cost plus a markup,
+\[
+p_{Fj} = (1+t)\, c_j + m_j, \qquad m_L = m_S + \Delta m ,
+\]
+and does not respond strategically. The fringe does not buy compliant cells. Its buyers receive a credit that depends
+on the regime: in the pre-IRA regime, the full $\tau$ (the pre-IRA credit was available to vehicles from manufacturers
+that had not reached the 200,000-vehicle cap, and I assume the importing manufacturers had not); under the IRA, imports fail the assembly rule, and their buyers receive
+$\ell\tau$ through the leasing route, which has no price cap, where $\ell \in [0,1]$ is the share of the lessor's
+credit that reaches the consumer. (Import buyers are treated as all leasing; the fitted import markup absorbs any
+difference.) \citet{allcott2024buyamerican} estimate that relative lease prices of
+vehicles excluded by the assembly rule fell by \$5,000 or more, which implies $\ell$ of at least two thirds; I set
+$\ell = 0.7$. The markup level $m_S$ is best read as an index of import
+availability---how many attractive import models were on offer---rather than a margin; I allow it to differ between
+2022 and 2024 because the set of imported models grew.
+
+\subsubsection{Regimes}
+
+I use two regimes. In the \emph{2022 regime}, the battery price is \$130 per kWh, domestic vehicles carry no credit
+(the domestic volume was dominated by Tesla and GM, whose buyers had lost the pre-IRA credit), and imports carry the full
+\$7,500. In the \emph{2024 regime}, the battery price is \$100 per kWh, scaling the 2022 value by the 24 percent decline
+in BloombergNEF's pack price; domestic vehicles can carry the credit subject to the sourcing rules and caps, and imports
+receive $\ell\tau$ through leasing, with $\ell = 0.7$; non-compliant domestic vehicles receive $\tau_0$. In both
+regimes the credit is available to every buyer: the \S30D income limits are ignored. Because high-$\theta$ buyers, who
+sort into the large vehicle, are the ones most likely to exceed the limits, ignoring them overstates the purchase
+credit's value to large-vehicle buyers and so understates its tilt toward small vehicles; leasing, which escaped the
+limits, offsets part of that.
+
+Both regimes are simplifications: imports lost the credit for vehicles sold after August 16, 2022, and
+some 2022 domestic vehicles from manufacturers below the 200,000-vehicle cap still carried the pre-IRA credit.

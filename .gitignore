@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+# Office lock files (Excel/Word create these while a file is open)
+~$*
+.~lock.*#
+# LaTeX build products (final PDF is built in Overleaf)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# Python environments (kept outside the project; see README)
+.venv/
+
+# Resumable-run progress files (code/model/checkpoint.py)
+*.partial.pkl

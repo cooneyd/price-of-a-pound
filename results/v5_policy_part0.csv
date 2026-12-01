@@ -1,0 +1,11 @@
+case,capS,capL,eq,code,small,dom_small,imp,imp_small,price,margin,units,robust,conv,tau,fr_credit,scar_mode,scar_K,scar_s,scar_g,pb
+cap_S80_L65,80.0,65.0,S|S,A:S B:S,1.0,1.0,0.2239,1.0,58.2508,0.3015,0.6697,True,True,,,,,,,
+cap_S80_L65,80.0,65.0,S+L|S+L,A:LS B:LS,0.5744,0.476,0.1877,1.0,60.5729,0.2622,0.6891,True,True,,,,,,,
+cap_S80_L75,80.0,75.0,S+L|S+L,A:LS B:LS,0.5899,0.5311,0.2176,0.801,62.1502,0.287,0.671,True,True,,,,,,,
+nocredit_S80,80.0,,S+L|S+L,A:ls B:ls,0.4748,0.3771,0.2379,0.788,61.3844,0.2533,0.6061,True,True,0.0,0.0,,,,,
+cap_S55_L70,55.0,70.0,S+L|S+L,A:LS B:LS,0.6351,0.6087,0.1352,0.8038,59.2682,0.2579,0.6904,True,True,,,,,,,
+cap_S55_L80,55.0,80.0,S+L|S+L,A:LS B:LS,0.5377,0.6091,0.159,0.1599,60.4178,0.2577,0.692,True,True,,,,,,,
+scar_K50_g1,,,S|S+L,A:S B:lS,0.7505,0.7371,0.2996,0.7818,62.623,0.3216,0.6266,True,True,,,internal,50.0,0.1,1.0,
+scar_K25_g1,,,S+L|S+L,A:lS B:lS,0.5015,0.3796,0.2953,0.7922,63.0597,0.2807,0.6251,True,True,,,internal,25.0,0.1,1.0,
+scar_K12_g1,,,S+L|S+L,A:lS B:ls,0.4789,0.3448,0.2995,0.7923,62.2086,0.262,0.6223,True,True,,,internal,12.0,0.1,1.0,
+pb130_nocredit,,,S|S,A:s B:s,1.0,1.0,0.247,1.0,58.9242,0.2618,0.5716,True,True,0.0,0.0,,,,,0.13

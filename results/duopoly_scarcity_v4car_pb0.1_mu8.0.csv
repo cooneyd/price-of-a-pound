@@ -1,0 +1,11 @@
+mu,calib,pb,timing,cell,capL,tau,scar_K,scar_g,scar_s,n_equilibria,action_A,action_B,lineup_A,lineup_B,code,S,L,small_share,Q_comp_kwh,premium_per_kwh,profit_A,profit_B,converged,iters,A_S_price,A_S_comp,A_L_price,A_L_comp,B_S_price,B_S_comp,B_L_price,B_L_comp,units,eq_robust_selection,eq_reliable,mono_lineup,mono_code,mono_units,mono_small_share,mono_Q,mono_premium,mono_converged
+8.0,v4car,0.1,joint,no policy,80.0,0.0,,,,1,S+L,S+L,S+L,S+L,A:ls B:ls,0.1981,0.367,0.3506,0,0.02,3.5141,3.5141,True,5,54.23,0,63.11,0,54.23,0,63.11,0,0.5651,True,True,S+L,A:ls,0.3479,0.3437,0,0.02,True
+8.0,v4car,0.1,joint,plentiful,80.0,7.5,,,,1,S+L,S+L,S+L,S+L,A:LS B:LS,0.3721,0.2912,0.561,61.45,0.02,3.8807,3.8807,True,3,55.0,1,64.6,1,55.0,1,64.6,1,0.6633,True,True,L,A:L,0.3773,0.0,42.24,0.02,True
+8.0,v4car,0.1,joint,K50_g1,80.0,7.5,50,1,0.1,1,S+L,S+L,S+L,S+L,A:Ls B:ls,0.2513,0.312,0.4461,14.09,0.0482,3.7837,3.6052,True,5,54.14,0,71.4,1,54.39,0,63.31,0,0.5633,True,True,S+L,A:Ls,0.346,0.6118,15.04,0.0501,True
+8.0,v4car,0.1,joint,K50_g3,80.0,7.5,50,3,0.1,0,none,none,,,,,,,,,,,,,,,,,,,,,,,,S+L,A:Ls,0.3472,0.3621,24.79,0.0322,True
+8.0,v4car,0.1,joint,K25_g1,80.0,7.5,25,1,0.1,2,L,S+L,L,S+L,A:l B:Ls,0.2075,0.3455,0.3752,7.92,0.0517,3.6196,3.6112,True,5,,,63.37,0,54.08,0,72.1,1,0.553,False,True,S+L,A:ls,0.3479,0.3437,0,0.02,True
+8.0,v4car,0.1,joint,K25_g1,80.0,7.5,25,1,0.1,2,S+L,L,S+L,L,A:Ls B:l,0.2075,0.3455,0.3752,7.92,0.0517,3.6112,3.6196,True,5,54.08,0,72.1,1,,,63.37,0,0.553,False,True,S+L,A:ls,0.3479,0.3437,0,0.02,True
+8.0,v4car,0.1,joint,K25_g3,80.0,7.5,25,3,0.1,1,S+L,S+L,S+L,S+L,A:Ls B:ls,0.2583,0.3045,0.459,13.18,0.0346,3.9413,3.62,True,6,54.16,0,71.53,1,54.42,0,63.34,0,0.5628,True,True,S+L,A:Ls,0.3461,0.6519,13.49,0.0357,True
+8.0,v4car,0.1,joint,K12_g1,80.0,7.5,12,1,0.1,1,S+L,S+L,S+L,S+L,A:ls B:ls,0.1981,0.367,0.3506,0,0.02,3.5141,3.5141,True,5,54.23,0,63.11,0,54.23,0,63.11,0,0.5651,True,True,S+L,A:ls,0.3479,0.3437,0,0.02,True
+8.0,v4car,0.1,joint,K12_g3,80.0,7.5,12,3,0.1,1,S+L,S+L,S+L,S+L,A:Ls B:ls,0.315,0.2468,0.5608,6.67,0.0372,3.6422,3.6738,True,5,54.13,0,72.3,1,54.52,0,63.47,0,0.5618,True,True,S+L,A:ls,0.3479,0.3437,0,0.02,True
+8.0,v4car,0.1,joint,K25_g1_cap65,65.0,7.5,25,1,0.1,1,S+L,S+L,S+L,S+L,A:ls B:ls,0.1981,0.367,0.3506,0,0.02,3.5141,3.5141,True,5,54.23,0,63.11,0,54.23,0,63.11,0,0.5651,True,True,S+L,A:ls,0.3479,0.3437,0,0.02,True

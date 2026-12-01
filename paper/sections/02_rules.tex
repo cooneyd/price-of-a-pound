@@ -1,0 +1,123 @@
+\section{The Rules That Priced Size}\label{sec:rules}
+
+Between 2022 and 2025 several federal rules made the value of an electric vehicle to its buyer or its manufacturer
+depend on how large or heavy it was. None of them was written as a policy on EV size, and some predate EVs. Table~\ref{tab:rules}
+lists them by the attribute that triggers them: battery energy, footprint, regulatory class and gross vehicle weight
+rating (GVWR, the maximum loaded weight the manufacturer rates the vehicle for, which for a passenger vehicle is
+roughly curb weight plus payload). This section describes each in turn; Section~\ref{sec:price} puts a dollar value on
+each.
+
+\begin{table}[t]\centering\small
+\caption{Federal rules whose value depended on a light-duty EV's size, weight or class, 2022--2025}\label{tab:rules}
+\begin{threeparttable}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{7.8cm}}
+\toprule
+Rule & Trigger & What changes at or along the trigger \\
+\midrule
+\S30D sourcing (from April 2023) & battery energy & Credit of up to \$7,500 requires North American battery components and qualifying critical minerals; compliant cells cost more per kWh, so the credit's net value falls with battery size. \\
+\S30D MSRP cap & class & Credit only below \$80,000 for SUVs, vans and pickups, \$55,000 for other vehicles; class from the EPA label size class. \\
+\S45W & GVWR 14,000 lb & Commercial credit capped at \$7,500 below 14,000 lb GVWR, \$40,000 above; available to lessors without the \S30D conditions. \\
+\S280F and \S168(k) & GVWR 6,000 lb & Luxury-auto depreciation caps apply to trucks, vans and SUVs only at or below 6,000 lb GVWR (cars: unloaded weight); above it, bonus depreciation is uncapped. \\
+GHG standards (to 2026) & footprint, class & Credit per BEV = footprint-based target $\times$ lifetime miles; truck curve higher; 1.5 multiplier MY2023--24. \\
+Light-truck definition & GVWR 6,000 lb, design & Off-highway route requires 4WD \emph{or} GVWR above 6,000 lb, plus four of five angle and clearance criteria. \\
+CAFE & footprint, class & Footprint-based mpg targets on the same classes; civil penalties set to \$0 from 2025. \\
+Light/medium-duty line & GVWR 8,500/10,000 lb & Medium-duty passenger vehicles (8,501--10,000 lb) remain in the light-duty programs; heavier pickups and vans do not. \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Sources: 26 U.S.C.\ \S\S30D, 45W, 168(k), 179(b)(5), 280F(d)(5); IRS Notice 2023-16; Rev.\ Proc.\ 2024-13; 40 CFR 86.1818-12, 86.1865-12, 86.1866-12, 600.315-08; 49 CFR 523.2, 523.5; Public Law 119-21; 91 FR 7686. Details and dates in the text.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{The clean vehicle credit}
+
+Before the Inflation Reduction Act (Public Law 117-169), the federal credit for new plug-in vehicles was worth up to
+\$7,500 and phased out once a manufacturer had sold 200,000 qualifying vehicles; Tesla's and General Motors' buyers lost
+it in 2019 and 2020. The IRA rewrote \S30D. Vehicles sold after August 16, 2022 had to undergo final assembly in North
+America. For vehicles placed in service after April 17, 2023, the credit was split into two halves of \$3,750: one
+required that the value share of battery components manufactured or assembled in North America reach an applicable
+percentage (50 percent in 2023, 60 percent in 2024 and 2025), the other that the value share of critical minerals
+extracted or processed in the United States or a free-trade-agreement country, or recycled in North America, reach its
+own percentage (40 percent in 2023, 50 percent in 2024, 60 percent in 2025) \citep{usc30d,treasury2023proposed}.
+Batteries with components from a ``foreign entity of concern'' were excluded from 2024, and those with such critical
+minerals from 2025 \citep{treasury2024td9995}. The credit applied only below MSRP caps of \$80,000 for vans, SUVs and
+pickups and \$55,000 for other vehicles, with the class taken from the vehicle's EPA fuel economy label size class
+\citep{irs2023notice16}, and only for buyers below income limits. The 200,000-vehicle cap was repealed for vehicles
+sold after 2022. Public Law 119-21 ended the credit for vehicles acquired after September 30, 2025 \citep{pl119_21}.
+
+Two features matter for size. First, the sourcing conditions are met cell by cell: a manufacturer that wants the credit
+buys more expensive compliant cells for the whole pack, so the cost of qualifying rises with battery energy while the
+credit does not. Net of that cost the credit is worth $\tau - \delta e$ for a vehicle with an $e$-kWh battery, where
+$\delta$ is the compliance premium per kWh, and it falls with size. Second, the MSRP cap depends on the label class,
+and the EPA size classes for SUVs and pickups are themselves defined by GVWR (below 6,000 pounds, ``small''; 6,000 to
+10,000 pounds for SUVs and to 8,500 pounds for pickups, ``standard''; \citealp{epa600315}). Any vehicle labeled an SUV,
+including small crossovers, faces the \$80,000 cap.
+
+The commercial clean vehicle credit (\S45W) paid up to \$7,500 for vehicles below 14,000 pounds GVWR and up to \$40,000
+above \citep{usc45w}. No light-duty EV sits near 14,000 pounds, so this step does not bear on passenger EVs, but
+\S45W mattered in another way: a lessor could claim it without meeting the assembly, sourcing, price or income
+conditions of \S30D, and was not required to pass it on. Leasing was therefore a route by which vehicles that failed
+those conditions, including imports, could still carry a credit. Both \S45W and \S30D ended for vehicles acquired
+after September 30, 2025.
+
+\subsection{Business depreciation and the 6,000-pound line}
+
+Section 280F caps the annual depreciation deductions on a business ``passenger automobile'', defined as a four-wheeled
+vehicle rated at 6,000 pounds or less of unloaded gross vehicle weight or, for a truck or van, of gross vehicle weight
+\citep{usc280f}. For vehicles placed in service in 2024 the caps were \$20,400 in the first year (with bonus
+depreciation), \$19,800 in the second, \$11,900 in the third and \$7,160 thereafter \citep{revproc202413}. SUVs above 6,000 pounds GVWR fall outside the caps
+as trucks do: \S179(b)(5) limits the expensing election for SUVs ``not subject to section 280F'' and rated up to 14,000
+pounds (\$30,500 in 2024), a category that exists because such SUVs escape the caps, and the limit does not apply to
+bonus depreciation \citep{usc179}. The bonus depreciation
+rate was 80 percent for property placed in service in 2023 and 60 percent in 2024; Public Law 119-21 restored a
+permanent 100 percent rate for property acquired after January 19, 2025 \citep{revproc202413,irs2025bonus}. For a
+business buyer, then, the tax value of a vehicle jumps when its GVWR crosses 6,000 pounds. The provision predates EVs; EVs reach the line at smaller sizes because
+they are heavy. Tesla confirmed in
+2015 that the Model X's GVWR would exceed 6,000 pounds, and the trade press reported its eligibility
+\citep{insideevs2015modelx}.
+
+\subsection{The emissions standards}
+
+From MY2012 the EPA light-duty GHG standards and NHTSA's CAFE standards set each manufacturer's requirement as the
+production-weighted average of footprint-based targets, with separate curves for cars and light trucks. For GHG, a
+manufacturer's credit or debit in metric tons is (target $-$ achieved emissions) $\times$ production $\times$ lifetime
+miles $/10^6$, with lifetime miles of 195,264 for cars and 225,865 for light trucks, and credits can be banked and
+traded \citep{ghgcfr}. A BEV counts as zero grams per mile, so each one earns its target times lifetime miles. For
+MY2024 the car target rises from 138.6 g/mi at 41 square feet to 189.5 g/mi at 56 square feet and is flat beyond; the
+light-truck target rises from 172.1 to 296.5 g/mi, flattening at 74 square feet. BEVs counted 1.5 times in MY2023--2024,
+subject to a cumulative cap of 10 g/mi; there was no EV multiplier in MY2022. Credit prices are not published. Early
+trades implied about \$36--63 per ton \citep{leard2017newmarkets}, and Tesla's filings implied about \$35 per ton in
+MY2016 \citep{ori2018epic}. Valuations based on compliance costs can be much higher: \citet{linn2023comments} values
+the 2022 incentives to enlarge a car from 45 to 55 square feet and to reclassify a car as a light truck at about
+\$2,700 and \$3,100 per vehicle, which at the MY2024 curves imply roughly \$230--410 per ton. Tesla's own sales bound
+what the market actually paid. Tesla earned 75 million tons of GHG credits in MY2021--2023 and held only 0.3 million
+after MY2023 \citep{epa2022trends,epa2024trends}; its revenue from all regulatory credits---GHG, fuel economy,
+state zero-emission-vehicle and foreign credits together---was \$7.8 billion in 2021--2024
+\citep{tesla2021tenk,tesla2023tenk,tesla2024tenk}. Even if every dollar came from GHG credits, Tesla received at most
+about \$104 per ton on average. A manufacturer that can buy or sell credits values the marginal ton at the market price,
+so I use \$40 per ton as the central value and \$100 per ton as an upper bound; values near compliance-cost estimates
+are not consistent with what the largest seller was paid. In February 2026 EPA rescinded the vehicle GHG
+standards, including averaging, banking and trading \citep{epa2026rescission}; the 2025 budget law had already set CAFE
+civil penalties to zero \citep{pl119_21}. I measure the GHG side, where the dependence on size and class is explicit;
+CAFE follows the same footprint and class logic through mpg targets.
+
+Whether a vehicle is a car or a light truck is itself partly a matter of weight. Under 49 CFR 523.5, a vehicle
+qualifies as a light truck through its design (for example, three rows of seats that fold flat, or an open bed) or
+through off-highway capability, which requires four-wheel drive \emph{or} a GVWR above 6,000 pounds, together with at
+least four of five geometric criteria (approach, breakover and departure angles, running clearance, axle clearance)
+\citep{cfr5235}. Finally, the light-duty programs cover vehicles up to 8,500 pounds GVWR and medium-duty passenger
+vehicles up to 10,000 pounds; heavier pickups and vans are regulated as heavy-duty vehicles \citep{cfr5232}. The first GMC Hummer EV
+pickups, with a preliminary GVWR of 10,400 pounds, were sold in that category and without an EPA range rating
+\citep{motorauthority2021hummer}. Several large electric pickups and SUVs sit in the medium-duty passenger
+class (Section~\ref{sec:data}).
+
+\subsection{What the rules have in common}
+
+Every rule above is a per-vehicle payment, positive or negative, whose amount depends on an attribute correlated with
+size. Two kinds of schedule appear. The sourcing cost and the footprint targets are \emph{slopes}: their value changes
+continuously with battery energy or footprint. The class lines, the 6,000-pound line and the price caps are
+\emph{notches}: their value jumps at a threshold \citep{sallee2012car,kleven2016bunching}. The economics of each kind
+are familiar from attribute-based regulation \citep{ito2018economics}. What is new for EVs is that weight is no longer a
+by-product of size alone: a battery adds hundreds of pounds without adding space, so weight-based thresholds written for
+gasoline trucks bind on mid-size electric SUVs.

@@ -1,0 +1,5 @@
+stage2 lam 0.294 mu 11.0 b0 19.0 gap 1.0: m24 22.50 hit True S+L|S+L imp 0.221 imp_small 0.593 small 0.538 price 61.8
+stage2 lam 0.294 mu 11.0 b0 19.0 gap 1.5: m24 22.50 hit True S+L|S+L imp 0.218 imp_small 0.706 small 0.561 price 61.6
+stage2 lam 0.294 mu 11.0 b0 19.0 gap 2.0: m24 22.50 hit True S+L|S+L imp 0.217 imp_small 0.823 small 0.585 price 61.4
+stage2 lam 0.294 mu 11.0 b0 19.0 gap 2.5: m24 22.50 hit True S+L|S+L imp 0.216 imp_small 0.941 small 0.610 price 61.2
+DONE

@@ -1,0 +1,58 @@
+\section{Data Construction}\label{app:data}
+
+\paragraph{The BEV configuration file.} The MY2024 fuel economy and technology file has one row per manufacturer,
+compliance category, carline, model type, base level, emissions vehicle class and fuel-economy unit. BEV rows are those
+whose only fuel is electricity and that are not hybrids; I keep the kWh-per-100-miles row. A model type certified in
+both compliance categories (the Model Y Long Range AWD: 139,779 as cars, 33,468 as light trucks) appears once per
+category with its own production, and both rows are kept. A model type spanning two base levels (the Ioniq 5 Long
+Range AWD at 4,500 and 5,000 pounds) repeats its total on each row; the total is split in proportion to the
+carline--base-level GHG volumes. A base level certified in two emissions classes (some F-150 Lightning trims, LDT4 and
+MDPV) is counted once. The result has 268 rows and 1,064,109 units; for the 245 carlines whose names match the
+footprint file exactly, production agrees with the footprint file's GHG production to within 40 units in total.
+Maserati and VinFast (very small volumes) are excluded, and one unit error in the file (the Audi Q4 40 e-tron's
+energy-consumption and MPGe values are swapped) is corrected in code. An earlier version of this file, used in previous
+drafts, double-counted model types with two base levels, dropped configurations with a blank consumption field (the
+base Model X among them), and collapsed configurations certified in both categories into one; correcting it changed
+the MY2024 small share from 73 to 71 percent and the large-vehicle specifications by less than 1 percent.
+
+\paragraph{All light-duty vehicles.} The GVWR and weight-premium facts use every MY2024 model type (14.8 million units)
+with the same production rules. Footprint is the production-weighted footprint of the matching carline in the
+footprint file, matched by manufacturer, compliance category and carline name (exact, else the longest contained
+name); every unit is matched.
+
+\paragraph{GVWR.} Two fields bound GVWR. The EPA size class for SUVs and pickups is ``small'' below 6,000 pounds and
+``standard'' at or above (40 CFR 600.315-08), based on the product line's characteristic GVWR. The emissions vehicle
+class is LDT1 or LDT2 at or below 6,000 pounds, LDT3 or LDT4 above, and MDPV at 8,501--10,000 pounds; the passenger-car
+class (LDV) carries no GVWR information. The stricter reading counts a configuration above 6,000 pounds if its size
+class is standard and its emissions class is not LDT1 or LDT2; the looser, if either field says so. The two fields
+contradict each other for 8.9 percent of BEV production (for example, GM's Equinox, Blazer and Lyriq are small SUVs by
+size class and LDT3 or LDT4 by emissions class) and 8.4 percent of other vehicles.
+
+\paragraph{Hand-collected GVWR ratings.} For the bunching test of Section~\ref{sec:responses}, MY2024 GVWR by trim
+was taken from the iSeeCars specification pages (field ``Weight Rating''), which report the manufacturer's rating; the
+Chevrolet Blazer EV AWD value (6,504 pounds) matches the Washington State Department of Enterprise Services vehicle
+specification for the same configuration. The samples were fixed from the EPA MY2024 data before collection: BEV SUVs
+and pickups with at least 1,000 units (35 models; ratings found for 24; none found for the Mustang Mach-E, Subaru
+Solterra, Acura ZDX, Jaguar I-Pace, Jeep Wagoneer S, Mercedes EQS and EQE SUVs, Porsche Macan Electric, Volvo XC40 and
+C40 Recharge, and Genesis GV60), and non-BEV SUV, pickup and van families with footprints of 52--62 square feet and at least 15,000
+units (47 models; no rating for the Acura MDX). Trims sharing a rating are one observation. The gasoline GV70, Tiguan
+and Equinox were added afterward as descriptive comparisons and are not in the tests. The pre-specification, data and
+code are in \texttt{notes/project-log.md}, \texttt{data/hand/gvwr\_my2024.csv} and
+\texttt{code/analysis/gvwr\_bunching.py}.
+
+\paragraph{Battery capacities.} The 25 most-produced packs (84 percent of MY2024 BEV production) were matched to usable
+capacities from manufacturer figures reported in the press and from third-party specification sites. Two packs are
+derived from EPA battery fields rather than reported (the 2024 U.S.\ Model Y RWD and the Hummer EV). Usable kWh per 100
+label miles is regressed on inertia weight across 145 configurations (excluding configurations whose EPA battery fields
+are assigned from another pack). The unweighted fit, $-2.2 + 6.42z$, is used; the production-weighted fit has slope
+6.42 and intercept $-3.7$. The Model X pack, newly in the top 25 after the file was corrected, has not been reviewed and
+is not in the fit.
+
+\paragraph{Imports.} The weight profile of imports (Figure~\ref{fig:imports}) uses EPA's CAFE domestic/import code. The
+import share of sales uses Kelley Blue Book's model-level sales estimates for 2022--2024, with models classified as
+imports if they are not on DOE's list of vehicles assembled in North America or, for later years, if their plant was
+outside North America.
+
+\paragraph{Weight premium.} The regression in Fact~4 is a production-weighted least squares fit of inertia weight on
+footprint, a BEV indicator and an SUV/pickup/van indicator across all MY2024 model types: inertia weight $= -470 +
+85 \times$ footprint $+ 608 \times$ BEV $+ 526 \times$ SUV/pickup.

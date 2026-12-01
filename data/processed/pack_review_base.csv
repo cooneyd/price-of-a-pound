@@ -1,0 +1,26 @@
+pack_id,mfr,epa_ah,epa_volts,epa_ah_x_v_kwh,prod_share,rank_2024,epa_ranges_mi,models
+P01,Hyundai Motor Company,111.2,697.0,77.5,0.0628,2,168 235 236 248 260 264 270 294 303 305 316 361,Ioniq 5 Long range RWD; Ioniq 5 Long range AWD; Ioniq 6 Long range AWD (20'' Wheels); Ioniq 6 Long range RWD (20'' Wheels); Electrified GV70; Ioniq 6 Long range RWD (18'' Wheels); GV60 Advanced (20'' Wheels); GV60 Performance
+P02,"Tesla, Inc.",235.0,355.0,83.4,0.2043,1,279 308,Model Y Long Range AWD; Model Y Performance AWD; Model Y Long Range AWD-I
+P03,"Tesla, Inc.",189.0,352.0,66.5,0.0589,3,260 320,Model Y Long Range RWD; Model Y RWD
+P04,"Tesla, Inc.",173.0,348.0,60.2,0.058,4,272 363,Model 3 RWD; Model 3 Long Range RWD
+P05,"Tesla, Inc.",230.0,354.0,81.4,0.0531,5,303 341,Model 3 Long Range AWD-E; Model 3 Performance AWD; Model 3 Long Range AWD
+P06,General Motors LLC,298.0,335.0,99.8,0.0479,6,279 285 319,BLAZER EV AWD; EQUINOX EV FWD; EQUINOX EV AWD
+P07,"American Honda Motor Co., Inc.",298.0,336.0,100.1,0.0423,7,273 281 296,Prologue AWD; Prologue FWD
+P08,Ford Motor Company,288.0,404.0,116.4,0.0269,8,265 280 300 320,MUSTANG MACH-E AWD EXTENDED; MUSTANG MACH-E RWD EXTENDED; MUSTANG MACH-E GT; MUSTANG MACH-E RALLY
+P09,Kia Corporation,111.2,697.0,77.5,0.0241,9,218 252 282 310,EV6 Long Range RWD; EV6 Long Range AWD (19'' Wheels); EV6 Long Range AWD (20'' Wheels); EV6 AWD GT
+P10,General Motors LLC,297.9,400.0,119.2,0.022,10,273 307,LYRIQ AWD; BLAZER EV AWD
+P11,Kia Corporation,180.9,552.0,99.9,0.0209,12,270 280 304,EV9 Long Range AWD; EV9 Long Range AWD GT-Line; EV9 Long Range RWD
+P12,BMW,210.6,399.0,84.0,0.0199,13,252 270 276 278 283 295 301,i4eDrive35GranCoupe(18'' Wheels); i4eDrive35GranCoupe(19'' Wheels); i4eDrive40GranCoupe(19'' Wheels); i5 eDrive40 Sedan (19'' Wheels); i5 eDrive40 Sedan (20'' Wheels); i4eDrive40GranCoupe(18'' Wheels); i5 eDrive40 Sedan (21'' Wheels)
+P13,BMW,280.8,376.0,105.6,0.0188,14,227 240 248 256 264 266 269 279 291 298 301 307 311 317 321,i4 M50 Gran Coupe (19'' Wheels); i4 xDrive40 Gran Coupe (19'' Wheels); i5 M60 xDrive Sedan (20'' Wheels); i7 xDrive60 Sedan (21'' Wheels); i7 xDrive60 Sedan (20'' Wheels); i7 eDrive50 Sedan (21'' Wheels); i4 xDrive40 Gran Coupe (18'' Wheels); i5 M60 xDrive Sedan (21'' Wheels)
+P14,BMW,303.0,369.0,111.8,0.0176,15,274 291 296 307,iX xDrive50 (21'' Wheels); iX xDrive50 (22'' Wheels); iX xDrive50 (20'' Wheels); iX M60 (22'' Wheels); iX M60 (21'' Wheels); i7 M70 xDrive Sedan (21'' Wheels); i7 M70 xDrive Sedan (20'' Wheels)
+P15,Toyota Motor Corporation,205.0,355.0,72.8,0.0172,16,222 224 228 266,bZ4X AWD; RZ 300e (18inch Wheels); bZ4X LIMITED AWD; RZ 300e (20inch Wheels)
+P16,Ford Motor Company,410.0,403.0,165.2,0.0172,17,300 320,F150 LIGHTNING EXTENDED RANGE 4WD; F150 LIGHTNING PLATINUM 4WD; F150 LIGHTNING PRO EXT RANGE 4WD
+P17,"Volkswagen Group of America, Inc.",288.0,397.0,114.3,0.0163,18,218 253 285 296 300,Q8 e-tron quattro; Q8 Sportback e-tron quattro; SQ8 e-tron (21/22 in.wheels); SQ8 Sportback e-tron (21/22 in.wheels); Q8 Sportback e-tron ultra quattro; SQ8 e-tron (20 in. wheels); SQ8 Sportback e-tron (20 in.wheels)
+P18,General Motors LLC,298.0,400.0,119.2,0.0162,19,314 324,LYRIQ; BLAZER EV RWD
+P19,Rivian Automotive LLC,360.0,400.0,144.0,0.0146,20,255 270 274 277 289 300 303 307 315 321 328 341 352,R1S Quad Large (21in); R1S Quad Large (22in); R1T Dual Large (21in); R1S Dual Large (21in); R1S All-Terrain Quad Large (20in); R1S Performance Dual Large (21in); R1S Dual Large (22in); R1S Performance Dual Large (22in)
+P20,"Volkswagen Group of America, Inc.",234.0,350.0,81.9,0.0138,21,206 263 291,ID.4 S; ID.4; ID.4 AWD Pro S; ID.4 AWD Pro; ID.4 Pro S; ID.4 Pro
+P21,Subaru Corporation,205.0,355.0,72.8,0.0138,22,222 227,SOLTERRA LIMITED/TOURING AWD; SOLTERRA AWD
+P22,Kia Corporation,180.9,358.0,64.8,0.0131,23,253,Niro Electric
+P23,"Volkswagen Group of America, Inc.",234.0,352.0,82.4,0.0126,24,236 242 258 265,Q4 55 e-tron quattro; Q4 50 e-tron quattro; Q4 Sportback 55 e-tron quattro; Q4 Sportback 50 e-tron quattro; Q4 40 e-tron
+P24,Ford Motor Company,223.0,410.0,91.4,0.0119,25,230 250,MUSTANG MACH-E RWD; MUSTANG MACH-E AWD
+P25,General Motors LLC,596.0,334.0,199.1,0.0115,26,279 298 303 311 314,HUMMER EV SUV; HUMMER EV SUV MT TIRES; HUMMER EV PICKUP; HUMMER EV PICKUP MT TIRES

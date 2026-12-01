@@ -1,0 +1,81 @@
+\section{Proofs for Section~\ref{sec:benchmark}}\label{app:proofs}
+
+\paragraph{Equilibrium sales.} Work in effective prices $\tilde p_j$ and effective costs $\hat c_j$. With both vehicles
+sold, types in $[\theta_S, \theta_{SL})$ buy $S$ and types in $[\theta_{SL}, 1]$ buy $L$, where
+$\theta_S = \tilde p_S/\sigma$ and $\theta_{SL} = (\tilde p_L - \tilde p_S)/(1-\sigma)$. Profit is
+$(\tilde p_S - \hat c_S)(\theta_{SL} - \theta_S) + (\tilde p_L - \hat c_L)(1-\theta_{SL})$. The first-order conditions
+give $\tilde p_S = (\sigma + \hat c_S)/2$ and $\tilde p_L = (1 + \hat c_L)/2$, hence
+\[
+\theta_S = \frac{\sigma + \hat c_S}{2\sigma},\qquad \theta_{SL} = \frac12 + \frac{\hat c_L - \hat c_S}{2(1-\sigma)},
+\]
+and the quantities in equation~\eqref{eq:quantities}. They are both positive if and only if
+$\hat c_S < \sigma\hat c_L$ and $\hat c_L - \hat c_S < 1-\sigma$, which I call the interior case. The derivation was
+checked symbolically and against a brute-force grid search over prices (replication file
+\texttt{code/model/benchmark\_props.py}).
+
+\paragraph{Derivatives.} From equation~\eqref{eq:quantities}, with $\hat c_j = c_j - s_j$,
+\[
+\frac{\partial x_S}{\partial s_S} = \frac{1}{2\sigma(1-\sigma)},\quad
+\frac{\partial x_S}{\partial s_L} = -\frac{1}{2(1-\sigma)},\quad
+\frac{\partial x_L}{\partial s_S} = -\frac{1}{2(1-\sigma)},\quad
+\frac{\partial x_L}{\partial s_L} = \frac{1}{2(1-\sigma)} .
+\]
+
+\paragraph{Proposition~\ref{prop:general}.} With $s_j \to k s_j$, the derivatives above give
+$\partial x_S/\partial k = \frac{s_S}{2\sigma(1-\sigma)} - \frac{s_L}{2(1-\sigma)} = \frac{s_S - \sigma s_L}{2\sigma(1-\sigma)}$ and
+$\partial x_L/\partial k = \frac{s_L - s_S}{2(1-\sigma)}$. If $s_S \geq s_L$, then $s_S - \sigma s_L > 0$ (as $\sigma<1$
+and not both are zero) and $x_L$ weakly falls, so the share rises. If $s_S \leq \sigma s_L$, $x_S$ weakly falls and,
+since $\sigma < 1$ implies $s_L > s_S$, $x_L$ rises, so the share falls. Between the two thresholds both derivatives
+are positive. $\square$
+
+\paragraph{Proposition~\ref{prop:regular}.} Let types have distribution $F$ with density $f$ on
+$[\underline\theta, \bar\theta]$ and virtual valuation $\varphi(\theta) = \theta - (1-F(\theta))/f(\theta)$, increasing.
+Any incentive-compatible menu assigns each type a quality $q(\theta) \in \{0, \sigma, 1\}$, non-decreasing in
+$\theta$, and the firm's profit can be written as $\int [\varphi(\theta) q(\theta) - \hat c(q(\theta))]\,dF(\theta)$
+\citep{mussa1978monopoly}. Maximizing pointwise, a type buys $S$ rather than nothing if
+$\sigma\varphi(\theta) \geq \hat c_S$ and $L$ rather than $S$ if $(1-\sigma)\varphi(\theta) \geq \hat c_L - \hat c_S$;
+because $\varphi$ is increasing these define thresholds with $\sigma\varphi(\theta_S) = \hat c_S$ and
+$(1-\sigma)\varphi(\theta_{SL}) = \hat c_L - \hat c_S$, and the allocation is monotone. Sales are
+$x_L = 1 - F(\theta_{SL})$ and $x_S = F(\theta_{SL}) - F(\theta_S)$. With $\hat c_j = c_j - k s_j$,
+implicit differentiation gives $\partial\theta_{SL}/\partial k = -(s_L - s_S)/((1-\sigma)\varphi'(\theta_{SL}))$ and
+$\partial\theta_S/\partial k = -s_S/(\sigma\varphi'(\theta_S))$, hence the derivatives in the proposition with
+$A = f(\theta_S)/\varphi'(\theta_S)$ and $B = f(\theta_{SL})/\varphi'(\theta_{SL})$. If $s_S = s_L$, $\theta_{SL}$ does not
+move. If $s_S \geq s_L$, $\partial x_L/\partial k \leq 0 < \partial x_S/\partial k$ and the share rises. Writing
+$r = s_S/s_L$, $\partial x_S/\partial k \leq 0$ if and only if $r\,[A/\sigma + B/(1-\sigma)] \leq B/(1-\sigma)$, that is,
+$r \leq \rho = \sigma B/((1-\sigma)A + \sigma B)$; then $s_L > s_S$, $x_L$ rises and the share falls. Uniform tastes on
+$[0,1]$ give $A = B = 1/2$ and $\rho = \sigma$. If $f/\varphi'$ is non-decreasing, $B \geq A$ (as
+$\theta_{SL} \geq \theta_S$) and $\rho \geq \sigma$. For $F(\theta) = (\theta/\bar\theta)^a$,
+$\varphi(\theta) = (1 + 1/a)\theta - \bar\theta^a/(a\theta^{a-1})$, so $\varphi' = (1+1/a) + (a-1)\bar\theta^a/(a\theta^a) > 0$
+is non-increasing and $f$ is non-decreasing for $a \geq 1$; hence $f/\varphi'$ is non-decreasing. $\square$
+
+\paragraph{Proposition~\ref{prop:flat}.} With $s_S = s_L = \tau$,
+$\partial x_S/\partial\tau = \frac{1}{2\sigma(1-\sigma)} - \frac{1}{2(1-\sigma)} = \frac{1}{2\sigma}$ and
+$\partial x_L/\partial\tau = -\frac{1}{2(1-\sigma)} + \frac{1}{2(1-\sigma)} = 0$. Since $x_S$ rises and $x_L$ is
+unchanged, $x_S/(x_S+x_L)$ rises. $\square$
+
+\paragraph{Proposition~\ref{prop:delta}.} With $s_j = \tau - \delta e_j$, $\partial s_j/\partial\delta = -e_j$, so
+$\partial x_S/\partial\delta = -\frac{e_S}{2\sigma(1-\sigma)} + \frac{e_L}{2(1-\sigma)} = \frac{\sigma e_L - e_S}{2\sigma(1-\sigma)}$
+and $\partial x_L/\partial\delta = \frac{e_S}{2(1-\sigma)} - \frac{e_L}{2(1-\sigma)} = -\frac{e_L - e_S}{2(1-\sigma)}$. $\square$
+
+\paragraph{Proposition~\ref{prop:scarcity}.} Let $\Pi^*(s_S, s_L)$ be maximized profit. By the envelope theorem,
+$\partial\Pi^*/\partial s_j = x_j \geq 0$, so making vehicle $j$ compliant (which replaces $s_j = 0$ by
+$s_j = \tau - \delta e_j$) raises profit if and only if $\tau - \delta e_j \geq 0$, i.e.\ $\delta \leq \delta_j$. Since
+$e_L > e_S$, $\delta_L < \delta_S$. On $[0, \delta_L]$ both comply; by Proposition~\ref{prop:delta}, $x_S$ is increasing
+and $x_L$ decreasing in $\delta$ when $\sigma e_L > e_S$, so the share is increasing. On $[\delta_L, \delta_S]$ only $S$
+complies, $s_L = 0$ and $s_S = \tau - \delta e_S$; then $\partial x_S/\partial\delta = -e_S/(2\sigma(1-\sigma)) < 0$ and
+$\partial x_L/\partial\delta = e_S/(2(1-\sigma)) > 0$, so the share is decreasing. At $\delta_L$, $s_L = 0$ on both sides,
+so quantities are continuous; at $\delta_S$, $s_S = 0$ and the allocation coincides with the no-credit allocation, which
+persists for $\delta \geq \delta_S$. $\square$
+
+\paragraph{Proposition~\ref{prop:largeonly}.} With $s_S = 0$, the derivatives above give
+$\partial x_L/\partial s_L = 1/(2(1-\sigma)) = -\partial x_S/\partial s_L$, so $x_S + x_L$ is unchanged. $\square$
+
+\paragraph{Proposition~\ref{prop:battery}.} With $\hat c_j = a_j + p_b e_j$, $\partial \hat c_j/\partial p_b = e_j$, and
+the derivatives follow as in Proposition~\ref{prop:delta} with the signs reversed. For the condition, write
+$\sigma = (R_S + \lambda z_S)/(R_L + \lambda z_L)$. Because $k(z)/z$ is non-decreasing and $z_S < z_L$,
+$e_S/e_L = k(z_S)R_S/(k(z_L)R_L) \leq z_S R_S/(z_L R_L)$. Then $\sigma > z_S R_S/(z_L R_L)$ is equivalent to
+\[
+R_S R_L (z_L - z_S) + \lambda z_S z_L (R_L - R_S) > 0,
+\]
+which holds when $z_L > z_S$, $R_L \geq R_S$ and $\lambda \geq 0$. Hence $\sigma > e_S/e_L$, i.e.\ $\sigma e_L > e_S$.
+The relation used in the paper, $k(z) = 6.42z - 2.2$, has $k(z)/z = 6.42 - 2.2/z$, which is increasing. $\square$

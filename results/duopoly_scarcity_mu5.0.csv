@@ -1,0 +1,9 @@
+mu,timing,cell,capL,tau,scar_K,scar_g,scar_s,n_equilibria,action_A,action_B,lineup_A,lineup_B,code,S,L,small_share,Q_comp_kwh,premium_per_kwh,profit_A,profit_B,converged,iters,A_S_price,A_S_comp,A_L_price,A_L_comp,B_S_price,B_S_comp,B_L_price,B_L_comp,units,eq_reliable,mono_lineup,mono_code,mono_units,mono_small_share,mono_Q,mono_premium,mono_converged
+5.0,joint,no policy,80.0,0.0,,,,1,L,L,L,L,A:l B:l,0.0,0.5466,0.0,0,0.02,2.3007,2.3007,True,6,,,61.7,0,,,61.7,0,0.5466,True,L,A:l,0.3278,0.0,0,0.02,True
+5.0,joint,K50_g1,80.0,7.5,50,1,0.1,1,S+L,S+L,S+L,S+L,A:lS B:lS,0.2133,0.3782,0.3606,13.77,0.0475,2.4244,2.4244,True,5,51.13,1,61.68,0,51.13,1,61.68,0,0.5915,True,L,A:l,0.3278,0.0,0,0.02,True
+5.0,joint,K50_g3,80.0,7.5,50,3,0.1,1,S+L,S+L,S+L,S+L,A:LS B:lS,0.2457,0.3367,0.4219,30.29,0.0422,2.7294,2.8049,True,6,51.81,1,71.23,1,51.14,1,61.83,0,0.5824,True,S+L,A:Ls,0.3295,0.2796,28.16,0.0379,True
+5.0,joint,K25_g1,80.0,7.5,25,1,0.1,1,S+L,S+L,S+L,S+L,A:lS B:lS,0.1531,0.4268,0.264,9.89,0.0595,2.3784,2.3784,True,6,52.13,1,61.67,0,52.13,1,61.67,0,0.5799,True,L,A:l,0.3278,0.0,0,0.02,True
+5.0,joint,K25_g3,80.0,7.5,25,3,0.1,1,S+L,S+L,S+L,S+L,A:lS B:lS,0.2148,0.3789,0.3618,13.87,0.0371,2.4683,2.4683,True,5,51.0,1,61.55,0,51.0,1,61.55,0,0.5937,True,S+L,A:lS,0.4469,0.444,12.82,0.0335,True
+5.0,joint,K12_g1,80.0,7.5,12,1,0.1,1,S+L,S+L,S+L,S+L,A:lS B:lS,0.0957,0.4725,0.1685,6.18,0.0715,2.3265,2.3257,True,6,53.22,1,61.67,0,53.27,1,61.65,0,0.5682,True,L,A:l,0.3278,0.0,0,0.02,True
+5.0,joint,K12_g3,80.0,7.5,12,3,0.1,1,S+L,S+L,S+L,S+L,A:lS B:lS,0.1228,0.4522,0.2136,7.93,0.0489,2.4024,2.4024,True,5,52.63,1,61.58,0,52.63,1,61.58,0,0.575,True,L,A:l,0.3278,0.0,0,0.02,True
+5.0,joint,K25_g1_cap65,65.0,7.5,25,1,0.1,1,S+L,S+L,S+L,S+L,A:lS B:lS,0.1531,0.4268,0.264,9.89,0.0595,2.3784,2.3784,True,6,52.13,1,61.67,0,52.13,1,61.67,0,0.5799,True,L,A:l,0.3278,0.0,0,0.02,True

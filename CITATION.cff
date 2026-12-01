@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the paper."
+title: "The Price of a Pound: replication files"
+authors:
+  - family-names: Cooney
+    given-names: Derek
+    orcid: "https://orcid.org/0009-0001-8678-447X"
+keywords:
+  - electric vehicles
+  - vehicle weight
+  - attribute-based regulation
+  - notches
+  - bunching
+  - gross vehicle weight rating
+  - clean vehicle credit
+  - Section 280F
+preferred-citation:
+  type: report
+  title: "The Price of a Pound: How U.S. Rules Valued the Size and Weight of Electric Vehicles, 2022–2025"
+  authors:
+    - family-names: Cooney
+      given-names: Derek
+      orcid: "https://orcid.org/0009-0001-8678-447X"
+  year: 2026
+  month: 11
+  doi: "10.5281/zenodo.24703064"
+  notes: "Working paper"

@@ -1,0 +1,269 @@
+mfr,carline,mt_index,bl_index,veh_cls,cls,cat_cd,category,drive,inertia_wt_lb,unadj_kwh_100mi,label_kwh_100mi,label_approach,range_mi,prod_vol
+"American Honda Motor Co., Inc.",Prologue AWD,712,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,5500.0,24.8672,36,Electric Vehicle 2-cycle label,281.0,23228.0
+"American Honda Motor Co., Inc.",Prologue AWD,713,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,5500.0,27.7328,37,Electric Vehicle 2-cycle label,273.0,11870.0
+"American Honda Motor Co., Inc.",Prologue FWD,711,1,LDT3,Standard SUV 2WD,LT,Light Trucks,"2-Wheel Drive, Front",5000.0,23.7788,34,Electric Vehicle 2-cycle label,296.0,9896.0
+"American Honda Motor Co., Inc.",ZDX AWD,722,1,LDT4,Standard SUV 2WD,LT,Light Trucks,All Wheel Drive,6000.0,27.0352,39,Electric Vehicle 2-cycle label,304.0,6885.0
+"American Honda Motor Co., Inc.",ZDX AWD Type S,723,1,LDT4,Standard SUV 2WD,LT,Light Trucks,All Wheel Drive,6500.0,30.1102,43,Electric Vehicle 2-cycle label,278.0,2889.0
+"American Honda Motor Co., Inc.",ZDX RWD,721,1,LDT4,Standard SUV 2WD,LT,Light Trucks,"2-Wheel Drive, Rear",6000.0,26.2088,37,Electric Vehicle 2-cycle label,313.0,4033.0
+BMW,Black Badge Spectre (23'' Wheels),26,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,7000.0,33.7861,46,Electric Vehicle 5-cycle label,264.0,1.0
+BMW,COOPER SE HARDTOP 2 DOOR,92,1,LDV,Subcompact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Front",3500.0,21.4961,31,Electric Vehicle 2-cycle label,114.0,4275.0
+BMW,Spectre (22'' Wheels),17,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,6500.0,30.5444,41,Electric Vehicle 5-cycle label,291.0,51.0
+BMW,Spectre (23'' Wheels),18,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,7000.0,33.4938,45,Electric Vehicle 5-cycle label,266.0,631.0
+BMW,i4 M50 Gran Coupe (19'' Wheels),450,1,LDV,Subcompact Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,26.3484,35,Electric Vehicle 5-cycle label,269.0,5385.0
+BMW,i4 M50 Gran Coupe (20'' Wheels),451,1,LDV,Subcompact Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,31.5283,42,Electric Vehicle 5-cycle label,227.0,376.0
+BMW,i4 xDrive40 Gran Coupe (18'' Wheels),445,1,LDV,Subcompact Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,22.7039,31,Electric Vehicle 5-cycle label,307.0,1087.0
+BMW,i4 xDrive40 Gran Coupe (19'' Wheels),446,1,LDV,Subcompact Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,25.0208,34,Electric Vehicle 5-cycle label,279.0,4107.0
+BMW,i4eDrive35GranCoupe(18'' Wheels),430,1,LDV,Subcompact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,20.0488,28,Electric Vehicle 5-cycle label,276.0,5287.0
+BMW,i4eDrive35GranCoupe(19'' Wheels),431,1,LDV,Subcompact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,22.0403,31,Electric Vehicle 5-cycle label,252.0,4071.0
+BMW,i4eDrive40GranCoupe(18'' Wheels),440,1,LDV,Subcompact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,21.6578,31,Electric Vehicle 5-cycle label,301.0,2306.0
+BMW,i4eDrive40GranCoupe(19'' Wheels),441,1,LDV,Subcompact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,23.7081,34,Electric Vehicle 5-cycle label,283.0,3271.0
+BMW,i5 M60 xDrive Sedan (19'' Wheels),525,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,26.2685,37,Electric Vehicle 5-cycle label,256.0,675.0
+BMW,i5 M60 xDrive Sedan (20'' Wheels),526,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,26.7687,38,Electric Vehicle 5-cycle label,248.0,2183.0
+BMW,i5 M60 xDrive Sedan (21'' Wheels),527,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,28.0934,40,Electric Vehicle 5-cycle label,240.0,870.0
+BMW,i5 eDrive40 Sedan (19'' Wheels),509,1,LDV,Compact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,22.5494,32,Electric Vehicle 5-cycle label,295.0,3026.0
+BMW,i5 eDrive40 Sedan (20'' Wheels),510,1,LDV,Compact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,23.9477,34,Electric Vehicle 5-cycle label,278.0,2542.0
+BMW,i5 eDrive40 Sedan (21'' Wheels),511,1,LDV,Compact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,24.6867,35,Electric Vehicle 5-cycle label,270.0,622.0
+BMW,i7 M70 xDrive Sedan (20'' Wheels),730,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6500.0,31.5055,44,Electric Vehicle 5-cycle label,274.0,42.0
+BMW,i7 M70 xDrive Sedan (21'' Wheels),731,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6500.0,29.7156,42,Electric Vehicle 5-cycle label,291.0,354.0
+BMW,i7 eDrive50 Sedan (19'' Wheels),709,1,LDV,Large Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",6000.0,26.7383,37,Electric Vehicle 5-cycle label,321.0,541.0
+BMW,i7 eDrive50 Sedan (20'' Wheels),710,1,LDV,Large Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",6000.0,27.9081,39,Electric Vehicle 5-cycle label,301.0,689.0
+BMW,i7 eDrive50 Sedan (21'' Wheels),711,1,LDV,Large Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",6000.0,27.269,38,Electric Vehicle 5-cycle label,311.0,1100.0
+BMW,i7 xDrive60 Sedan (19'' Wheels),719,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6500.0,26.7018,38,Electric Vehicle 5-cycle label,317.0,26.0
+BMW,i7 xDrive60 Sedan (20'' Wheels),720,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6500.0,28.523,40,Electric Vehicle 5-cycle label,298.0,1135.0
+BMW,i7 xDrive60 Sedan (21'' Wheels),721,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6500.0,27.1411,38,Electric Vehicle 5-cycle label,307.0,1186.0
+BMW,iX M60 (21'' Wheels),131,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,30.9069,42,Electric Vehicle 5-cycle label,296.0,516.0
+BMW,iX M60 (22'' Wheels),132,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,30.9069,42,Electric Vehicle 5-cycle label,296.0,764.0
+BMW,iX xDrive50 (20'' Wheels),120,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,28.8089,41,Electric Vehicle 5-cycle label,307.0,1951.0
+BMW,iX xDrive50 (21'' Wheels),121,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,28.8089,41,Electric Vehicle 5-cycle label,307.0,9900.0
+BMW,iX xDrive50 (22'' Wheels),122,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,28.8089,41,Electric Vehicle 5-cycle label,307.0,5150.0
+FCA US LLC,500e,613,1,LDV,Minicompact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Front",3000.0,20.4265,29,Electric Vehicle 2-cycle label,149.0,709.0
+FCA US LLC,500e All Season,614,1,LDV,Minicompact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Front",3000.0,21.3776,31,Electric Vehicle 2-cycle label,141.0,1372.0
+FCA US LLC,Charger 2-Dr Daytona R/T AWD 18in,7,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,24.1679,35,Electric Vehicle 2-cycle label,274.0,37.0
+FCA US LLC,Charger 2-Dr Daytona R/T AWD 20in Goodyear,12,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,24.1679,35,Electric Vehicle 2-cycle label,268.0,1249.0
+FCA US LLC,Charger 2-Dr Daytona R/T AWD 20in Nexen,8,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,24.1679,35,Electric Vehicle 2-cycle label,308.0,187.0
+FCA US LLC,Charger 2-Dr Daytona Scat Pack Track Pack AWD,9,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,30.3614,43,Electric Vehicle 2-cycle label,216.0,15.0
+FCA US LLC,Charger 2-Dr Daytona Scat Pack Track Pack AWD A/S,13,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,30.3614,43,Electric Vehicle 2-cycle label,241.0,2209.0
+FCA US LLC,Wagoneer S AWD (Falken tire),10,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,6000.0,24.2345,35,Electric Vehicle 2-cycle label,303.0,3850.0
+FCA US LLC,Wagoneer S AWD (Pirelli tire),11,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,6000.0,24.2345,35,Electric Vehicle 2-cycle label,270.0,91.0
+Fisker Group Inc.,Ocean Extreme 20in,110,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,Part-time 4-Wheel Drive,5500.0,26.7269,37,Electric Vehicle 5-cycle label,,103.0
+Fisker Group Inc.,Ocean Extreme 22in,112,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,Part-time 4-Wheel Drive,5500.0,26.3735,38,Electric Vehicle 2-cycle label,,471.0
+Fisker Group Inc.,Ocean Sport 20in,130,1,LDV,Standard SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",5000.0,25.6225,37,Electric Vehicle 2-cycle label,,30.0
+Fisker Group Inc.,Ocean Sport 22in,132,1,LDV,Standard SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",5000.0,29.9109,43,Electric Vehicle 2-cycle label,,19.0
+Fisker Group Inc.,Ocean Ultra 20in,120,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,Part-time 4-Wheel Drive,5500.0,26.7269,37,Electric Vehicle 5-cycle label,,52.0
+Fisker Group Inc.,Ocean Ultra 22in,122,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,Part-time 4-Wheel Drive,5500.0,26.3735,38,Electric Vehicle 2-cycle label,,88.0
+Ford Motor Company,F150 LIGHTNING EXTENDED RANGE 4WD,137,1,LDT4,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,7000.0,33.54,48,Electric Vehicle 2-cycle label,300.0,15974.0
+Ford Motor Company,F150 LIGHTNING PLATINUM 4WD,207,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,7000.0,35.495,51,Electric Vehicle 2-cycle label,320.0,1715.0
+Ford Motor Company,F150 LIGHTNING PRO EXT RANGE 4WD,138,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,7000.0,33.54,48,Electric Vehicle 2-cycle label,320.0,643.0
+Ford Motor Company,F150 PICKUP LIGHTNING 4WD,43,1,LDT4,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,6500.0,34.555,49,Electric Vehicle 2-cycle label,240.0,6062.0
+Ford Motor Company,MUSTANG MACH-E AWD,122,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,25.845,37,Electric Vehicle 2-cycle label,230.0,2756.0
+Ford Motor Company,MUSTANG MACH-E AWD EXTENDED,165,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.935,34,Electric Vehicle 2-cycle label,300.0,17755.0
+Ford Motor Company,MUSTANG MACH-E GT,166,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,26.15,37,Electric Vehicle 2-cycle label,280.0,4120.0
+Ford Motor Company,MUSTANG MACH-E RALLY,167,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,27.55,39,Electric Vehicle 2-cycle label,265.0,640.0
+Ford Motor Company,MUSTANG MACH-E RWD,126,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,23.055,33,Electric Vehicle 2-cycle label,250.0,9958.0
+Ford Motor Company,MUSTANG MACH-E RWD EXTENDED,168,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,22.28,32,Electric Vehicle 2-cycle label,320.0,6092.0
+General Motors LLC,BLAZER EV AWD,183,1,LDT4,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,5500.0,24.6502,35,Electric Vehicle 2-cycle label,279.0,27310.0
+General Motors LLC,BLAZER EV AWD,262,1,LDT4,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,6000.0,30.2338,43,Electric Vehicle 2-cycle label,273.0,556.0
+General Motors LLC,BLAZER EV RWD,234,1,LDT4,Small SUV 2WD,LT,Light Trucks,"2-Wheel Drive, Rear",5500.0,25.6336,37,Electric Vehicle 2-cycle label,324.0,1974.0
+General Motors LLC,EQUINOX EV AWD,625,82,LDT4,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,5000.0,24.5888,35,Electric Vehicle 2-cycle label,285.0,6522.0
+General Motors LLC,EQUINOX EV FWD,239,1,LDT3,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",5000.0,21.765,31,Electric Vehicle 2-cycle label,319.0,17177.0
+General Motors LLC,HUMMER EV PICKUP,502,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,9000.0,44.3879,63,Electric Vehicle 2-cycle label,314.0,925.0
+General Motors LLC,HUMMER EV PICKUP,518,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,8500.0,45.1089,64,Electric Vehicle 2-cycle label,311.0,913.0
+General Motors LLC,HUMMER EV PICKUP MT TIRES,504,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,9000.0,44.11,63,Electric Vehicle 2-cycle label,298.0,415.0
+General Motors LLC,HUMMER EV PICKUP MT TIRES,515,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,9000.0,50.2019,72,Electric Vehicle 2-cycle label,279.0,325.0
+General Motors LLC,HUMMER EV SUV,501,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,9000.0,44.3879,63,Electric Vehicle 2-cycle label,314.0,3962.0
+General Motors LLC,HUMMER EV SUV,517,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,9000.0,46.1779,66,Electric Vehicle 2-cycle label,303.0,2279.0
+General Motors LLC,HUMMER EV SUV MT TIRES,503,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,9000.0,44.11,63,Electric Vehicle 2-cycle label,298.0,2435.0
+General Motors LLC,HUMMER EV SUV MT TIRES,516,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,9000.0,50.2019,72,Electric Vehicle 2-cycle label,279.0,982.0
+General Motors LLC,LYRIQ,182,1,LDT4,Small SUV 2WD,LT,Light Trucks,"2-Wheel Drive, Rear",6000.0,26.7726,38,Electric Vehicle 2-cycle label,314.0,15232.0
+General Motors LLC,LYRIQ AWD,180,1,LDT4,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,26.5771,38,Electric Vehicle 2-cycle label,307.0,22805.0
+General Motors LLC,SILVERADO EV,505,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,9000.0,37.3805,53,Electric Vehicle 2-cycle label,450.0,4404.0
+General Motors LLC,SILVERADO EV,506,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,8500.0,37.3782,51,Electric Vehicle 2-cycle label,393.0,3816.0
+Hyundai Motor Company,Electrified G80,5,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.4565,34,Electric Vehicle 2-cycle label,282.0,430.0
+Hyundai Motor Company,Electrified GV70,68,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,26.0061,37,Electric Vehicle 2-cycle label,236.0,2703.0
+Hyundai Motor Company,GV60 Advanced (19'' Wheels),2,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.204,33,Electric Vehicle 2-cycle label,264.0,0.0
+Hyundai Motor Company,GV60 Advanced (20'' Wheels),3,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,24.8468,35,Electric Vehicle 2-cycle label,248.0,1179.0
+Hyundai Motor Company,GV60 Performance,4,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,25.7757,37,Electric Vehicle 2-cycle label,235.0,924.0
+Hyundai Motor Company,GV60 Standard,1,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,20.1623,29,Electric Vehicle 2-cycle label,294.0,717.0
+Hyundai Motor Company,Ioniq 5 Long range AWD,33,2,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,4500.0,23.8201,34,Electric Vehicle 2-cycle label,260.0,12665.961721311476
+Hyundai Motor Company,Ioniq 5 Long range AWD,33,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.8201,34,Electric Vehicle 2-cycle label,260.0,11732.038278688524
+Hyundai Motor Company,Ioniq 5 Long range RWD,34,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,20.4193,29,Electric Vehicle 2-cycle label,303.0,25260.0
+Hyundai Motor Company,Ioniq 5 Robo taxi,73,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,33.2732,48,Electric Vehicle 2-cycle label,168.0,50.0
+Hyundai Motor Company,Ioniq 5 Standard range RWD,35,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4000.0,21.191,30,Electric Vehicle 2-cycle label,220.0,751.0
+Hyundai Motor Company,Ioniq 6 Long range AWD (18'' Wheels),62,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,4500.0,19.0607,27,Electric Vehicle 2-cycle label,316.0,668.0
+Hyundai Motor Company,Ioniq 6 Long range AWD (20'' Wheels),63,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,4500.0,22.7666,33,Electric Vehicle 2-cycle label,270.0,4836.0
+Hyundai Motor Company,Ioniq 6 Long range RWD (18'' Wheels),60,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,17.6115,24,Electric Vehicle 5-cycle label,361.0,1455.0
+Hyundai Motor Company,Ioniq 6 Long range RWD (20'' Wheels),61,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,20.8453,27,Electric Vehicle 5-cycle label,305.0,4663.0
+Hyundai Motor Company,Ioniq 6 Standard Range RWD,59,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4000.0,16.9686,24,Electric Vehicle 2-cycle label,240.0,244.0
+Hyundai Motor Company,Kona Electric Long Range,72,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",4000.0,20.3547,29,Electric Vehicle 2-cycle label,261.0,4025.0
+Hyundai Motor Company,Kona Electric Standard Range,71,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",4000.0,19.9715,29,Electric Vehicle 2-cycle label,200.0,343.0
+Jaguar Land Rover Limited,I-PACE EV400 (20 inch tires),591,1,LDT2,Small SUV 4WD,LT,Light Trucks,4-Wheel Drive,5000.0,29.8648,39,Electric Vehicle 2-cycle label,246.0,185.0
+Jaguar Land Rover Limited,I-PACE EV400 (22 inch tire),593,1,LDT2,Small SUV 4WD,LT,Light Trucks,4-Wheel Drive,5000.0,31.7597,45,Electric Vehicle 2-cycle label,217.0,476.0
+Jaguar Land Rover Limited,I-PACE EV400 SDS,592,1,LDT2,Small SUV 4WD,LT,Light Trucks,4-Wheel Drive,5000.0,29.6868,42,Electric Vehicle 2-cycle label,221.0,3518.0
+Kia Corporation,EV6 AWD GT,33,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,27.2132,39,Electric Vehicle 2-cycle label,218.0,685.0
+Kia Corporation,EV6 Long Range AWD (19'' Wheels),34,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,4500.0,21.741,31,Electric Vehicle 2-cycle label,282.0,9200.0
+Kia Corporation,EV6 Long Range AWD (20'' Wheels),35,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.972,34,Electric Vehicle 2-cycle label,252.0,4269.0
+Kia Corporation,EV6 Long Range RWD,37,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,19.6222,28,Electric Vehicle 2-cycle label,310.0,11474.0
+Kia Corporation,EV6 Standard Range RWD,36,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4000.0,19.8179,28,Electric Vehicle 2-cycle label,232.0,726.0
+Kia Corporation,EV9 Long Range AWD,45,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,27.4649,39,Electric Vehicle 2-cycle label,280.0,11646.0
+Kia Corporation,EV9 Long Range AWD GT-Line,46,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,28.161,40,Electric Vehicle 2-cycle label,270.0,7665.0
+Kia Corporation,EV9 Long Range RWD,44,1,LDV,Standard SUV 2WD,LT,Light Trucks,"2-Wheel Drive, Rear",5500.0,25.5253,36,Electric Vehicle 2-cycle label,304.0,2970.0
+Kia Corporation,EV9 Standard Range RWD,43,1,LDV,Standard SUV 2WD,LT,Light Trucks,"2-Wheel Drive, Rear",5500.0,25.7213,37,Electric Vehicle 2-cycle label,230.0,712.0
+Kia Corporation,Niro Electric,30,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",4000.0,20.4738,29,Electric Vehicle 2-cycle label,253.0,13927.0
+"Lucid USA, Inc.","Air G Touring XR AWD w/19"" wheels",9,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,19.2838,26,Electric Vehicle 5-cycle label,516.0,106.0
+"Lucid USA, Inc.","Air G Touring XR AWD w/20"" wheels",8,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,20.5482,28,Electric Vehicle 5-cycle label,485.0,101.0
+"Lucid USA, Inc.","Air G Touring XR AWD w/21"" wheels",7,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,21.9734,30,Electric Vehicle 5-cycle label,450.0,63.0
+"Lucid USA, Inc.","Air Pure RWD w/19"" wheels",2,1,LDV,Large Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,17.8879,25,Electric Vehicle 5-cycle label,419.0,1145.0
+"Lucid USA, Inc.","Air Pure RWD w/20"" wheels",3,1,LDV,Large Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,18.8656,26,Electric Vehicle 5-cycle label,394.0,514.0
+"Lucid USA, Inc.",Air Sapphire AWD,1,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,23.2556,32,Electric Vehicle 5-cycle label,427.0,70.0
+"Lucid USA, Inc.","Air Touring AWD w/19"" wheels",4,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,18.6676,25,Electric Vehicle 5-cycle label,411.0,837.0
+"Lucid USA, Inc.","Air Touring AWD w/20"" wheels",5,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,20.2524,27,Electric Vehicle 5-cycle label,382.0,1052.0
+"Lucid USA, Inc.","Air Touring AWD w/21"" wheels",6,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,21.116,29,Electric Vehicle 5-cycle label,365.0,274.0
+Mercedes Benz,AMG EQE 4MATIC+,909,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,33.7265,43,Electric Vehicle 2-cycle label,230.0,146.0
+Mercedes Benz,AMG EQE 4MATIC+ (SUV),922,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,6000.0,32.2912,44,Electric Vehicle 2-cycle label,235.0,1456.0
+Mercedes Benz,AMG EQS 4MATIC+,900,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6500.0,29.4379,41,Electric Vehicle 2-cycle label,300.0,265.0
+Mercedes Benz,EQB 250+,906,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",5000.0,22.0243,31,Electric Vehicle 2-cycle label,251.0,4527.0
+Mercedes Benz,EQB 300 4MATIC,907,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,27.9055,39,Electric Vehicle 2-cycle label,205.0,3941.0
+Mercedes Benz,EQB 350 4MATIC,908,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,27.3021,39,Electric Vehicle 2-cycle label,207.0,647.0
+Mercedes Benz,EQE 350 4MATIC,911,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,26.3031,36,Electric Vehicle 2-cycle label,280.0,2465.0
+Mercedes Benz,EQE 350 4MATIC (SUV),916,1,LDV,Midsize Station Wagons,PV,Passenger Vehicles,All Wheel Drive,6000.0,28.2928,39,Electric Vehicle 2-cycle label,265.0,2651.0
+Mercedes Benz,EQE 350+,910,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5500.0,24.2538,35,Electric Vehicle 2-cycle label,298.0,2768.0
+Mercedes Benz,EQE 350+ (SUV),915,1,LDV,Midsize Station Wagons,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5500.0,25.2587,36,Electric Vehicle 2-cycle label,307.0,3737.0
+Mercedes Benz,EQE 500 4MATIC,912,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,27.2341,37,Electric Vehicle 2-cycle label,277.0,417.0
+Mercedes Benz,EQE 500 4MATIC (SUV),913,1,LDV,Midsize Station Wagons,PV,Passenger Vehicles,All Wheel Drive,6000.0,28.8332,39,Electric Vehicle 2-cycle label,282.0,60.0
+Mercedes Benz,EQS 450 4MATIC,905,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,26.0468,35,Electric Vehicle 2-cycle label,345.0,1358.0
+Mercedes Benz,EQS 450 4MATIC (SUV),917,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6500.0,29.5831,40,Electric Vehicle 2-cycle label,330.0,1491.0
+Mercedes Benz,EQS 450+,901,1,LDV,Large Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",6000.0,24.4372,34,Electric Vehicle 2-cycle label,352.0,1144.0
+Mercedes Benz,EQS 450+ (SUV),903,1,LDT4,Standard SUV 2WD,LT,Light Trucks,"2-Wheel Drive, Rear",6500.0,28.2892,39,Electric Vehicle 2-cycle label,339.0,1514.0
+Mercedes Benz,EQS 580 4MATIC,902,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,6000.0,25.434,35,Electric Vehicle 2-cycle label,345.0,535.0
+Mercedes Benz,EQS 580 4MATIC (SUV),918,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6500.0,28.9748,40,Electric Vehicle 2-cycle label,330.0,61.0
+Mercedes Benz,EQS 680 4MATIC Maybach (SUV),920,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,7000.0,32.0717,43,Electric Vehicle 2-cycle label,280.0,621.0
+"Nissan Motor Co., Ltd.",ARIYA ENGAGE FWD 63kWh,1,1,LDV,Small Station Wagons,PV,Passenger Vehicles,"2-Wheel Drive, Front",4500.0,23.2835,33,Electric Vehicle 2-cycle label,216.0,1962.0
+"Nissan Motor Co., Ltd.",ARIYA ENGAGE e-4ORCE 63kWh,2,1,LDV,Small Station Wagons,PV,Passenger Vehicles,All Wheel Drive,5000.0,24.7076,35,Electric Vehicle 2-cycle label,205.0,2527.0
+"Nissan Motor Co., Ltd.",ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh,5,1,LDV,Small Station Wagons,PV,Passenger Vehicles,All Wheel Drive,5000.0,25.647,37,Electric Vehicle 2-cycle label,272.0,5690.0
+"Nissan Motor Co., Ltd.",ARIYA EVOLVE+/EMPOWER+ FWD 87kWh,4,1,LDV,Small Station Wagons,PV,Passenger Vehicles,"2-Wheel Drive, Front",5000.0,24.0591,34,Electric Vehicle 2-cycle label,289.0,3008.0
+"Nissan Motor Co., Ltd.",ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels,6,1,LDV,Small Station Wagons,PV,Passenger Vehicles,All Wheel Drive,5000.0,26.1786,37,Electric Vehicle 2-cycle label,267.0,1935.0
+"Nissan Motor Co., Ltd.",ARIYA PLATINUM+ e-4ORCE 87kWh 20in. Wheels,7,1,LDV,Small Station Wagons,PV,Passenger Vehicles,All Wheel Drive,5500.0,27.1809,39,Electric Vehicle 2-cycle label,257.0,641.0
+"Nissan Motor Co., Ltd.",ARIYA VENTURE+ FWD 87kWh,3,1,LDV,Small Station Wagons,PV,Passenger Vehicles,"2-Wheel Drive, Front",4500.0,22.8998,33,Electric Vehicle 2-cycle label,304.0,330.0
+"Nissan Motor Co., Ltd.",LEAF,902,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Front",4000.0,21.301,30,Electric Vehicle 2-cycle label,149.0,1442.0
+"Nissan Motor Co., Ltd.",LEAF SV,904,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Front",4000.0,21.5474,31,Electric Vehicle 2-cycle label,212.0,3897.0
+Rivian Automotive LLC,R1S AT Performance Dual Standard Plus (20in),50,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,36.1455,52,Electric Vehicle 2-cycle label,277.0,7.0
+Rivian Automotive LLC,R1S All-Terrain Dual Large (20in),18,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,34.6347,49,Electric Vehicle 5-cycle label,307.0,276.0
+Rivian Automotive LLC,R1S All-Terrain Dual Max (20in),33,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,32.284,46,Electric Vehicle 2-cycle label,355.0,209.0
+Rivian Automotive LLC,R1S All-Terrain Dual Standard Plus (20in),49,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,36.1455,52,Electric Vehicle 2-cycle label,277.0,21.0
+Rivian Automotive LLC,R1S All-Terrain Performance Dual Large (20in),24,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,34.6347,49,Electric Vehicle 5-cycle label,307.0,210.0
+Rivian Automotive LLC,R1S All-Terrain Performance Dual Max (20in),34,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,32.284,46,Electric Vehicle 2-cycle label,355.0,470.0
+Rivian Automotive LLC,R1S All-Terrain Quad Large (20in),8,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,7500.0,40.2575,54,Electric Vehicle 5-cycle label,274.0,877.0
+Rivian Automotive LLC,R1S Dual Large (21in),12,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.5609,43,Electric Vehicle 5-cycle label,352.0,1591.0
+Rivian Automotive LLC,R1S Dual Large (22in),13,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.7364,45,Electric Vehicle 5-cycle label,341.0,608.0
+Rivian Automotive LLC,R1S Dual Max (21in),37,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,29.2262,41,Electric Vehicle 5-cycle label,400.0,599.0
+Rivian Automotive LLC,R1S Dual Max (22in),41,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.4179,43,Electric Vehicle 5-cycle label,380.0,305.0
+Rivian Automotive LLC,R1S Dual Standard (21in),45,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.6512,45,Electric Vehicle 2-cycle label,270.0,32.0
+Rivian Automotive LLC,R1S Dual Standard (22in),46,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,33.6223,48,Electric Vehicle 2-cycle label,255.0,21.0
+Rivian Automotive LLC,R1S Dual Standard Plus (21in),53,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.6633,44,Electric Vehicle 2-cycle label,315.0,61.0
+Rivian Automotive LLC,R1S Dual Standard Plus (22in),57,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,32.7191,47,Electric Vehicle 2-cycle label,300.0,31.0
+Rivian Automotive LLC,R1S Performance Dual Large (21in),22,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.5609,43,Electric Vehicle 5-cycle label,352.0,682.0
+Rivian Automotive LLC,R1S Performance Dual Large (22in),21,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.7364,45,Electric Vehicle 5-cycle label,341.0,464.0
+Rivian Automotive LLC,R1S Performance Dual Max (21in),38,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,29.2262,41,Electric Vehicle 5-cycle label,400.0,496.0
+Rivian Automotive LLC,R1S Performance Dual Max (22in),42,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.4179,43,Electric Vehicle 5-cycle label,380.0,381.0
+Rivian Automotive LLC,R1S Performance Dual Standard (22in),58,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,32.7191,47,Electric Vehicle 2-cycle label,300.0,7.0
+Rivian Automotive LLC,R1S Performance Dual Standard Plus (21in),54,1,MDPV,Standard SUV 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.6633,44,Electric Vehicle 2-cycle label,315.0,12.0
+Rivian Automotive LLC,R1S Quad Large (20in),3,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,7000.0,38.118,52,Electric Vehicle 5-cycle label,289.0,0.0
+Rivian Automotive LLC,R1S Quad Large (21in),2,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,7000.0,34.5025,47,Electric Vehicle 5-cycle label,321.0,4479.0
+Rivian Automotive LLC,R1S Quad Large (22in),5,1,MDPV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,7000.0,35.913,49,Electric Vehicle 5-cycle label,303.0,2600.0
+Rivian Automotive LLC,R1T AT Performance Dual Standard Plus (20in),48,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,36.1455,52,Electric Vehicle 2-cycle label,277.0,0.0
+Rivian Automotive LLC,R1T All-Terrain Dual Large (20in),17,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,34.6347,49,Electric Vehicle 5-cycle label,307.0,350.0
+Rivian Automotive LLC,R1T All-Terrain Dual Max (20in),31,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,32.284,46,Electric Vehicle 2-cycle label,355.0,65.0
+Rivian Automotive LLC,R1T All-Terrain Dual Standard Plus (20in),47,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,36.1455,52,Electric Vehicle 2-cycle label,277.0,0.0
+Rivian Automotive LLC,R1T All-Terrain Performance Dual Large (20in),25,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,34.6347,49,Electric Vehicle 5-cycle label,307.0,166.0
+Rivian Automotive LLC,R1T All-Terrain Performance Dual Max (20in),32,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7500.0,32.284,46,Electric Vehicle 2-cycle label,355.0,231.0
+Rivian Automotive LLC,R1T All-Terrain Quad Large (20in),7,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,7500.0,40.2575,54,Electric Vehicle 5-cycle label,274.0,336.0
+Rivian Automotive LLC,R1T Dual Large (21in),11,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.5609,43,Electric Vehicle 5-cycle label,352.0,1784.0
+Rivian Automotive LLC,R1T Dual Large (22in),14,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,32.094,44,Electric Vehicle 5-cycle label,341.0,216.0
+Rivian Automotive LLC,R1T Dual Max (21in),35,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,28.4211,40,Electric Vehicle 5-cycle label,410.0,111.0
+Rivian Automotive LLC,R1T Dual Max (22in),39,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.4179,43,Electric Vehicle 5-cycle label,380.0,40.0
+Rivian Automotive LLC,R1T Dual Standard (21in),43,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.6512,45,Electric Vehicle 2-cycle label,270.0,4.0
+Rivian Automotive LLC,R1T Dual Standard (22in),44,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,33.6223,48,Electric Vehicle 2-cycle label,255.0,1.0
+Rivian Automotive LLC,R1T Dual Standard Plus (21in),51,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.6633,44,Electric Vehicle 2-cycle label,315.0,4.0
+Rivian Automotive LLC,R1T Dual Standard Plus (22in),55,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,32.7191,47,Electric Vehicle 2-cycle label,300.0,0.0
+Rivian Automotive LLC,R1T Performance Dual Large (21in),23,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.5609,43,Electric Vehicle 5-cycle label,352.0,168.0
+Rivian Automotive LLC,R1T Performance Dual Large (22in),20,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,32.094,44,Electric Vehicle 5-cycle label,341.0,55.0
+Rivian Automotive LLC,R1T Performance Dual Max (21in),36,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,28.4211,40,Electric Vehicle 5-cycle label,410.0,146.0
+Rivian Automotive LLC,R1T Performance Dual Max (22in),40,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,31.4179,43,Electric Vehicle 5-cycle label,380.0,106.0
+Rivian Automotive LLC,R1T Performance Dual Standard Plus (21in),52,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,30.6633,44,Electric Vehicle 2-cycle label,315.0,0.0
+Rivian Automotive LLC,R1T Performance Dual Standard Plus (22in),56,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,Part-time 4-Wheel Drive,7000.0,32.7191,47,Electric Vehicle 2-cycle label,300.0,0.0
+Rivian Automotive LLC,R1T Quad Large (20in),4,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,7000.0,38.118,52,Electric Vehicle 5-cycle label,289.0,0.0
+Rivian Automotive LLC,R1T Quad Large (21in),1,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,7000.0,34.1996,46,Electric Vehicle 5-cycle label,328.0,311.0
+Rivian Automotive LLC,R1T Quad Large (22in),6,1,MDPV,Standard Pick-up Trucks 4WD,LT,Light Trucks,All Wheel Drive,7000.0,35.913,49,Electric Vehicle 5-cycle label,303.0,152.0
+Subaru Corporation,SOLTERRA AWD,81,1,LDT2,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,4500.0,21.6591,31,Electric Vehicle 2-cycle label,227.0,6035.0
+Subaru Corporation,SOLTERRA LIMITED/TOURING AWD,82,1,LDT2,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,4500.0,22.4875,32,Electric Vehicle 2-cycle label,222.0,8599.0
+"Tesla, Inc.",Model 3 Long Range AWD,35,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,4000.0,18.0881,26,Electric Vehicle 5-cycle label,341.0,17274.0
+"Tesla, Inc.",Model 3 Long Range AWD-E,36,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,4000.0,18.4632,26,Electric Vehicle 5-cycle label,341.0,21284.0
+"Tesla, Inc.",Model 3 Long Range RWD,32,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4000.0,17.2441,25,Electric Vehicle 5-cycle label,363.0,17905.0
+"Tesla, Inc.",Model 3 Performance AWD,38,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,4000.0,22.3341,30,Electric Vehicle 5-cycle label,303.0,17968.0
+"Tesla, Inc.",Model 3 RWD,31,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4000.0,17.8154,25,Electric Vehicle 5-cycle label,272.0,43824.0
+"Tesla, Inc.",Model S,58,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,4500.0,19.419,28,Electric Vehicle 5-cycle label,402.0,6707.0
+"Tesla, Inc.","Model S Plaid (19"" Wheels)",60,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,22.8459,31,Electric Vehicle 5-cycle label,359.0,1443.0
+"Tesla, Inc.","Model S Plaid (21"" Wheels)",59,1,LDV,Large Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,26.2783,35,Electric Vehicle 5-cycle label,320.0,1886.0
+"Tesla, Inc.",Model X,73,1,LDV,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,5500.0,23.9695,34,Electric Vehicle 5-cycle label,335.0,2817.0
+"Tesla, Inc.",Model X,73,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5500.0,23.9695,34,Electric Vehicle 5-cycle label,335.0,12856.0
+"Tesla, Inc.","Model X Plaid (20"" Wheels)",76,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5500.0,25.1358,35,Electric Vehicle 5-cycle label,326.0,2133.0
+"Tesla, Inc.","Model X Plaid (22"" Wheels)",74,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5500.0,26.6843,37,Electric Vehicle 5-cycle label,300.0,1089.0
+"Tesla, Inc.",Model Y Long Range AWD,45,1,LDV,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,4500.0,21.1366,29,Electric Vehicle 5-cycle label,308.0,33468.0
+"Tesla, Inc.",Model Y Long Range AWD,45,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,4500.0,21.1366,29,Electric Vehicle 5-cycle label,308.0,139779.0
+"Tesla, Inc.",Model Y Long Range AWD-I,46,1,LDV,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,4500.0,20.3513,29,Electric Vehicle 5-cycle label,308.0,2475.0
+"Tesla, Inc.",Model Y Long Range AWD-I,46,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,4500.0,20.3513,29,Electric Vehicle 5-cycle label,308.0,11005.0
+"Tesla, Inc.",Model Y Long Range RWD,42,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,19.6394,28,Electric Vehicle 5-cycle label,320.0,41719.0
+"Tesla, Inc.",Model Y Performance AWD,47,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,4500.0,22.691,32,Electric Vehicle 5-cycle label,279.0,30659.0
+"Tesla, Inc.",Model Y RWD,41,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,19.6077,28,Electric Vehicle 5-cycle label,260.0,20940.0
+Toyota Motor Corporation,RZ 300e (18inch Wheels),162,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",4500.0,18.7347,27,Electric Vehicle 2-cycle label,266.0,4301.0
+Toyota Motor Corporation,RZ 300e (20inch Wheels),164,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",4500.0,22.0381,31,Electric Vehicle 2-cycle label,224.0,739.0
+Toyota Motor Corporation,RZ 450e AWD (18inch Wheels),163,1,LDV,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,5000.0,21.7986,31,Electric Vehicle 2-cycle label,220.0,2113.0
+Toyota Motor Corporation,RZ 450e AWD (20inch Wheels),165,1,LDV,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,5000.0,24.5829,35,Electric Vehicle 2-cycle label,196.0,953.0
+Toyota Motor Corporation,bZ4X,8,1,LDT2,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",4500.0,19.8197,28,Electric Vehicle 2-cycle label,252.0,5934.0
+Toyota Motor Corporation,bZ4X AWD,9,1,LDT2,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,4500.0,21.6825,31,Electric Vehicle 2-cycle label,228.0,9396.0
+Toyota Motor Corporation,bZ4X LIMITED,10,1,LDT2,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Front",4500.0,21.092,30,Electric Vehicle 2-cycle label,236.0,1317.0
+Toyota Motor Corporation,bZ4X LIMITED AWD,13,1,LDT2,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,4500.0,22.0548,32,Electric Vehicle 2-cycle label,222.0,3913.0
+"Volkswagen Group of America, Inc.",ID.4,311,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,22.0932,32,Electric Vehicle 2-cycle label,206.0,4118.0
+"Volkswagen Group of America, Inc.",ID.4 AWD Pro,308,1,LDT2,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,5000.0,23.0777,33,Electric Vehicle 2-cycle label,263.0,1288.0
+"Volkswagen Group of America, Inc.",ID.4 AWD Pro S,306,1,LDT2,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,5000.0,23.0777,33,Electric Vehicle 2-cycle label,263.0,2642.0
+"Volkswagen Group of America, Inc.",ID.4 Pro,309,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,20.8466,30,Electric Vehicle 2-cycle label,291.0,836.0
+"Volkswagen Group of America, Inc.",ID.4 Pro S,307,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,20.8466,30,Electric Vehicle 2-cycle label,291.0,1071.0
+"Volkswagen Group of America, Inc.",ID.4 S,310,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,22.0932,32,Electric Vehicle 2-cycle label,206.0,4728.0
+"Volkswagen Group of America, Inc.",Macan 4 Electric,330,1,LDT4,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,5500.0,24.1202,34,Electric Vehicle 2-cycle label,308.0,2863.0
+"Volkswagen Group of America, Inc.",Macan Turbo Electric,341,1,LDT4,Small SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,25.838,37,Electric Vehicle 2-cycle label,288.0,583.0
+"Volkswagen Group of America, Inc.",Nevera,777,1,LDV,Two Seaters,PV,Passenger Vehicles,4-Wheel Drive,5500.0,44.2925,63,Electric Vehicle 5-cycle label,,2.0
+"Volkswagen Group of America, Inc.",Q4 40 e-tron,360,1,LDV,Standard SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,22.8875,33,Electric Vehicle 2-cycle label,265.0,362.0
+"Volkswagen Group of America, Inc.",Q4 50 e-tron quattro,358,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,25.4838,36,Electric Vehicle 2-cycle label,236.0,3318.0
+"Volkswagen Group of America, Inc.",Q4 55 e-tron quattro,362,1,LDV,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.6095,34,Electric Vehicle 2-cycle label,258.0,6538.0
+"Volkswagen Group of America, Inc.",Q4 Sportback 50 e-tron quattro,359,1,LDT3,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,24.8873,36,Electric Vehicle 2-cycle label,242.0,1390.0
+"Volkswagen Group of America, Inc.",Q4 Sportback 55 e-tron quattro,363,1,LDT3,Standard SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.6095,34,Electric Vehicle 2-cycle label,258.0,1847.0
+"Volkswagen Group of America, Inc.",Q8 Sportback e-tron quattro,351,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,29.5523,39,Electric Vehicle 5-cycle label,296.0,3936.0
+"Volkswagen Group of America, Inc.",Q8 Sportback e-tron ultra quattro,349,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,29.4746,39,Electric Vehicle 5-cycle label,300.0,59.0
+"Volkswagen Group of America, Inc.",Q8 e-tron quattro,350,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6000.0,31.4154,41,Electric Vehicle 5-cycle label,285.0,12515.0
+"Volkswagen Group of America, Inc.",RS e-tron GT,353,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,27.95,40,Electric Vehicle 2-cycle label,249.0,1146.0
+"Volkswagen Group of America, Inc.",SQ8 Sportback e-tron (20 in.wheels),355,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6500.0,35.348,46,Electric Vehicle 5-cycle label,253.0,24.0
+"Volkswagen Group of America, Inc.",SQ8 Sportback e-tron (21/22 in.wheels),357,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6500.0,41.3029,54,Electric Vehicle 5-cycle label,218.0,285.0
+"Volkswagen Group of America, Inc.",SQ8 e-tron (20 in. wheels),354,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6500.0,35.348,46,Electric Vehicle 5-cycle label,253.0,44.0
+"Volkswagen Group of America, Inc.",SQ8 e-tron (21/22 in.wheels),356,1,LDT4,Standard SUV 4WD,LT,Light Trucks,All Wheel Drive,6500.0,41.3029,54,Electric Vehicle 5-cycle label,218.0,497.0
+"Volkswagen Group of America, Inc.",Taycan 4 Cross Turismo,705,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,29.4038,42,Electric Vehicle 2-cycle label,235.0,232.0
+"Volkswagen Group of America, Inc.",Taycan 4S Cross Turismo,725,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,29.9543,43,Electric Vehicle 2-cycle label,230.0,175.0
+"Volkswagen Group of America, Inc.",Taycan 4S Perf Battery Plus,721,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,29.5969,42,Electric Vehicle 2-cycle label,235.0,616.0
+"Volkswagen Group of America, Inc.",Taycan 4S Performance Battery,720,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,28.3542,40,Electric Vehicle 2-cycle label,206.0,222.0
+"Volkswagen Group of America, Inc.",Taycan GTS,770,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,28.4845,41,Electric Vehicle 2-cycle label,246.0,668.0
+"Volkswagen Group of America, Inc.",Taycan GTS Sport Turismo,772,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,29.4731,42,Electric Vehicle 2-cycle label,233.0,237.0
+"Volkswagen Group of America, Inc.",Taycan Perf Battery Plus,702,1,LDV,Compact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,28.8291,41,Electric Vehicle 2-cycle label,242.0,991.0
+"Volkswagen Group of America, Inc.",Taycan Performance Battery,701,1,LDV,Compact Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",5000.0,28.4718,41,Electric Vehicle 2-cycle label,208.0,931.0
+"Volkswagen Group of America, Inc.",Taycan Turbo,740,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,29.2716,42,Electric Vehicle 2-cycle label,238.0,67.0
+"Volkswagen Group of America, Inc.",Taycan Turbo Cross Turismo,745,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,29.1494,42,Electric Vehicle 2-cycle label,233.0,21.0
+"Volkswagen Group of America, Inc.",Taycan Turbo S,750,1,LDV,Compact Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,31.1732,45,Electric Vehicle 2-cycle label,222.0,202.0
+"Volkswagen Group of America, Inc.",Taycan Turbo S Cross Turismo,755,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,31.1732,45,Electric Vehicle 2-cycle label,222.0,49.0
+"Volkswagen Group of America, Inc.",e-tron GT,352,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5500.0,27.95,40,Electric Vehicle 2-cycle label,249.0,1932.0
+"Volvo Car USA,  LLC",C40 Recharge,252,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,22.053,31,Electric Vehicle 5-cycle label,297.0,385.0
+"Volvo Car USA,  LLC",C40 Recharge twin,247,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,24.9579,34,Electric Vehicle 5-cycle label,257.0,1426.0
+"Volvo Car USA,  LLC",Polestar 2 Dual Motor (19 Inch Wheels),248,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.3853,32,Electric Vehicle 5-cycle label,276.0,3494.0
+"Volvo Car USA,  LLC",Polestar 2 Dual Motor (20 Inch Wheels),257,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.3853,32,Electric Vehicle 5-cycle label,266.0,959.0
+"Volvo Car USA,  LLC",Polestar 2 Dual Motor Performance Pack,249,1,LDV,Midsize Cars,PV,Passenger Vehicles,All Wheel Drive,5000.0,23.3853,32,Electric Vehicle 5-cycle label,247.0,758.0
+"Volvo Car USA,  LLC",Polestar 2 Single Motor (19 Inch Wheels),250,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,21.1226,29,Electric Vehicle 5-cycle label,320.0,1636.0
+"Volvo Car USA,  LLC",Polestar 2 Single Motor (20 Inch Wheels),258,1,LDV,Midsize Cars,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,21.1226,29,Electric Vehicle 5-cycle label,307.0,85.0
+"Volvo Car USA,  LLC",XC40 Recharge,251,1,LDV,Small SUV 2WD,PV,Passenger Vehicles,"2-Wheel Drive, Rear",4500.0,22.6558,32,Electric Vehicle 5-cycle label,293.0,769.0
+"Volvo Car USA,  LLC",XC40 Recharge Twin,246,1,LDV,Small SUV 4WD,PV,Passenger Vehicles,All Wheel Drive,5000.0,24.9542,34,Electric Vehicle 5-cycle label,254.0,2299.0

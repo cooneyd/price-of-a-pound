@@ -1,0 +1,4 @@
+# Normalize line endings for text we write; never touch raw data bytes.
+* text=auto
+data/raw/** -text
+*.pdf binary

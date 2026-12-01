@@ -1,0 +1,12 @@
+item,kind,per1000,share_of_2024_MC
+"Battery cost of weight (2022, $130/kWh)",cost,2453.724,0.5020427705075009
+"Battery cost of weight (2024, $100/kWh)",cost,1887.48,0.3861867465442314
+"Non-battery cost of weight (b1, illustrative)",cost,3000.0,0.6138132534557686
+Battery price fall 2022-2024 (relative subsidy to weight),technology,566.244,0.11585602396326942
+"30D credit, sourcing cost $20/kWh",regulation,-377.49600000000004,-0.07723734930884629
+"30D credit, sourcing cost $67/kWh",regulation,-1264.6116,-0.258745120184635
+GHG standards credit ($40/Mg),regulation,301.043303665871,0.0615947898847404
+"GHG standards credit ($40/Mg, x1.5 multiplier)",regulation,451.5649554988065,0.0923921848271106
+GHG standards credit ($80/Mg),regulation,602.086607331742,0.1231895797694808
+GHG standards credit ($100/Mg),regulation,752.6082591646775,0.15398697471185102
+"GHG standards credit ($100/Mg, x1.5 multiplier)",regulation,1128.9123887470164,0.23098046206777653

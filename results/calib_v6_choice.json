@@ -1,0 +1,1 @@
+{"lam": 0.294, "mu": 11.0, "b0": 19.0, "m22": 31.0, "m24": 20.0, "gap": 1.9, "ell": 0.7, "note": "calibration v6 (2026-11-25): stage1 grid results/calib_v6_stage1.csv (best loss 1.02 at lam 0.294; S|S+L regime only at 0.294, between S+L|S+L at 0.296 and S|S at 0.292); stage2 gap interpolated to imports-small 0.80 (0.798 at gap 1.9)"}

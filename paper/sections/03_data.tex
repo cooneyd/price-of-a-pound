@@ -1,0 +1,100 @@
+\section{Data and Six Facts}\label{sec:data}
+
+The facts below come from EPA's Automotive Trends data \citep{epa2026trends}: the weight-class production table for
+MY2011--2025, the MY2024 fuel economy and technology file, which reports production, inertia weight, label range,
+energy consumption, size class, emissions vehicle class and compliance category for each configuration of every
+light-duty vehicle, and the MY2024 footprint file, which reports each carline's footprint, GHG target and production by
+compliance category. I measure weight by EPA inertia weight, which is reported in 250- to 500-pound classes, and call
+a vehicle \emph{small} if its inertia weight class is 5,000 pounds or less. Appendix~\ref{app:data} describes the
+construction of the BEV configuration file; it covers 1,064,109 MY2024 BEVs, within 0.6 percent of the Trends total,
+and its production matches the footprint file's carline totals.
+
+\paragraph{Fact 1: U.S.\ BEVs became heavier, and heavier than the fleet.} Figure~\ref{fig:weight} shows the
+production shares of BEVs by weight class and their production-weighted mean weight. The share at 4,500 pounds or
+less fell from 75 percent in MY2022 to 54 percent in MY2024, and the share at 5,500 pounds or more rose from 14 to
+29 percent. BEVs were lighter than the average new vehicle in MY2013--2015 and about 650 pounds heavier in MY2024.
+Measured as the share at 5,000 pounds or less, the small-EV share fell from 86 to 71 percent between MY2022 and MY2024
+in the Trends table; the MY2024 configuration file also gives 71 percent.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig1_weight_trend.pdf}
+\caption{U.S.\ battery-electric vehicles by weight, model years 2013--2024}\label{fig:weight}
+\begin{minipage}{0.95\linewidth}\footnotesize\emph{Notes:} Panel (a): share of BEV production in each EPA inertia-weight class
+band. Panel (b): production-weighted mean inertia weight of BEVs and of all new light-duty vehicles. BEV units are
+EPA production (thousands) times the BEV share in each weight-class cell, so small cells are imprecise. Source: EPA
+Automotive Trends data, weight-class table.\end{minipage}
+\end{figure}
+
+\paragraph{Fact 2: Small and large EVs differ in size, not range.} In MY2024 the production-weighted mean label range
+of small BEVs was 289 miles and that of large BEVs 299 miles; their mean inertia weights were 4,520 and
+6,170 pounds. The distinction that matters in this market is body size, with roughly equal range.
+
+\paragraph{Fact 3: Battery energy per mile of range is roughly proportional to weight.} For the 25 most-produced packs
+(84 percent of MY2024 BEV production), I matched EPA configurations to usable battery capacities from manufacturer and
+third-party sources. Usable kWh per 100 label miles rises by about 6.4 kWh per 1,000 pounds of inertia weight, with an
+elasticity of 1.07--1.12 (Figure~\ref{fig:kwh}). A vehicle that weighs 37 percent more needs about 40 percent more
+battery to deliver the same label range. At a typical label range of 294 miles and \$100 per kWh, an extra 1,000
+pounds therefore costs about \$1,890 in battery alone. Part of this relation is mechanical, because the battery is part
+of the weight; the EPA data cannot separate pack weight from body size within a model. \citet{weiss2020energy} find a
+similar mass dependence of energy consumption in mostly European data.
+
+\begin{figure}[t]\centering
+\begin{minipage}[t]{0.49\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/fig3_kwh_per_mile.pdf}
+\caption{Battery energy per mile of range}\label{fig:kwh}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/fig2_imports_by_weight.pdf}
+\caption{Import share by weight, MY2024}\label{fig:imports}
+\end{minipage}
+\begin{minipage}{0.97\linewidth}\footnotesize\emph{Notes:} Figure~\ref{fig:kwh}: usable battery energy (kWh, DC) per 100
+EPA label miles against inertia weight for MY2024 configurations using the 25 most-produced packs; marker area
+proportional to production. The dashed line is the relation used in the model (unweighted fit, $6.42z-2.2$); the solid
+line is the production-weighted fit. Figure~\ref{fig:imports}: share of MY2024 BEV production carrying EPA's CAFE
+``import'' code, by inertia-weight class. The CAFE code classifies domestic content, not North American final assembly;
+it is a proxy. Sources: EPA MY2024 fuel economy and technology data; pack capacities from manufacturer and third-party
+sources listed in the replication files.\end{minipage}
+\end{figure}
+
+\paragraph{Fact 4: At a given footprint, an EV is about 600 pounds heavier.} Across all MY2024 light-duty
+configurations, a production-weighted regression of inertia weight on footprint, a BEV indicator and an SUV/pickup
+indicator gives a BEV coefficient of 608 pounds (Figure~\ref{fig:gvwr}b). Among SUVs and pickups of 54--57
+square feet, BEVs average 5,720 pounds against 5,000 for other vehicles; above 57 square feet the gap exceeds 1,600
+pounds. Weight-based thresholds therefore sit at smaller footprints for EVs than for gasoline vehicles.
+
+\paragraph{Fact 5: EVs mostly stayed cars for the emissions standards, and a third were SUVs above 6,000 pounds GVWR at most.}
+Only 32 percent of MY2024 BEV production was certified as light trucks for the GHG standards, against 66 percent of all
+light-duty production, even though 77 percent of BEVs carry an SUV or pickup label, about the same share as other
+vehicles. Tesla certified 87 percent of its Model Y production and 85 percent of its Model X production as cars; General
+Motors certified 98 percent of the Blazer EV as a light truck. GVWR is not reported, but two fields bound it: the EPA
+size class (``standard'' SUVs and pickups are rated at 6,000 pounds or more) and the emissions vehicle class (LDT3,
+LDT4 and medium-duty passenger vehicles are above 6,000 pounds). By the stricter reading, in which neither field
+contradicts the other, 21 percent of BEV production sat above 6,000 pounds GVWR; by the looser, in which either field
+suffices, 30 percent. The shares for other vehicles are 20 and 29 percent. About 4 percent of BEVs were medium-duty
+passenger vehicles rated between 8,501 and 10,000 pounds (the Silverado EV, Hummer EV, much of Rivian's R1S, some F-150
+Lightning trims), against almost none of the gasoline vehicles in the same file. The hand-collected ratings of Section~\ref{sec:responses} show that the size class is the weaker
+field: the Lyriq, Blazer EV and Equinox EV are ``small'' SUVs by EPA size class but rated at 6,060--7,000 pounds.
+Figure~\ref{fig:gvwr}a shows the footprint pattern: at 54--57 square feet, 64--100 percent of BEV SUVs and pickups are above the line against 43--83
+percent of other vehicles, while below 54 square feet, where the Model Y sits, BEVs are less often above it.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig7_gvwr_footprint.pdf}
+\caption{SUVs and pickups above 6,000 pounds GVWR, and weight, by footprint, MY2024}\label{fig:gvwr}
+\begin{minipage}{0.95\linewidth}\footnotesize\emph{Notes:} SUVs, pickups and vans only (EPA size class). Panel (a):
+production share above 6,000 pounds GVWR; bars use the stricter reading (standard size class, emissions class not LDT1 or
+LDT2), whiskers the looser (standard size class or emissions class LDT3, LDT4 or MDPV). Panel (b): production-weighted
+mean inertia weight. Footprint bands in square feet. Source: EPA MY2024 fuel economy and technology data and
+footprint data.\end{minipage}
+\end{figure}
+
+\paragraph{Fact 6: Imports were disproportionately small, and most small EVs were SUVs.} Outside Tesla, whose
+U.S.-built Model 3 and Model Y dominate the light end, 79 percent of MY2024 BEV production at 4,500 pounds or less
+carried EPA's import code, against 1 percent at 7,000 pounds or more (Figure~\ref{fig:imports}). Using Kelley Blue Book
+model-level sales estimates and the Department of Energy's list of North American-assembled vehicles
+\citep{kbbsales,doeafdc}, vehicles assembled outside North America accounted for about 18 percent of U.S.\ BEV sales
+in 2022 and about 22 percent in 2024. Finally, 72 percent of MY2024 small BEVs are labeled SUVs, which placed them under
+the \$80,000 cap rather than the \$55,000 car cap.
+
+\paragraph{Prices.} Kelley Blue Book reports an average EV transaction price of \$61,448 in December 2022 and \$55,544
+in December 2024 \citep{kbb2022atp,kbb2024atp}. BloombergNEF's average lithium-ion pack price fell from \$151 per kWh
+in 2022 to \$115 in 2024 \citep{bnef2024battery}.

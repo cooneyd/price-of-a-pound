@@ -1,0 +1,52 @@
+\section{From Prices to Sizes}\label{sec:sizes}
+
+How much heavier or lighter would EVs have been without the slopes of Section~\ref{sec:price}? A full answer needs a
+model of product design that I do not estimate. This section gives the first-order translation and its one unknown.
+
+Suppose a product's weight $z$ is chosen to maximize buyers' willingness to pay for it, $V(z)$, less its cost $C(z)$,
+plus any per-vehicle regulatory payment $s(z)$. At an interior optimum $V'(z) = C'(z) - s'(z)$: the rules act as a
+subsidy (or tax) on the marginal pound. If willingness to pay is isoelastic, so that the chosen weight satisfies
+$\ln z = \text{const} - \eta \ln\bigl(C'(z) - s'(z)\bigr)$, a rule that pays $s'$ per pound changes weight by
+\begin{equation}\label{eq:size}
+\Delta \ln z \approx -\eta\, \ln\!\left(1 - \frac{s'}{C'}\right) \approx \eta\, \frac{s'}{C'},
+\end{equation}
+where $s'/C'$ is the share reported in Table~\ref{tab:price}, the \emph{size subsidy rate}. The elasticity $\eta$ of
+chosen weight with respect to the marginal cost of weight is the unknown. It is a hedonic object---it mixes how buyers
+trade size against money with how designers trade weight against cost---and it differs from the elasticity of the
+product mix studied in Section~\ref{sec:mix}, which concerns which products are offered rather than how heavy each is.
+
+One rough benchmark comes from the period itself. Between MY2022 and MY2024 the production-weighted mean weight of
+U.S.\ BEVs rose from 4,600 to 5,000 pounds (Fact~1), a log change of 0.083, while the fall in battery prices lowered the
+marginal cost of weight from about \$5,450 to \$4,890 per 1,000 pounds, a log change of $-0.110$. Attributing the whole
+weight change to batteries gives $\eta \approx 0.75$. This overstates $\eta$ to the extent that new, heavier models
+entered for other reasons (electric pickups and three-row SUVs) and understates it to the extent that product
+redesigns take longer than two model years. I therefore report results for $\eta \in \{0.5, 1\}$.
+
+\begin{table}[t]\centering\small
+\caption{Implied change in BEV weight from each slope (percent)}\label{tab:sizes}
+\begin{threeparttable}
+\input{tables/tab_sizes}
+\begin{tablenotes}\footnotesize
+\item Equation~\eqref{eq:size} with the size subsidy rates of Table~\ref{tab:price} (marginal cost of weight \$4,887 per 1,000 lb in 2024, of which \$3,000 non-battery is illustrative). ``Net regulation'' adds the \S30D sourcing slope (\$20/kWh premium) and the GHG slope at \$40/ton without, and with, the multiplier. Pounds: applied to the MY2024 mean BEV inertia weight of 5,000 lb. Battery price fall: relative to the 2022 marginal cost.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Table~\ref{tab:sizes} reports the implied changes. With $\eta = 1$, the clean vehicle credit's sourcing cost alone
+lowered BEV weight by about 7 percent (360 pounds) and the GHG credit raised it by 7--10 percent, depending on the
+multiplier, so that together they moved weight by less than 2 percent in either direction. The battery price fall, by
+the same arithmetic, raised weight by about 12 percent. The ranking does not depend on $\eta$, which scales every row equally: at credit values near observed trade
+prices, the regulatory slopes were each comparable to, and together much smaller than, the effect of cheaper batteries.
+It does depend on the compliance premium and above all on the value of a GHG credit, neither of which is observed. At a
+\$67 per kWh premium the sourcing tax dominates and the rules together lowered weight. At the \$100 per ton upper bound on the credit price,
+the standards alone would have raised BEV weight by 9--30 percent, depending on $\eta$ and the multiplier, and the
+rules together by 4--18 percent, comparable to the battery price fall. That bound treats every dollar of Tesla's
+regulatory-credit revenue as GHG revenue, so the true figures are lower.
+
+Two qualifications apply. First, equation~\eqref{eq:size} treats each slope as if it applied to every BEV. The sourcing
+tax applied only to vehicles that sought the credit (domestic, priced under the cap, sold to eligible buyers), and the
+GHG credit applied to all, so the net effect differed across vehicles. Second, the notches are not slopes. Their
+effect is to move vehicles across thresholds, and Section~\ref{sec:responses} found little sign that they did so at the
+light-truck line but clear bunching of ratings at the 6,000-pound GVWR line. That response moved ratings, and possibly
+payload equipment, by a few dozen pounds of rating; it did not require heavier vehicles, so it adds little to the weight
+changes in Table~\ref{tab:sizes}.

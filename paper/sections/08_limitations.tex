@@ -1,0 +1,53 @@
+\section{Limitations}\label{sec:limits}
+
+\paragraph{Unobserved prices.} Three inputs to the price of a pound are not observed: the compliance premium for
+\S30D-qualifying cells, the market price of GHG credits, and the non-battery cost of weight. I report ranges for the
+first two and an illustrative value for the third. The ranking in Section~\ref{sec:price}---regulatory slopes that
+nearly offset and are each smaller than the battery price fall---holds at the central values but not at the extremes:
+a \$67 per kWh premium makes the sourcing tax dominant, and the \$100 per ton bound with the multiplier makes the net
+regulatory slope somewhat larger than the battery price fall. The GHG credit price is bounded, not measured: the
+\$100 bound divides all of Tesla's regulatory-credit revenue, which also includes fuel economy, state and foreign
+credits, by its GHG tons, and it is an average over many transactions whose terms are private. A manufacturer that was
+short of credits and could not buy enough at that price could value the marginal ton more; the large volume of trading
+(about 270 million tons by 2024; \citealp{epa2024trends}) suggests that buying was usually possible.
+
+\paragraph{What the slopes measure.} The GHG slope is a cross-fleet regression of credit on weight, not a statement that
+the standards paid for weight: they paid for footprint and class, which heavier EVs had more of. A manufacturer that
+added weight without adding footprint earned nothing from the standards. Likewise the sourcing slope applies only to
+vehicles that sought the credit.
+
+\paragraph{GVWR.} GVWR is not reported in the EPA files. The fleet-wide facts rely on two fields that bound it and
+disagree for about 9 percent of BEV production. The bunching test uses hand-collected ratings from one specification
+database, checked against an independent source for one model; ratings were not found for 11 of 35 BEV models, and several of them (the
+Mustang Mach-E, Jaguar I-Pace, Volvo XC40 and C40, Genesis GV60) have curb weights that could put their ratings within
+150 pounds of the line, so missing ratings could weaken the BEV result if they sit just below it; and the samples are small, so the tests have modest power and the model-level split is only
+marginally significant. The test shows where ratings sit, not whether buyers claimed the deduction: the share of EVs
+bought for business use, and so the incidence of the notch, is not observed.
+
+\paragraph{The elasticity of weight.} The translation of slopes into weights rests on one elasticity, $\eta$, which is
+not estimated. The rough benchmark from the 2022--2024 change attributes the whole rise in mean weight to batteries and
+ignores entry of new, heavier product types. The ranking of instruments does not depend on $\eta$; the magnitudes do.
+
+\paragraph{The product-line model.} The lineup game has two symmetric firms and three lineups each, so equilibrium
+shares are piecewise and jump between regimes; the calibration sits near regime boundaries and the model over-responds
+to relative costs. Read its results for signs and mechanisms. The fixed cost of a lineup is negligible, so the lineup stage mostly selects
+among price equilibria; product-level logit shocks or random fixed costs by firm and product
+\citep{eizenberg2014upstream,wollmann2018trucks} would make lineup probabilities smooth and are the natural next step.
+The outside option is worth zero: there are no gasoline vehicles, so the credit's market expansion draws buyers from
+nothing rather than from gasoline SUVs, and the standards gradient, which also applies to gasoline substitutes, is
+modeled only on EVs. Both points are reasons the model's magnitudes are not estimates. Tesla, which accounted for most domestic EV sales, cannot
+be represented in a symmetric duopoly. The import fringe does not respond strategically, its markup is an index of
+import availability fitted separately for 2022 and 2024, and within the single fringe brand the size mix can change
+abruptly. Tariff changes from late 2024 are not modeled. The credit regime lasted from August 2022 to September 2025,
+shorter than vehicle development cycles, so the lineup results describe the direction in which the rules pushed
+product decisions, not changes that could have occurred within MY2022--2024.
+
+\paragraph{Data.} Weights are EPA model-year production for the U.S.\ market, not calendar-year sales, and inertia
+weight comes in 250- to 500-pound classes that include the battery. The EPA data cannot separate pack weight from body
+size within a model, so the kWh-per-mile relation is reduced form. Usable pack capacities come largely from
+third-party sources. The import classification by weight uses EPA's CAFE domestic-content code, a proxy for assembly
+location. MY2022 standards credits are valued at MY2024 targets, which slightly understates them.
+
+\paragraph{Scope.} The paper does not compute welfare or recommend policy. It does not address the external costs of
+vehicle weight \citep{anderson2014pounds}, emissions, or the effect of the rules on the domestic battery industry. State
+rules---weight-based registration fees, state EV incentives and zero-emission vehicle mandates---are outside its scope.

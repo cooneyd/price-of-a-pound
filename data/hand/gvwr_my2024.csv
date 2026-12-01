@@ -1,0 +1,202 @@
+group,make,model,config,gvwr,curb,source
+bev,Cadillac,Lyriq,RWD,6724,5572,iseecars
+bev,Cadillac,Lyriq,AWD,7000,5804,iseecars
+bev,Kia,EV9,RWD Light,6415,5093,iseecars
+bev,Kia,EV9,RWD Light Long Range,6482,5313,iseecars
+bev,Kia,EV9,AWD Land,7011,5732,iseecars
+bev,Kia,EV9,AWD GT-Line,7099,5800,iseecars
+bev,Kia,EV9,AWD Wind,7187,5688,iseecars
+bev,Honda,Prologue,all,6614,5086,iseecars
+bev,Chevrolet,Blazer EV,AWD,6504,5337,iseecars; WA DES CARS id 2792 (6504)
+bev,Chevrolet,Blazer EV,RWD RS,6614,5591,iseecars
+bev,Tesla,Model Y,RWD / LR RWD,5223,4154,iseecars
+bev,Tesla,Model Y,LR AWD,5712,4363,iseecars
+bev,Tesla,Model Y,Performance AWD,5302,4398,iseecars
+bev,Tesla,Model X,AWD,6788,5148,iseecars
+bev,Tesla,Model X,Plaid,6878,5248,iseecars
+bev,Hyundai,Ioniq 5,RWD,5357,4297,iseecars
+bev,Hyundai,Ioniq 5,AWD,5600,4546,iseecars
+bev,Hyundai,Ioniq 5,SE Standard Range,5214,3968,iseecars
+bev,Chevrolet,Equinox EV,FWD,6060,4950,iseecars
+bev,Chevrolet,Equinox EV,AWD,6283,5012,iseecars
+bev,Kia,Niro EV,all,4784,3721,iseecars
+bev,Kia,EV6,RWD Light,5004,3984,iseecars
+bev,Kia,EV6,RWD LR,5335,4255,iseecars
+bev,Kia,EV6,AWD LR,5556,4502,iseecars
+bev,Kia,EV6,AWD GT,5732,4795,iseecars
+bev,BMW,iX,xDrive50,6867,5670,iseecars
+bev,BMW,iX,M60,6878,5818,iseecars
+bev,Toyota,bZ4X,XLE,5435,4266,iseecars
+bev,Toyota,bZ4X,Limited,5620,4398,iseecars
+bev,Chevrolet,Silverado EV,WT,9990,8532,iseecars
+bev,Chevrolet,Silverado EV,RST,10550,8532,iseecars
+bev,Volkswagen,ID.4,Standard,5423,4308,iseecars
+bev,Volkswagen,ID.4,S,5578,4411,iseecars
+bev,Volkswagen,ID.4,Pro,5710,4601,iseecars
+bev,Volkswagen,ID.4,Pro S,5842,4694,iseecars
+bev,Volkswagen,ID.4,AWD Pro,5930,4824,iseecars
+bev,Volkswagen,ID.4,AWD Pro S,6019,4907,iseecars
+bev,Rivian,R1S,all,8532,6768,iseecars
+bev,Ford,F-150 Lightning,Pro/XLT,8350,6054,iseecars
+bev,Ford,F-150 Lightning,Flash/Lariat/Platinum,8600,6884,iseecars
+bev,Audi,Q4 e-tron,40,6008,4674,iseecars
+bev,Audi,Q4 e-tron,50 quattro,6019,4839,iseecars
+bev,Audi,Q4 e-tron,55 quattro,6041,4850,iseecars
+bev,GMC,Hummer EV,SUV,9990,8660,iseecars
+bev,GMC,Hummer EV,Pickup,10550,9063,iseecars
+bev,Hyundai,Kona Electric,SE,4652,3571,iseecars
+bev,Hyundai,Kona Electric,SEL/Limited,4883,3891,iseecars
+bev,Mercedes-Benz,EQB,250+ FWD,6008,4642,iseecars
+bev,Mercedes-Benz,EQB,300/350 4MATIC,6107,4838,iseecars
+bev,Rivian,R1T,all,8532,7148,iseecars
+bev,Genesis,Electrified GV70,AWD,6041,4982,iseecars
+bev,Audi,Q8 e-tron,all,7099,5798,iseecars (undated URL; page shows 2024)
+cmp,Jeep,Grand Cherokee,gas 4x2/4x4,6050,4365,iseecars
+cmp,Jeep,Grand Cherokee,4xe PHEV,6900,5484,iseecars
+cmp,Kia,Telluride,FWD,5776,4134,iseecars
+cmp,Kia,Telluride,AWD,5917,4325,iseecars
+cmp,Hyundai,Palisade,FWD,5732,4259,iseecars
+cmp,Hyundai,Palisade,AWD,5871,4389,iseecars
+cmp,Toyota,Grand Highlander,FWD,6010,4420,iseecars
+cmp,Toyota,Grand Highlander,AWD,6030,4575,iseecars
+cmp,Jeep,Wrangler,2dr Sport,5100,4012,iseecars
+cmp,Jeep,Wrangler,2dr Willys,5400,4012,iseecars
+cmp,Jeep,Wrangler,2dr Rubicon/4dr Sport,5500,4285,iseecars
+cmp,Jeep,Wrangler,4dr Sahara,5600,4369,iseecars
+cmp,Jeep,Wrangler,4dr Willys,5675,4285,iseecars
+cmp,Jeep,Wrangler,4dr Rubicon,5975,4575,iseecars
+cmp,Jeep,Wrangler,Rubicon 392,6400,5268,iseecars
+cmp,Jeep,Wrangler,4xe,6450,5075,iseecars
+cmp,Jeep,Wrangler,Rubicon 4xe,6600,5226,iseecars
+cmp,BMW,X5,sDrive40i,6173,4919,iseecars
+cmp,BMW,X5,xDrive40i,6360,4998,iseecars
+cmp,BMW,X5,M60i,6768,5355,iseecars
+cmp,BMW,X5,xDrive50e,7055,5573,iseecars
+cmp,Toyota,Tacoma,4x2 XtraCab,5605,4145,iseecars
+cmp,Toyota,Tacoma,4x2 DC SR/SR5/TRD Sport,5775,4280,iseecars
+cmp,Toyota,Tacoma,4x4 DC SR 6M,5865,4485,iseecars
+cmp,Toyota,Tacoma,4x2 DC SR5 6.1,5970,4365,iseecars
+cmp,Toyota,Tacoma,4x4 DC SR/SR5/TRD Sport 8A,6005,4505,iseecars
+cmp,Toyota,Tacoma,4x2 TRD Sport 6.1,6025,4345,iseecars
+cmp,Toyota,Tacoma,4x4 TRD 6M,6175,4650,iseecars
+cmp,Toyota,Tacoma,4x4 TRD Off-Road 8A,6240,4630,iseecars
+cmp,Toyota,Tacoma,4x4 TRD Sport 6.1,6300,4600,iseecars
+cmp,Toyota,Tacoma,4x4 Limited/TRD OR 6.1,6305,4715,iseecars
+cmp,Toyota,Tacoma,hybrid TRD Sport,6665,5045,iseecars
+cmp,Toyota,Tacoma,hybrid TRD OR,6735,5030,iseecars
+cmp,Toyota,Tacoma,hybrid Limited/Pro,6780,5170,iseecars
+cmp,Toyota,Tacoma,hybrid Trailhunter,6835,5360,iseecars
+cmp,Ford,Expedition,4x2,7200,5368,iseecars
+cmp,Ford,Expedition,4x4,7400,5623,iseecars
+cmp,Chevrolet,Tahoe,4x2,7400,5473,iseecars
+cmp,Chevrolet,Tahoe,4x4,7500,5661,iseecars
+cmp,Chevrolet,Colorado,4x2,5800,4310,iseecars
+cmp,Chevrolet,Colorado,4x4 LT/WT,6000,4520,iseecars
+cmp,Chevrolet,Colorado,4x4 Trail Boss/Z71/ZR2,6250,4640,iseecars
+cmp,Ford,Maverick,FWD XL/XLT,5080,3525,iseecars
+cmp,Ford,Maverick,FWD Lariat/AWD,5180,3693,iseecars
+cmp,Chrysler,Pacifica,FWD,6055,4521,iseecars
+cmp,Chrysler,Pacifica,AWD,6300,4883,iseecars
+cmp,Mazda,CX-90,Select/Preferred,6418,4709,iseecars
+cmp,Mazda,CX-90,Premium/Turbo S,6854,4709,iseecars
+cmp,Honda,Odyssey,all,6019,4526,iseecars
+cmp,Toyota,Sienna,all,6170,4625,iseecars
+cmp,Nissan,Pathfinder,most,5900,4470,iseecars
+cmp,Nissan,Pathfinder,AWD Platinum,6063,4625,iseecars
+cmp,Chevrolet,Traverse,FWD,6173,4504,iseecars
+cmp,Chevrolet,Traverse,4x4,6394,4793,iseecars
+cmp,Ford,Explorer,RWD,5770,4345,iseecars
+cmp,Ford,Explorer,AWD,5905,4437,iseecars
+cmp,Ford,Explorer,RWD/AWD alt rating,6150,4437,iseecars
+cmp,Ford,Explorer,AWD ST/Platinum,6465,4718,iseecars
+cmp,Ford,Bronco,2dr Big Bend,5540,4304,iseecars
+cmp,Ford,Bronco,2dr Black Diamond,5640,4587,iseecars
+cmp,Ford,Bronco,2dr Badlands,5720,4699,iseecars
+cmp,Ford,Bronco,2dr Wildtrak,5740,4574,iseecars
+cmp,Ford,Bronco,4dr Big Bend/Outer Banks,5920,4466,iseecars
+cmp,Ford,Bronco,4dr Black Diamond,6020,4823,iseecars
+cmp,Ford,Bronco,4dr Everglades,6040,5212,iseecars
+cmp,Ford,Bronco,4dr Wildtrak,6080,4757,iseecars
+cmp,Ford,Bronco,4dr Badlands,6100,4937,iseecars
+cmp,Ford,Bronco,Raptor,6850,5733,iseecars
+cmp,Ford,Ranger,4x2,6050,4203,iseecars
+cmp,Ford,Ranger,4x4,6170,4415,iseecars
+cmp,Ford,Ranger,Raptor,6790,5325,iseecars
+cmp,Kia,Carnival,LX,5710,4431,iseecars
+cmp,Kia,Carnival,LX seat pkg,5952,4513,iseecars
+cmp,Kia,Carnival,EX/SX,6140,4581,iseecars
+cmp,Volkswagen,Atlas Cross Sport,FWD,5534,4173,iseecars
+cmp,Volkswagen,Atlas Cross Sport,AWD,5776,4359,iseecars
+cmp,Nissan,Frontier,all,6012,4642,iseecars
+cmp,Hyundai,Santa Cruz,FWD,5456,3755,iseecars
+cmp,Hyundai,Santa Cruz,AWD SE/SEL,5611,3910,iseecars
+cmp,Hyundai,Santa Cruz,AWD XRT/Limited,5732,4192,iseecars
+cmp,Dodge,Durango,V6,6500,4875,iseecars
+cmp,Dodge,Durango,V8,7100,5176,iseecars
+cmp,GMC,Canyon,4x2 Elevation,6100,4430,iseecars
+cmp,GMC,Canyon,4x4,6250,4630,iseecars
+cmp,GMC,Acadia,FWD,6173,4502,iseecars
+cmp,GMC,Acadia,4x4,6394,4696,iseecars
+cmp,Jeep,Gladiator,Sport/Willys etc,5800,4662,iseecars
+cmp,Jeep,Gladiator,Mojave,6140,4982,iseecars
+cmp,Jeep,Gladiator,Rubicon,6250,5009,iseecars
+cmp,Volkswagen,Atlas,FWD,5732,4343,iseecars
+cmp,Volkswagen,Atlas,AWD Peak,5908,4561,iseecars
+cmp,Volkswagen,Atlas,AWD,5930,4517,iseecars
+cmp,Honda,Pilot,FWD,5963,4306,iseecars
+cmp,Honda,Pilot,AWD,6195,4497,iseecars
+cmp,Buick,Enclave,all,6160,4469,iseecars
+cmp,GMC,Yukon,4x2,7400,5490,iseecars
+cmp,GMC,Yukon,4x4,7500,5677,iseecars
+cmp,Cadillac,Escalade,RWD,7400,5635,iseecars
+cmp,Cadillac,Escalade,4x4,7600,5823,iseecars
+cmp,Land Rover,Range Rover,P400 SE,7385,5240,iseecars
+cmp,Land Rover,Range Rover,most,7450,5530,iseecars
+cmp,Land Rover,Range Rover,LWB,7495,5800,iseecars
+cmp,Land Rover,Range Rover,P550e,7605,6025,iseecars
+cmp,Land Rover,Range Rover,LWB 7 seat,7670,6025,iseecars
+cmp,Jeep,Wagoneer,4x2 Carbide/II,7200,5825,iseecars
+cmp,Jeep,Wagoneer,4x2,7300,5960,iseecars
+cmp,Jeep,Wagoneer,4x4 Carbide/II,7400,5981,iseecars
+cmp,Jeep,Wagoneer,4x4,7500,6190,iseecars
+cmp,Toyota,Sequoia,4x2 SR5,7350,5620,iseecars
+cmp,Toyota,Sequoia,4x2 Capstone/Platinum,7375,5855,iseecars
+cmp,Toyota,Sequoia,4x2 Limited,7420,5855,iseecars
+cmp,Toyota,Sequoia,4x4 Capstone/Platinum,7560,6150,iseecars
+cmp,Toyota,Sequoia,4x4 SR5/TRD Pro,7585,6030,iseecars
+cmp,Toyota,Sequoia,4x4 Limited,7615,6130,iseecars
+cmp,Honda,Ridgeline,all,6019,4480,iseecars
+cmp,Infiniti,QX60,all,6036,4595,iseecars
+cmp,BMW,X7,xDrive40i,7088,5417,iseecars
+cmp,BMW,X7,M60i/Alpina,7319,5895,iseecars
+cmp,Mercedes-Benz,GLS,450,7275,5467,iseecars
+cmp,Mercedes-Benz,GLS,Maybach 600,7408,6085,iseecars
+cmp,Mercedes-Benz,GLS,AMG 63,7485,6019,iseecars
+cmp,Mercedes-Benz,GLS,580,7540,5875,iseecars
+cmp,Genesis,GV80,2.5T,5930,4742,iseecars
+cmp,Genesis,GV80,3.5T,6107,4907,iseecars
+cmp,Lincoln,Navigator,all,7625,5854,iseecars
+cmp,Land Rover,Defender,90 P300,6415,3870,iseecars
+cmp,Land Rover,Defender,90 P400,6545,4855,iseecars
+cmp,Land Rover,Defender,90 V8,6700,5445,iseecars
+cmp,Land Rover,Defender,110 P300,6845,5035,iseecars
+cmp,Land Rover,Defender,110 P400,6975,5035,iseecars
+cmp,Land Rover,Defender,110 V8,7120,5735,iseecars
+cmp,Land Rover,Defender,130,7450,5570,iseecars
+cmp,Volvo,XC90,6-passenger,6030,4700,iseecars
+cmp,Volvo,XC90,most,6150,4589,iseecars
+cmp,Nissan,Armada,4x2,7300,5664,iseecars
+cmp,Nissan,Armada,4x4,7500,5931,iseecars
+cmp,Lexus,TX,all,6010,4575,iseecars
+cmp,Mercedes-Benz,GLE,350,6371,4916,iseecars
+cmp,Mercedes-Benz,GLE,AMG 63 S,6878,5567,iseecars
+cmp,Mercedes-Benz,GLE,450/AMG 53,6945,5060,iseecars
+cmp,Mercedes-Benz,GLE,450e,7099,5754,iseecars
+cmp,Mercedes-Benz,GLE,580,7231,5490,iseecars
+bev,Lexus,RZ,450e AWD,5820,4586,iseecars
+twin,Genesis,GV70 (gas),2.5T,5501,4167,iseecars
+twin,Genesis,GV70 (gas),3.5T,5710,4453,iseecars
+twin,Volkswagen,Tiguan (gas),AWD,5071,3818,iseecars
+twin,Volkswagen,Tiguan (gas),FWD,5159,3732,iseecars
+twin,Chevrolet,Equinox (gas),FWD,4464,3325,iseecars
+twin,Chevrolet,Equinox (gas),AWD,4630,3478,iseecars

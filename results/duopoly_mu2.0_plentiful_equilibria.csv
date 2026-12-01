@@ -1,0 +1,8 @@
+mu,cell,n_equilibria,lineup_A,lineup_B,code,S,L,units,small_share,profit_A,profit_B,converged,mono_lineup,mono_code,mono_units,mono_small_share,A_S_price,A_S_comp,A_L_price,A_L_comp,B_S_price,B_S_comp,B_L_price,B_L_comp
+2.0,no policy,1,L,L,A:l B:l,0.0,0.5982,0.5982,0.0,1.0412,1.0412,True,L,A:l,0.3378,0.0,,,56.73,0,,,56.73,0
+2.0,cap65_Kinf,2,S,L,A:S B:L,0.263,0.3813,0.6443,0.4082,1.228,3.0573,True,S+L,A:lS,0.4344,0.7667,45.34,1,,,,,63.57,1
+2.0,cap65_Kinf,2,L,S,A:L B:S,0.263,0.3813,0.6443,0.4082,3.0573,1.228,True,S+L,A:lS,0.4344,0.7667,,,63.57,1,45.34,1,,
+2.0,cap70_Kinf,2,S,L,A:S B:L,0.263,0.3813,0.6443,0.4082,1.228,3.0573,True,S+L,A:LS,0.5085,0.169,45.34,1,,,,,63.57,1
+2.0,cap70_Kinf,2,L,S,A:L B:S,0.263,0.3813,0.6443,0.4082,3.0573,1.228,True,S+L,A:LS,0.5085,0.169,,,63.57,1,45.34,1,,
+2.0,cap75_Kinf,0,none,none,L,A:L,0.4032,0.0
+2.0,cap80_Kinf,0,none,none,L,A:L,0.379,0.0

@@ -1,0 +1,118 @@
+\subsection{Results}\label{sec:results}
+
+All experiments are run in the 2024 regime unless noted, with both domestic firms re-optimizing lineups, prices and
+compliance, and with the baseline standards credits in place. Every second-stage game reported below converged; lineup
+equilibria are unique within each experiment unless noted.
+
+\paragraph{The credit and the assembly rule.} Table~\ref{tab:policy} compares the actual 2024 policy with
+alternatives. Without any credit, \domNC{} percent of domestic sales are small. With the credit the domestic small
+share is \domACT{} percent, as Propositions~\ref{prop:general} and~\ref{prop:flat} predict for a credit that pays at
+least as much on the small vehicle.
+
+\begin{table}[t]\centering\small
+\caption{The credit, the assembly rule and the lease route (2024 regime)}\label{tab:policy}
+\begin{threeparttable}
+\input{tables/tab_policy}
+\begin{tablenotes}\footnotesize
+\item Small share of all EVs and of domestic sales; import share of all EV sales and small share of imports. Domestic lineups: the two firms' lineups, upper case = compliant, lower case = not compliant (e.g., LS: both vehicles offered and compliant). ``Actual 2024 policy'': domestic vehicles may carry the credit subject to the sourcing rules and caps, and non-compliant domestic vehicles receive $\tau_0=\ell\pi_{\text{lease}}\tau$ through leases; imports fail the assembly rule and receive $\ell\tau$ through leases. ``No lease route'': $\ell=0$ for imports and domestic vehicles. ``Full lease pass-through'': $\ell=1$. ``No assembly rule'': imports may carry the full credit under the caps and pay the plentiful compliance premium. Average price: sticker prices, sales-weighted. Standards credits at \$40 per ton in all rows.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+The assembly rule matters through imports. If imports could carry the credit on the same terms as domestic vehicles,
+the small share of all EVs would be \smallNA{} percent. Under the assembly rule without a lease route it is \smallNL{}
+percent: imports, which are mostly small, lose the credit and their market share falls from \impNA{} to \impNL{}
+percent. This is Proposition~\ref{prop:largeonly} applied across firms: removing the credit from a group of vehicles
+that is mostly small shifts the market toward large vehicles. The lease route reverses part of this: at $\ell = 0.7$
+the import share is \impACT{} percent and the small share \smallACT{} percent, and at full pass-through \impFL{} and
+\smallFL{} percent. \citet{allcott2024buyamerican} find that the leasing loophole lowered domestic benefits; in the
+model it also moved the composition of EV sales back toward small vehicles.
+
+The domestic half of the lease route changes little at the calibrated point. Without it (imports keep their lease
+credit), the small share is \smallLzeroD{} percent and the domestic small share \domLzeroD{} percent; with a lease
+share of 0.6 instead of 0.4, \smallLsixty{} and \domLsixty{} percent. The reason is the one given after
+Proposition~\ref{prop:scarcity}: the lease route lowers the compliance thresholds to about \$48 and \$70 per kWh,
+but the plentiful-cell premium of \$20 per kWh is below both, so both firms still comply on both vehicles. The route
+would matter if compliant cells were scarce enough to push the premium past those thresholds; the model's scarcity
+results are not reported, for the reason given at the end of this section.
+
+\paragraph{Emissions-standards credits.}\label{subsec:standards} Table~\ref{tab:standards} varies the standards
+credit. Removing it raises the small-EV share from \smallSTforty{} to \smallSTzero{} percent, as both domestic firms
+switch to selling only the small vehicle; doubling its price to \$80 per ton lowers the share to \smallSTeighty{}
+percent. A \emph{flat} standards credit of the same level, giving both vehicles the small vehicle's credit, gives
+\smallSTflat{} percent at \$40 per ton and \smallSTflateighty{} percent at \$80, the same as no standards credit: as
+Proposition~\ref{prop:general} predicts, the gradient, not the level, moves the mix. Without the clean vehicle credit
+the pattern is the same (\smallSTzeroNI{}, \smallSTfortyNI{} and \smallSTeightyNI{} percent at \$0, \$40 and \$80 per
+ton). The size of the response to removing the gradient---about 40 points---is a lineup switch and should not be read
+as a magnitude: the calibrated 2024 market sits near the boundary between lineup regimes, and a \$600 change in the
+large vehicle's relative cost is enough to cross it. The sign agrees with Table~\ref{tab:accounting}. The magnitude does not: on the
+share index the standards gradient at \$40 per ton is less than half as large as the clean vehicle credit
+(\idxb{} against \idxa{}), while in the model removing it moves the share by more than twice as much as removing the
+credit. The difference is the lineup switch, which the local index cannot see.
+
+\begin{table}[t]\centering\small
+\caption{Standards credits (2024 regime): small-EV share (\%)}\label{tab:standards}
+\begin{threeparttable}
+\input{tables/tab_standards}
+\begin{tablenotes}\footnotesize
+\item Standards credit per vehicle = credit price $\times$ 35.0 tons (small) or 50.1 tons (large), earned by every seller. The \$40 row is the baseline. ``Flat'': both vehicles receive the small vehicle's credit. ``With IRA credit'': the actual 2024 policy of Table~\ref{tab:policy}; ``without'': no clean vehicle credit for domestic vehicles or imports.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\paragraph{Battery prices and the 2022--2024 change.} Three things changed between the regimes: the battery price, the
+availability of imports (the fringe markup) and the credit rules. Because the model is nonlinear and sits near lineup
+boundaries, the contribution of each depends on the order in which they are added. Table~\ref{tab:decomp} therefore
+reports Shapley contributions, which average each change's effect over the six orderings, computed from all eight
+combinations of the three changes. Cheaper batteries contribute \shSmallBat{} percentage points to the small share,
+more import availability \shSmallImp{} and the 2024 credit rules \shSmallCred{}. Batteries move the share in the
+direction Proposition~\ref{prop:battery} predicts and the credit in the direction Proposition~\ref{prop:general}
+predicts. Three of the eight combinations put both domestic firms at a corner where they sell only the small vehicle
+(those with the 2022 battery price and the 2024 import market, the 2024 credit rules or both), so the contributions of imports and of the credit come mostly from moving the market into or out
+of that corner. The model's decline from the 2022 regime to the 2024 regime (23 points) is larger than the data's
+(15): the model over-responds to relative costs. Its ranking---batteries far ahead of the credit---is the reverse of
+the local share index of Table~\ref{tab:accounting}, on which the credit is the larger force. The two disagree because
+the battery fall moves the 2022 market across a lineup boundary, from one firm selling only the small vehicle to both
+selling both, and a local index cannot register that. Neither ranking is an estimate; I report both and rank neither.
+
+\begin{table}[t]\centering\small
+\caption{From the 2022 regime to the 2024 regime: Shapley decomposition}\label{tab:decomp}
+\begin{threeparttable}
+\input{tables/tab_decomp}
+\begin{tablenotes}\footnotesize
+\item Shapley contribution of each change to the move from the 2022 to the 2024 regime: its marginal effect averaged over the six orders in which the three changes can be added, computed from the eight combinations of changes. Contributions sum to the total change. ``2024 import availability'': the fringe markup and gap set to their 2024 values. ``2024 credit policy'': domestic vehicles may carry the credit subject to sourcing rules and caps, non-compliant domestic vehicles receive $\tau_0$ through leases, and imports receive 70 percent of the credit through leases instead of the full pre-IRA credit. Small share of all EVs in the eight cells (\%): none \smallDzero; batteries \cellB; imports \cellI; credit \cellC; batteries and imports \cellBI; batteries and credit \cellBC; imports and credit \cellIC; all three \smallACT. Standards credits at \$40 per ton throughout.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\paragraph{Sign robustness near the calibration.} Table~\ref{tab:robust} re-solves the experiments read for signs on
+a grid of \rbN{} points around the calibrated values, $\lambda \in \{0.288, 0.291, \ldots, 0.300\}$ and
+$\mu \in \{10, 11, 12\}$, holding $b_0$ and the fringe parameters fixed (so the moments drift from their targets
+off the calibrated point). A sign holds at a point if it holds for every combination of equilibria of the two
+experiments compared. All six signs hold at all \rbN{} points, and every experiment has a unique
+equilibrium at each. The grid is narrow by design---$\lambda$ varies by 2 percent either way---and it is wide enough
+to show why levels are not reported: across it, the 2022 small share alone ranges from 59 to 100 percent as the
+domestic firms switch lineups. The signs survive those switches; the magnitudes do not.
+
+\begin{table}[t]\centering\small
+\caption{Sign robustness: grid points at which each sign holds}\label{tab:robust}
+\begin{threeparttable}
+\input{tables/tab_robust}
+\begin{tablenotes}\footnotesize
+\item Grid: $\lambda \in \{0.288, 0.291, 0.294, 0.297, 0.300\}$ $\times$ $\mu \in \{10, 11, 12\}$; $b_0$, fringe markups and gap at their calibrated values. Comparisons: credit, actual 2024 policy vs.\ no credit (domestic small share); assembly rule, no lease route vs.\ no assembly rule; lease route, actual vs.\ no lease route; gradient, actual vs.\ flat \$40 standards credit; flat credit, flat \$40 vs.\ no standards credit; batteries, 2022 regime at \$100 vs.\ \$130 per kWh. Small share of all EVs unless noted. ``Depends on equilibrium'': the sign holds for some but not all combinations of equilibria.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\paragraph{What survives.} The model went through several calibrations in development: one with an assumed range gap
+between small and large vehicles, one with data-based specifications but no fringe, one with the fringe but without
+standards credits and with the earlier configuration file, the version with standards credits, and the present one,
+which adds the domestic lease route; the brand-taste scale was varied from
+\$1k to \$11k. Four signs held in every version in which they could be computed. When the small vehicle could carry
+the credit, the credit raised the domestic small share with plentiful compliant cells. When both vehicles could
+qualify, a per-kWh compliance premium removed the credit from large vehicles before small ones. Cheaper batteries
+shifted lineups toward large vehicles. The standards gradient, in every version that had it, lowered the small share,
+and a flat standards credit did not. Equilibrium lineups were discrete in every version, with the small share jumping
+between a few values, which is why magnitudes are not reported as estimates. The effects of the price caps and of
+scarce compliant cells on the total small share changed sign across versions, because they depend on where prices sit
+relative to the caps and on the no-credit benchmark; I do not report them.

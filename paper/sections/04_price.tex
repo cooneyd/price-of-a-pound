@@ -1,0 +1,130 @@
+\section{The Price of a Pound}\label{sec:price}
+
+This section puts each rule on a common scale. For the slopes, the scale is dollars per 1,000 pounds of inertia weight
+across MY2024 BEVs, set beside what 1,000 pounds costs to build. For the notches, it is dollars per vehicle at the
+threshold. Table~\ref{tab:price} and Figure~\ref{fig:price} collect the results.
+
+\subsection{What a pound costs}
+
+Fact~3 gives the battery cost of weight directly. Holding label range at 294 miles, 1,000 pounds of inertia weight
+requires $6.42 \times 2.94 \approx 18.9$ more kWh of usable battery, which costs \$1,890 at \$100 per kWh and \$2,450 at
+\$130. The non-battery cost of weight---body, chassis, motors, tires---is not observed. I use \$3,000 per 1,000 pounds
+as an illustrative value, so the marginal cost of 1,000 pounds in 2024 is about \$4,890; the shares reported below
+scale with this figure.
+
+\subsection{Slopes}
+
+\paragraph{The clean vehicle credit taxed weight.} With a compliance premium of $\delta$ per kWh, the credit net of
+compliance cost is $\tau - \delta e$, so its slope in weight is $-\delta \times 18.9$ per 1,000 pounds. At a premium
+of \$20 per kWh, a value I take as representative of plentiful compliant supply, the slope is $-\$377$ per 1,000 pounds,
+or $-7.7$ percent of the marginal cost of weight. If compliant cells were scarce enough that the premium approached the
+level at which the large vehicle's credit is exhausted ($\tau/e_L \approx \$67$ per kWh), the slope would be $-\$1{,}265$.
+The premium is not observed; \S45X production credits of \$35 per kWh for cells and \$10 for modules \citep{usc45x}
+offset part of it for U.S.-made cells.
+
+\paragraph{The emissions standards subsidized weight, mostly through class.} Applying the MY2024 targets to every MY2024
+BEV configuration, the credit per BEV was 33.5 tons for cars (mean footprint 50.7 square feet) and 51.7 tons for light
+trucks (56.2 square feet): about \$1,340 and \$2,070 at \$40 per ton, before multipliers (Figure~\ref{fig:ghg}).
+Across the fleet, the credit rises by 7.5 tons, or \$301 at \$40 per ton, per 1,000 pounds of weight; at \$80 per ton,
+\$602; with the 1.5 multiplier at \$40, \$452; at the \$100 upper bound (Section~\ref{sec:rules}), \$753, or \$1,129
+with the multiplier. Strictly, the standards price footprint and class, not weight. Within a class,
+the credit rises by only 0.6--0.9 tons (\$25--34) per square foot, and MY2024 BEVs gain about 4 square feet per
+1,000 pounds, so the within-class footprint slope is worth \$100--140 per 1,000 pounds; the rest of the cross-fleet
+slope is the class line, which heavier EVs cross more often.
+
+\paragraph{Batteries.} The fall in battery prices between 2022 and 2024 (\$30 per kWh in the model's units) cut the cost
+of 1,000 pounds by \$566, or 11.6 percent of its 2024 marginal cost. It is not a regulation, but it moves the same
+margin and serves as a yardstick.
+
+At credit values near observed trade prices, the three slopes are of similar size and two of them have opposite
+signs. At \$40 per ton and a \$20 per kWh premium, the standards credit and the clean vehicle credit's sourcing cost
+nearly cancel (+\$301 against $-\$377$); with the multiplier, the standards win by \$75. Either way the net
+regulatory slope is within about 2 percent of the marginal cost of weight, while the battery price fall alone was 11.6
+percent. The comparison turns on the value of a GHG credit. At the \$100
+upper bound the standards slope is \$753 per 1,000 pounds without the multiplier and \$1,129 with it, and the net
+regulatory slope is \$376--752, 8--15 percent of the marginal cost of weight: about as large as the battery price
+fall, and pointing the same way. Even at the bound, then, regulation's continuous schedules pushed EVs toward weight
+by about as much as cheaper batteries did: somewhat less without the multiplier, somewhat more with it.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig6_price_of_a_pound.pdf}
+\caption{The regulatory price of vehicle weight}\label{fig:price}
+\begin{minipage}{0.95\linewidth}\footnotesize\emph{Notes:} Panel (a): value per 1,000 pounds of inertia weight among
+MY2024 BEVs at a label range of 294 miles. Bars use the central values; whiskers extend to the values in parentheses.
+Battery cost: 18.9 kWh per 1,000 pounds times the battery price. GHG credit: production-weighted slope of the credit on
+inertia weight. 30D sourcing: compliance premium times 18.9 kWh. Panel (b): value per vehicle at each threshold for an
+eligible buyer or manufacturer. GHG: car-to-light-truck step at the BEV mean footprint (52.4 sq ft), from \$40 to \$100 per ton, without the multiplier. 280F: present value of the tax saving for a \$70,000 vehicle used 100 percent in
+business, at 21 and 37 percent tax rates (Table~\ref{tab:280f}). 30D: the full credit, for a vehicle priced between
+\$55,000 and \$80,000.\end{minipage}
+\end{figure}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.62\linewidth]{figures/fig5_ghg_credit.pdf}
+\caption{GHG standards credit per MY2024 BEV}\label{fig:ghg}
+\begin{minipage}{0.9\linewidth}\footnotesize\emph{Notes:} Credit = MY2024 footprint-based target $\times$ lifetime miles
+(195,264 for cars, 225,865 for light trucks), valued at an illustrative \$40 per ton, without the 1.5 production
+multiplier. One marker per configuration and compliance category; area proportional to production. Source: EPA MY2024
+footprint and fuel economy data; 40 CFR 86.1818-12 and 86.1865-12.\end{minipage}
+\end{figure}
+
+\subsection{Notches}
+
+\paragraph{The light-truck line.} At the mean BEV footprint of 52.4 square feet, a BEV certified as a light truck
+earned 48.6 tons against 34.6 as a car, a step of 13.9 tons: \$558 at \$40 per ton, \$837 with the multiplier, and
+\$1,395--2,092 at the \$100 bound.
+
+\paragraph{The 6,000-pound GVWR line.} Table~\ref{tab:280f} reports the present value of the tax saving from escaping
+the \S280F caps for a business buyer who uses the vehicle entirely for business, discounting at 5 percent. For a
+\$70,000 vehicle placed in service in 2024 the saving is \$1,700--3,000 at tax rates of 21--37 percent; for a
+\$100,000 vehicle, \$3,500--6,100. With 100 percent bonus depreciation after January 19, 2025, the saving roughly
+doubles, to \$3,700--6,400 for a \$70,000 vehicle. The value applies only to business purchases, whose share of EV
+sales is not observed, and only to the business-use share of the vehicle.
+
+\paragraph{The \S30D class line.} A vehicle priced between \$55,000 and \$80,000 qualified for the full \$7,500 if it
+was labeled an SUV and not otherwise. The EPA size classes make this line partly a GVWR line too: ``small'' and
+``standard'' SUVs both count as SUVs, but a crossover that EPA labels a station wagon or car does not.
+
+\begin{table}[t]\centering\small
+\caption{The regulatory price of BEV size, MY2024}\label{tab:price}
+\begin{threeparttable}
+\begin{tabular}{lrr}
+\toprule
+ & \$ per 1,000 lb & Share of marginal cost \\
+\midrule
+\multicolumn{3}{l}{\emph{Cost of weight}}\\
+\quad Battery, \$100/kWh (2024) & 1,887 & 38.6\% \\
+\quad Battery, \$130/kWh (2022) & 2,454 & \\
+\quad Non-battery (illustrative) & 3,000 & 61.4\% \\
+\multicolumn{3}{l}{\emph{Slopes}}\\
+\quad \S30D net of sourcing cost, \$20/kWh premium & $-377$ & $-7.7$\% \\
+\quad \S30D net of sourcing cost, \$67/kWh premium & $-1{,}265$ & $-25.9$\% \\
+\quad GHG credit, \$40/ton & 301 & 6.2\% \\
+\quad GHG credit, \$40/ton, 1.5 multiplier & 452 & 9.2\% \\
+\quad GHG credit, \$80/ton & 602 & 12.3\% \\
+\quad GHG credit, \$100/ton (upper bound) & 753 & 15.4\% \\
+\quad GHG credit, \$100/ton, 1.5 multiplier & 1,129 & 23.1\% \\
+\quad Fall in battery price, 2022--2024 & 566 & 11.6\% \\
+\midrule
+ & \multicolumn{2}{r}{\$ per vehicle at threshold} \\
+\midrule
+\multicolumn{3}{l}{\emph{Notches}}\\
+\quad GHG car $\to$ light truck, \$40/ton (with multiplier; \$100/ton) & \multicolumn{2}{r}{558 (837; 1,395)} \\
+\quad \S280F, GVWR $>$ 6,000 lb, \$70k vehicle, 2024 (2025) & \multicolumn{2}{r}{1,729--3,047 (3,660--6,448)} \\
+\quad \S30D cap class, vehicle priced \$55--80k & \multicolumn{2}{r}{7,500} \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Inertia weight, MY2024 BEVs, label range 294 miles. Marginal cost of 1,000 lb in 2024 = battery (\$1,887) + non-battery (\$3,000, illustrative). GHG slope: production-weighted regression of the per-vehicle credit on inertia weight across MY2024 BEV configurations. 280F: business buyer, 100 percent business use, tax rates 21--37 percent, 5 percent discount rate (Table~\ref{tab:280f}). Code: \texttt{code/analysis/size\_wedges.py}, \texttt{ghg\_credit\_gradient.py}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[t]\centering\small
+\caption{Present value of escaping the \S280F caps (\$ per vehicle, business buyer)}\label{tab:280f}
+\begin{threeparttable}
+\input{tables/tab_280f}
+\begin{tablenotes}\footnotesize
+\item Difference in the present value of tax savings between uncapped depreciation (bonus depreciation plus 5-year MACRS, half-year convention) and the \S280F schedule (\$20,400, \$19,800, \$11,900, then \$7,160 per year until the basis is recovered; Rev.\ Proc.\ 2024-13), 100 percent business use, 5 percent discount rate, first deduction in the year of purchase. 2024: 60 percent bonus. 2025: 100 percent bonus for property acquired after January 19, 2025, with the 2024 caps (2025 caps are slightly higher). Ignores any \S45W credit, which would reduce basis, and state taxes.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
