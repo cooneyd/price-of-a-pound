@@ -1,6 +1,10 @@
 cff-version: 1.2.0
 message: "If you use these files, please cite the paper."
 title: "The Price of a Pound: replication files"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/cooneyd/price-of-a-pound"
 authors:
   - family-names: Cooney
     given-names: Derek

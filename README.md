@@ -67,3 +67,14 @@ drafting flags, so the decisions can be checked.
 ## Citation
 
 See `CITATION.cff`, or cite the paper's DOI above.
+
+## License
+
+- **Code** (`code/`, `pyproject.toml`, `uv.lock`): MIT License; see `LICENSE`.
+- **Data, results, paper, figures and notes** (`data/processed/`, `data/hand/`, `results/`, `paper/`, `notes/`,
+  `literature/`): Creative Commons Attribution 4.0 International (CC BY 4.0); see `LICENSE-CC-BY-4.0.txt`.
+  Reuse is permitted with credit to the paper above.
+- **Raw source files** (`data/raw/`) are U.S. government data (EPA, fueleconomy.gov) included unmodified for
+  convenience; they are not covered by these licenses and remain subject to their sources' terms.
+- The GVWR and curb-weight figures in `data/hand/gvwr_my2024.csv` are manufacturer ratings transcribed from
+  public listings (iseecars.com); please credit that source as well as this repository.
